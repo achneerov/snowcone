@@ -1,0 +1,56 @@
+{
+  "name": "GeneralChat 30M",
+  "format": "onnx",
+  "contextLength": 512,
+  "parameters": 29897088,
+  "bytes": 119776664,
+  "sha256": "9f8d383484475ed4f447acb6e78184aa64f67a7219e0305d375329181a04346b",
+  "sourceSha256": "8067eb78f2e1d7b7a394719d0142aeb4098a89ece7b890103f26d9100596f2e5",
+  "tokenizer": {
+    "file": "tokenizer.json",
+    "bytes": 842587,
+    "sha256": "74c70da4b4d4628f14b5319da9c82916fb4366c88cf36af520a2b6097eac4f3c"
+  },
+  "chunks": [
+    {
+      "file": "model-001.bin",
+      "bytes": 16777216,
+      "sha256": "3d2e79a7870435d3b04209cd43331e1dd439dc25b246478021cc4e0721e3d1cc"
+    },
+    {
+      "file": "model-002.bin",
+      "bytes": 16777216,
+      "sha256": "9ee54e605cd35e9bbfbe37852365dab7648e6c49ff897d4d4a654ac3099a29f9"
+    },
+    {
+      "file": "model-003.bin",
+      "bytes": 16777216,
+      "sha256": "10ccd4bd020357692ca08aec3c4907a6c3052a254afd039600b70e116a75e15a"
+    },
+    {
+      "file": "model-004.bin",
+      "bytes": 16777216,
+      "sha256": "e7c60a4ba269c8ad20629cd3af19d0a4623976783bc9b4f3b1b757c21f0ec598"
+    },
+    {
+      "file": "model-005.bin",
+      "bytes": 16777216,
+      "sha256": "5e2008e5df6e17452fd00447389111109cb707ecdfc124c48168d47a9d7ca9db"
+    },
+    {
+      "file": "model-006.bin",
+      "bytes": 16777216,
+      "sha256": "f0cb86d2d0047c040f666a904eb1b8b1b37f8218914ce82248b95736a30ce7b3"
+    },
+    {
+      "file": "model-007.bin",
+      "bytes": 16777216,
+      "sha256": "7427bc1fba3cae74f567c3a29b215e4024807d7c26995edc168f38aba3bd1e67"
+    },
+    {
+      "file": "model-008.bin",
+      "bytes": 2336152,
+      "sha256": "7b745a99e97c9c94bb8dba8a177a115a66110c2c92c3dbe9a0c5e16b0fa449c3"
+    }
+  ]
+}

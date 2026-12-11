@@ -1,6 +1,9 @@
 {
   "name": "snowcone",
   "compatibility_date": "2026-12-10",
+  "build": {
+    "command": "node scripts/build-site.js"
+  },
   "assets": {
     "directory": "./public"
   }

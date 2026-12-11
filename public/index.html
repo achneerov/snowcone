@@ -6,9 +6,10 @@
   <title>LLM Tester</title>
   <style>
     body { max-width: 720px; margin: 48px auto; padding: 0 20px; font: 16px/1.6 system-ui, sans-serif; }
-    textarea, button { font: inherit; }
+    textarea, button, select { font: inherit; }
     textarea { box-sizing: border-box; width: 100%; padding: 12px; }
-    button { padding: 8px 16px; cursor: pointer; }
+    button, select { padding: 8px 16px; }
+    button { cursor: pointer; }
     button:disabled { cursor: default; }
     .actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
     #output { min-height: 120px; padding: 16px; background: #f3f4f6; white-space: pre-wrap; overflow-wrap: anywhere; }
@@ -18,8 +19,13 @@
   <main>
     <h1>LLM Tester</h1>
     <p>Load the model, enter a prompt, and generate a response in your browser.</p>
-    <p>This example targets a future Snowcone LLM module. It will work once that module and its model assets are published.</p>
+    <p>GeneralChat 30M is a small experimental model trained from scratch. Its responses can be inaccurate or nonsensical.</p>
+    <p>Choose a model, then click Load model. Only that model downloads; opening this page downloads no weights. Verified files are cached when browser storage is available. Prompts stay on your device.</p>
 
+    <label for="model">Model</label>
+    <select id="model">
+      <option value="generalchat">GeneralChat 30M — about 115 MiB</option>
+    </select>
     <button id="load" type="button">Load model</button>
     <p id="status" role="status">Model not loaded.</p>
 
@@ -37,12 +43,10 @@
   </main>
 
   <script type="module">
-    // Proposed direct module: snowcone/llms/generalchat (not implemented yet).
-    // Default export: loadModel({ onProgress({ loaded, total }) }) -> model.
-    // model.generate(prompt, { maxTokens, temperature, signal }) yields text chunks.
-    // The loader fetches weights separately; they are not part of the npm package.
-    const moduleURL = 'https://esm.sh/snowcone/llms/generalchat';
+    // Add future model entry points here. Imports and downloads happen only on Load.
+    const models = { generalchat: './llm/generalchat/index.js' };
 
+    const modelSelect = document.querySelector('#model');
     const loadButton = document.querySelector('#load');
     const generateButton = document.querySelector('#generate');
     const stopButton = document.querySelector('#stop');
@@ -52,17 +56,27 @@
     let model;
     let controller;
 
+    modelSelect.addEventListener('change', () => {
+      model?.dispose();
+      model = undefined;
+      loadButton.disabled = false;
+      loadButton.textContent = 'Load model';
+      generateButton.disabled = true;
+      output.textContent = '';
+      status.textContent = 'Model not loaded.';
+    });
+
     loadButton.addEventListener('click', async () => {
       loadButton.disabled = true;
+      modelSelect.disabled = true;
       status.textContent = 'Loading model… The first download may take a while.';
 
       try {
-        // A CDN turns the npm module into a browser-compatible JavaScript import.
-        // Pin this URL to a specific Snowcone version when the module is published.
-        const { default: loadModel } = await import(moduleURL);
+        const { default: loadModel } = await import(models[modelSelect.value]);
         model = await loadModel({
-          onProgress({ loaded, total }) {
-            if (total > 0) status.textContent = `Downloading model: ${Math.round(loaded / total * 100)}%`;
+          onProgress({ loaded, total, stage }) {
+            if (stage) status.textContent = stage;
+            else if (total > 0) status.textContent = `Loading model: ${Math.round(loaded / total * 100)}%`;
           },
         });
         status.textContent = 'Model ready. Generation runs on this device.';
@@ -71,6 +85,8 @@
       } catch (error) {
         status.textContent = `Could not load the model: ${error.message}`;
         loadButton.disabled = false;
+      } finally {
+        modelSelect.disabled = false;
       }
     });
 
@@ -81,6 +97,7 @@
 
       controller = new AbortController();
       generateButton.disabled = true;
+      modelSelect.disabled = true;
       stopButton.disabled = false;
       output.textContent = '';
       status.textContent = 'Generating…';
@@ -100,6 +117,7 @@
       } finally {
         controller = undefined;
         generateButton.disabled = false;
+        modelSelect.disabled = false;
         stopButton.disabled = true;
       }
     });
