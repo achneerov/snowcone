@@ -7,8 +7,8 @@
     "model_sha256": "9f8d383484475ed4f447acb6e78184aa64f67a7219e0305d375329181a04346b"
   },
   "candidate": {
-    "correct": 4,
-    "model_sha256": "4f2cc04fa12c797596796591d997d3572ab62fba6b740a2f3ae651723b098577"
+    "correct": 130,
+    "model_sha256": "716052a9dc53250c20bffbd0f252443140d15f220468236a0fd96dde056372fe"
   },
   "decode": {
     "temperature": 0,
@@ -16,7 +16,31 @@
     "prompt_suffix": "\nSolve step by step. End with Answer: <number>."
   },
   "engine": "ONNX Runtime CPU 1.32.0; deployed model uses onnxruntime-web 1.31.1 WASM",
-  "interpretation": "Arithmetic development accuracy improved, but external word-problem accuracy did not improve. This is an exploratory failed-transfer result.",
-  "protocol_url": "https://github.com/achneerov/snowcone/blob/main/experiments/math-v1/protocol.json",
-  "raw_results_url": "https://github.com/achneerov/snowcone/tree/main/experiments/math-v1/results"
+  "interpretation": "Strong targeted MultiArith gain after v1 diagnosis, but weak transfer to the separate SVAMP challenge set. Neither score establishes broad reasoning.",
+  "protocol_url": "https://github.com/achneerov/snowcone/blob/main/experiments/math-v2/protocol.json",
+  "raw_results_url": "https://github.com/achneerov/snowcone/tree/main/experiments/math-v2/results",
+  "svamp": {
+    "total": 1000,
+    "dataset_sha256": "d9d3becb249a5c72764a7345de016014d73c12e93a9667af9a24ce9295467722",
+    "baseline": {
+      "correct": 18,
+      "model_sha256": "9f8d383484475ed4f447acb6e78184aa64f67a7219e0305d375329181a04346b"
+    },
+    "candidate": {
+      "correct": 29,
+      "model_sha256": "716052a9dc53250c20bffbd0f252443140d15f220468236a0fd96dde056372fe"
+    }
+  },
+  "history": {
+    "math-v1": {
+      "multiarith_correct": 4,
+      "total": 180
+    },
+    "math-v2": {
+      "multiarith_correct": 130,
+      "total": 180,
+      "svamp_correct": 29,
+      "svamp_total": 1000
+    }
+  }
 }

@@ -8,7 +8,7 @@ import { join, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 import { Worker } from "node:worker_threads";
 
-const [base, runtime] = process.argv.slice(2);
+const [base, runtime, modelName = "math30m"] = process.argv.slice(2);
 if (!base || !runtime)
   throw Error(
     "Pass the site URL and an installed onnxruntime-web/dist directory.",
@@ -74,7 +74,7 @@ function send(message) {
 }
 try {
   const started = performance.now();
-  await send({ type: "load", assetsURL: new URL("llm/math30m/", base).href });
+  await send({ type: "load", assetsURL: new URL(`llm/${modelName}/`, base).href });
   console.log(
     JSON.stringify({
       event: "loaded",

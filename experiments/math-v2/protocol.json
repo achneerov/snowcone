@@ -1,0 +1,93 @@
+{
+  "purpose": "Improve transfer from arithmetic templates to natural word problems after the v1 external failure.",
+  "status": "Frozen before v2 benchmark evaluation.",
+  "init": "math-v1 best step 4000, source SHA256 fa24ac47730e81ba08785db40c56d285430d577568dbfa53e9626e688cf41e19",
+  "data": {
+    "seed": 119904,
+    "originals": 414,
+    "unambiguous_graphs": 298,
+    "train_examples": 12143,
+    "validation_examples": 79,
+    "original_validation_questions": 78,
+    "augmentation_per_question": 48,
+    "exact_train_validation_overlap": 0,
+    "exact_train_test_overlap": 0,
+    "sources": {
+      "multiarith-train.json": "36a88b1587623e6b8acfdd365722afd7bc2889b56d57a5b3db3ed50b4751fdca",
+      "gsm8k-train.jsonl": "17f347dc51477c50d4efb83959dbb7c56297aba886e5544ee2aaed3024813465"
+    }
+  },
+  "train": {
+    "steps": 2000,
+    "batch": 8,
+    "sequence": 192,
+    "seed": 82191,
+    "optimizer": "AdamW, betas 0.9/0.95, eps 1e-8, weight decay .01, norm clip 1",
+    "peak_lr": 8e-05,
+    "warmup": 50,
+    "schedule": "cosine to 15%",
+    "replay": "20% of packed training rows from the first-stage math set, plus one general-chat row per batch of eight"
+  },
+  "selection": "Minimum held-out natural-word-problem assistant-token loss on 10 fixed batches of eight; checked every 500 steps. No external benchmark checkpoint sweep.",
+  "precision_selection": "Compare INT8 and FP32 on the 79-row held-out training-split development set. Use INT8 when accuracy is no more than two percentage points below FP32.",
+  "decode": {
+    "temperature": 0,
+    "max_tokens": 128,
+    "suffix": "\nSolve step by step. End with Answer: <number>.",
+    "scorer": "Same last Answer: number, falling back to last number, as v1. No solver or reranking at inference."
+  },
+  "evaluation": {
+    "MultiArith": "180 original test rows. Exploratory: v1 test results prompted this stage, so this is not an untouched confirmatory benchmark.",
+    "SVAMP": "All 1000 official challenge rows, new transfer check. Never used for training or checkpoint selection.",
+    "SVAMP_revision": "78e727689e1c1bebfc4be39c446898e8e10b0518",
+    "SVAMP_source_sha256": "5be77703a6d891ae476d7c082787ad361392aa02453b132516cdd5f4e7934e3e",
+    "SVAMP_evaluation_sha256": "d9d3becb249a5c72764a7345de016014d73c12e93a9667af9a24ce9295467722"
+  },
+  "augmentation": "Reconstruct two/three-operand expressions using the training answers. Group exactly equivalent rational expressions by cross-multiplying symbolic polynomials. Augment only if one equivalence class matches. Require nonnegative integer intermediate results. Exclude exact reserved validation/test question strings.",
+  "limitations": [
+    "Single seed; original pretraining has not been independently decontaminated.",
+    "Algebraic uniqueness and verified numerical solutions do not prove every augmented question is semantically faithful.",
+    "79 validation records contain 78 unique questions.",
+    "Dataset test results do not establish broad reasoning or state-of-the-art performance.",
+    "Six original training records matched external test question strings and were excluded; initial augmented collisions were rejected before any training."
+  ],
+  "audits": {
+    "train_questions": 16411,
+    "validation_questions": 78,
+    "exact_train_valid_overlap": 0,
+    "exact_train_multiarith_overlap": 0,
+    "exact_train_svamp_overlap": 0
+  },
+  "data_sha256": {
+    "math-train.tok": "82ca6f50ac99a7fca8f42379544e33cbae0cd7fedba046f2d729b2b8c277b271",
+    "math-train.mask": "a3514e42339bad63e8cdc2dbeb33a18b3fd350796335e0a92f81b9d0ab25f2c2",
+    "math-valid.tok": "ce33763497e32fd25e31d1bfec520768339551b222473c58a0e7b1b51194299d",
+    "math-valid.mask": "fef4dbc41b4108ec88f5ed768139035a6d23a6db1ca7ea6919867745e57fed35",
+    "math-manifest.json": "33cb463efb9f1aa0ef48e5d7531f9a2dbc2d4138d2dba0c5506469cca0ebde95",
+    "development.json": "1776594f667691d22c75204512e45a3062ade8781a60ac20f35a2b68974ad07e"
+  },
+  "replay_audit": {
+    "eligible_replay_rows": 54775,
+    "unique_replay_questions": 54970,
+    "exact_replay_external_or_development_overlap": 0
+  },
+  "reproduction": "Portable preparation script regenerated all six frozen data file hashes exactly; mask and exact-overlap audits passed.",
+  "replay_sha256": {
+    "chat-train.tok": "5b63e3b88a9b3d025bda1ab5cdaa40cbc38b51a577d9afcbb5db17d28880534d",
+    "chat-train.mask": "f9f1714ba9455b2c0a19dad10a218ff22efc43352fb26feb593e1d69fa4fe443"
+  },
+  "outcome": {
+    "selected_step": 1500,
+    "completed_steps": 2000,
+    "initial_validation_loss": 1.1179948627948761,
+    "selected_validation_loss": 0.28242752254009246,
+    "training_seconds": 659.8826007843018,
+    "development": {
+      "total": 79,
+      "before_correct": 0,
+      "fp32_correct": 54,
+      "int8_correct": 55
+    },
+    "precision_selected_before_benchmark": "dynamic-int8"
+  }
+}

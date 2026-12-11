@@ -237,22 +237,28 @@
       .evidence h2 {
         font-size: 15px;
       }
-      #scores {
-        display: flex;
-        gap: 32px;
+      .scores {
+        width: 100%;
+        border-collapse: collapse;
       }
-      .score strong {
-        display: block;
-        font:
-          32px/1.3 ui-monospace,
-          monospace;
-        letter-spacing: -1px;
+      .scores th,
+      .scores td {
+        text-align: left;
+        padding: 10px 8px 10px 0;
+        border-bottom: 1px solid var(--line);
       }
-      .score span {
+      .scores th {
         font-size: 11px;
+        font-weight: 500;
         color: var(--muted);
       }
-      .score:last-child strong {
+      .scores td {
+        font:
+          22px ui-monospace,
+          monospace;
+        letter-spacing: -0.8px;
+      }
+      .scores td:last-child {
         color: var(--accent);
       }
       a {
@@ -307,17 +313,18 @@
           >snowcone<span style="color: var(--accent)">.</span></span
         ><span class="tag">Local models / Live experiments</span>
       </header>
-      <p class="eyebrow">LLM Tester · Experiment 01</p>
+      <p class="eyebrow">LLM Tester · Experiment 02</p>
       <h1>Small models.<br />Real measurements.</h1>
       <p class="intro">
         Trained on an iMac. Running in your browser. Compare our original
-        language model with its arithmetic fine-tune.
+        language model with its arithmetic fine-tunes.
       </p>
       <div class="workspace">
         <aside>
           <label for="model">Choose your model</label
           ><select id="model">
-            <option value="math30m">MathChat 30M</option>
+            <option value="math30m-v2">MathChat 30M v2 · latest</option>
+            <option value="math30m">MathChat 30M v1 · first experiment</option>
             <option value="generalchat">GeneralChat 30M · original</option>
           </select>
           <p id="model-info" class="note"></p>
@@ -325,7 +332,7 @@
             <span>Parameters</span><strong>29.9 million</strong>
           </div>
           <div class="spec">
-            <span>Download</span><strong id="size">—</strong>
+            <span>Model files</span><strong id="size">—</strong>
           </div>
           <div class="spec">
             <span>Context</span><strong>512 tokens</strong>
@@ -373,17 +380,28 @@
       </div>
       <section class="evidence" aria-label="Evaluation results">
         <div>
-          <h2>Measured, not guessed.</h2>
-          <div id="scores">
-            <div class="score">
-              <strong id="baseline-score">—</strong
-              ><span>ORIGINAL · EXACT ANSWERS</span>
-            </div>
-            <div class="score">
-              <strong id="candidate-score">—</strong
-              ><span>MATHCHAT · EXACT ANSWERS</span>
-            </div>
-          </div>
+          <h2>Held-out results · exact answers</h2>
+          <table class="scores" aria-label="Benchmark accuracy">
+            <thead>
+              <tr>
+                <th scope="col">Dataset</th>
+                <th scope="col">Original</th>
+                <th scope="col">MathChat v2</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">MultiArith · 180</th>
+                <td id="baseline-score">—</td>
+                <td id="candidate-score">—</td>
+              </tr>
+              <tr>
+                <th scope="row">SVAMP · 1,000</th>
+                <td id="svamp-baseline-score">—</td>
+                <td id="svamp-candidate-score">—</td>
+              </tr>
+            </tbody>
+          </table>
         </div>
         <div>
           <p id="benchmark-note" class="note">Loading evaluation metadata…</p>
@@ -404,12 +422,21 @@
     </main>
     <script type="module">
       const models = {
+        "math30m-v2": {
+          path: "./llm/math30m-v2/index.js",
+          description:
+            "A second training stage focused on varied word problems, with verified arithmetic supervision.",
+          size: "48 MiB · INT8",
+          temperature: 0,
+          math: true,
+        },
         math30m: {
           path: "./llm/math30m/index.js",
           description:
             "Arithmetic fine-tune. Stronger on generated exercises; still weak on varied word problems.",
-          size: "47 MiB · INT8",
+          size: "48 MiB · INT8",
           temperature: 0,
+          math: true,
         },
         generalchat: {
           path: "./llm/generalchat/index.js",
@@ -432,10 +459,9 @@
         const selected = models[modelSelect.value];
         $("model-info").textContent = selected.description;
         $("size").textContent = selected.size;
-        $("instruction").textContent =
-          modelSelect.value === "math30m"
-            ? "Math mode adds: “Solve step by step. End with Answer: <number>.” Uses deterministic decoding."
-            : "General chat uses temperature 0.45. Each prompt starts a fresh conversation.";
+        $("instruction").textContent = models[modelSelect.value].math
+          ? "Math mode adds: “Solve step by step. End with Answer: <number>.” Uses deterministic decoding."
+          : "General chat uses temperature 0.45. Each prompt starts a fresh conversation.";
       }
       describe();
       modelSelect.addEventListener("change", () => {
@@ -487,7 +513,7 @@
         event.preventDefault();
         let text = prompt.value.trim();
         if (!model || controller || !text) return;
-        if (modelSelect.value === "math30m")
+        if (models[modelSelect.value].math)
           text += "\nSolve step by step. End with Answer: <number>.";
         controller = new AbortController();
         generateButton.disabled = true;
@@ -545,8 +571,12 @@
           `${((100 * result.baseline.correct) / result.total).toFixed(1)}%`;
         $("candidate-score").textContent =
           `${((100 * result.candidate.correct) / result.total).toFixed(1)}%`;
+        $("svamp-baseline-score").textContent =
+          `${((100 * result.svamp.baseline.correct) / result.svamp.total).toFixed(1)}%`;
+        $("svamp-candidate-score").textContent =
+          `${((100 * result.svamp.candidate.correct) / result.svamp.total).toFixed(1)}%`;
         const note = $("benchmark-note");
-        note.textContent = `MultiArith test · ${result.total} questions · zero-shot, greedy, 128-token limit. Original: ${result.baseline.correct}/${result.total}; MathChat: ${result.candidate.correct}/${result.total}. Same prompt and scorer. `;
+        note.textContent = `MultiArith: original ${result.baseline.correct}/${result.total}; v2 ${result.candidate.correct}/${result.total}. Exploratory, after diagnosing v1. SVAMP: original ${result.svamp.baseline.correct}/${result.svamp.total}; v2 ${result.svamp.candidate.correct}/${result.svamp.total}. Not used for training or model selection. Both use greedy decoding and 128 output tokens. `;
         const link = document.createElement("a");
         link.href = "./evaluation.json";
         link.textContent = "Protocol & results ↗";
