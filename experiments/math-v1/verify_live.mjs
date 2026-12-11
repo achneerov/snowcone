@@ -74,7 +74,10 @@ function send(message) {
 }
 try {
   const started = performance.now();
-  await send({ type: "load", assetsURL: new URL(`llm/${modelName}/`, base).href });
+  await send({
+    type: "load",
+    assetsURL: new URL(`llm/${modelName}/`, base).href,
+  });
   console.log(
     JSON.stringify({
       event: "loaded",

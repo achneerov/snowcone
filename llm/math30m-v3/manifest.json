@@ -1,0 +1,57 @@
+{
+  "name": "MathChat 30M v3",
+  "format": "onnx",
+  "precision": "float32",
+  "contextLength": 512,
+  "parameters": 29897088,
+  "bytes": 119776664,
+  "sha256": "8334728fe1701a111de61117c25693439fd6201680fd4413fe9f83d1fc4f4b97",
+  "sourceSha256": "e64091a6489d366360854203864acff63228c7f903e9adfcf0037a2342d960e6",
+  "tokenizer": {
+    "file": "tokenizer.json",
+    "bytes": 842587,
+    "sha256": "74c70da4b4d4628f14b5319da9c82916fb4366c88cf36af520a2b6097eac4f3c"
+  },
+  "chunks": [
+    {
+      "file": "model-001.bin",
+      "bytes": 16777216,
+      "sha256": "cf2ee1eea167b178b14db2b36a981f7c4452df4f7f441790cc5cad23fe6031c1"
+    },
+    {
+      "file": "model-002.bin",
+      "bytes": 16777216,
+      "sha256": "d46206d98473ccedf397aa8408562dc8317d2aa75b54c7d5d96b4272b37ae52f"
+    },
+    {
+      "file": "model-003.bin",
+      "bytes": 16777216,
+      "sha256": "13ee602d41d9007d55c45ee19584f268f79918a7416b8a9ac01dbf6b18ae4ae6"
+    },
+    {
+      "file": "model-004.bin",
+      "bytes": 16777216,
+      "sha256": "d7e2cf0d78b4a7df27fd526269b32e2b0af4ce1eeb36166e765c579de52b207d"
+    },
+    {
+      "file": "model-005.bin",
+      "bytes": 16777216,
+      "sha256": "8942bc7d3277a8337da39476bb9b9e1ecfe4d55ca8e93d66cee7ea291ae61167"
+    },
+    {
+      "file": "model-006.bin",
+      "bytes": 16777216,
+      "sha256": "1e8dd74d87e766fc8297620e71cea29b0bd91aba681baf585d6f8a44807d8b53"
+    },
+    {
+      "file": "model-007.bin",
+      "bytes": 16777216,
+      "sha256": "72e268ec36447cd7ecded137d8ed2b7361fad092ee3857fc7a9d4c257fd9c8ec"
+    },
+    {
+      "file": "model-008.bin",
+      "bytes": 2336152,
+      "sha256": "1e55b0cd9a1da4f42cbad745f0a5cd3517a417f308b4a070c2a2f0ac5cc96300"
+    }
+  ]
+}

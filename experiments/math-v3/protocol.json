@@ -1,0 +1,90 @@
+{
+  "purpose": "Address the weak SVAMP transfer observed in v2 using broader annotated training problems from the benchmark authors.",
+  "status": "Frozen before v3 external evaluation.",
+  "training_source": "https://github.com/arkilpatel/SVAMP/blob/78e727689e1c1bebfc4be39c446898e8e10b0518/data/mawps-asdiv-a_svamp/train.csv",
+  "training_source_sha256": "c761cdc6390a67a285c6c346a2931f61bc8f47430eceaeb123cc3d0263efa821",
+  "init": "v2 step 1500, selected by minimum held-out loss",
+  "data": {
+    "seed": 514808,
+    "records": 2112,
+    "train_examples": 32933,
+    "validation_examples": 172,
+    "augmentation": 16,
+    "rejected": {
+      "outside integer curriculum": 384,
+      "reserved external/previous validation": 291,
+      "": 12,
+      "annotation mismatch": 3,
+      "fractional constant": 8
+    },
+    "conflicting_records": 3,
+    "exact_new_train_external_or_validation_overlap": 0,
+    "sources": {
+      "official-training-csv": "c761cdc6390a67a285c6c346a2931f61bc8f47430eceaeb123cc3d0263efa821",
+      "gsm8k-train.jsonl": "17f347dc51477c50d4efb83959dbb7c56297aba886e5544ee2aaed3024813465"
+    }
+  },
+  "audits": {
+    "train_questions": 47075,
+    "validation_questions": 172,
+    "train_validation_overlap": 0,
+    "train_multiarith_overlap": 0,
+    "train_svamp_overlap": 0
+  },
+  "training": {
+    "steps": 3000,
+    "seed": 83173,
+    "batch": 8,
+    "sequence": 192,
+    "optimizer": "AdamW, beta .9/.95, eps 1e-8, weight decay .01, clip norm 1",
+    "peak_lr": 6e-05,
+    "warmup": 50,
+    "schedule": "cosine to 15%",
+    "replay": "30% of packed math rows sampled from the v2 training set; one original general-chat row per batch of eight"
+  },
+  "selection": "Minimum held-out loss on 10 fixed batches of eight, every 500 steps; external benchmarks never choose checkpoints.",
+  "precision_selection": "Use INT8 if exact-answer accuracy on the 172-question held-out development set is no more than two percentage points below FP32.",
+  "evaluation": "Reuse the exact v1 scorer, zero-shot prompt suffix, greedy decode and 128-token output cap. Report all 180 MultiArith and all 1000 SVAMP records.",
+  "limitations": [
+    "Both external benchmarks are now exploratory: their earlier results informed the data strategy. No untouched confirmatory test or leaderboard claim.",
+    "Original pretraining has not been independently decontaminated.",
+    "Integer-only curriculum; excludes fractional inputs/constants, noninteger or negative answers, and intermediates over 2000.",
+    "Single training seed; inferred semantic validity of quantity replacements is not guaranteed."
+  ],
+  "augmentation": "Use the provided prefix equation, verify it against the training answer, then generate up to 16 numerically verified quantity replacements per training question. Preserve fixed equation constants. Reserve held-out original questions before augmentation.",
+  "decontamination": "Case-fold and remove punctuation/whitespace for overlap tests. Exclude all external benchmark and previous-validation question strings from new training examples and augmentations. Check the full packed set including math replay.",
+  "data_sha256": {
+    "math-train.tok": "82d79f1847e875c4411763b78b2345248e6f3048fac1c68fff1eb42bb1be840a",
+    "math-train.mask": "c433e77dad32318a576a4ffc9ee1e691a2fdd7875cdc7d5240f601ee1a29672c",
+    "math-valid.tok": "3e1856c6ddffb4263a75959a6eee5c5d8555180029dbe3d7005bb8877ab0e182",
+    "math-valid.mask": "e1d2fdde756fef1fa5f38d3999e449238993793efabae3bba44740be9bd8278c",
+    "math-manifest.json": "6df039ade97dd20007fa8418909772d21553387cc4787efbc4134aa56bbc6446",
+    "development.json": "44173db1ad8109058264001829bff0f2b79c56142a2349161722932f06eba3f7"
+  },
+  "reproduction": "Portable preparation reproduced all frozen file hashes; complete packed mask and normalized-question overlap audits passed.",
+  "outcome": {
+    "completed_steps": 3000,
+    "selected_step": 1500,
+    "selected_validation_loss": 0.40139288604259493,
+    "training_seconds": 862.6802098751068,
+    "development": {
+      "total": 172,
+      "before_correct": 6,
+      "fp32_correct": 67,
+      "int8_correct": 60
+    },
+    "chosen_precision": "float32",
+    "precision_selected_before_external_evaluation": true
+  },
+  "benchmark_results": {
+    "MultiArith": {
+      "correct": 129,
+      "total": 180
+    },
+    "SVAMP": {
+      "correct": 103,
+      "total": 1000
+    }
+  },
+  "release_choice": "Recommend v2 by default for 48 MiB model files and 130/180 targeted accuracy. Keep v3 available: 129/180 MultiArith and 103/1000 SVAMP, with 115 MiB float32 files. This product default uses exploratory results; checkpoint selection used held-out loss."
+}

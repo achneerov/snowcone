@@ -1,0 +1,4 @@
+{"event":"loaded","seconds":6.354333958}
+{"event":"generated","prompt":"What is 12 + 7?","text":"12 + 7 = 19. Answer: 19"}
+{"event":"generated","prompt":"A shop has 4 boxes with 6 pencils each. It sells 5 pencils. How many remain?","text":"4 * 6 = 24. 24 - 5 = 19. Answer: 19"}
+{"event":"recovered_after_error","text":"2 + 2 = 4. Answer: 4"}

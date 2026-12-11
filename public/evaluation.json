@@ -7,8 +7,8 @@
     "model_sha256": "9f8d383484475ed4f447acb6e78184aa64f67a7219e0305d375329181a04346b"
   },
   "candidate": {
-    "correct": 130,
-    "model_sha256": "716052a9dc53250c20bffbd0f252443140d15f220468236a0fd96dde056372fe"
+    "correct": 129,
+    "model_sha256": "8334728fe1701a111de61117c25693439fd6201680fd4413fe9f83d1fc4f4b97"
   },
   "decode": {
     "temperature": 0,
@@ -16,9 +16,9 @@
     "prompt_suffix": "\nSolve step by step. End with Answer: <number>."
   },
   "engine": "ONNX Runtime CPU 1.32.0; deployed model uses onnxruntime-web 1.31.1 WASM",
-  "interpretation": "Strong targeted MultiArith gain after v1 diagnosis, but weak transfer to the separate SVAMP challenge set. Neither score establishes broad reasoning.",
-  "protocol_url": "https://github.com/achneerov/snowcone/blob/main/experiments/math-v2/protocol.json",
-  "raw_results_url": "https://github.com/achneerov/snowcone/tree/main/experiments/math-v2/results",
+  "interpretation": "V2 is recommended for its compact files and targeted MultiArith performance. V3 improves SVAMP transfer but remains unreliable and requires float32 files. All external results are exploratory after iterative data choices; development loss selected individual checkpoints.",
+  "protocol_url": "https://github.com/achneerov/snowcone/blob/main/experiments/math-v3/protocol.json",
+  "raw_results_url": "https://github.com/achneerov/snowcone/tree/main/experiments/math-v3/results",
   "svamp": {
     "total": 1000,
     "dataset_sha256": "d9d3becb249a5c72764a7345de016014d73c12e93a9667af9a24ce9295467722",
@@ -27,20 +27,36 @@
       "model_sha256": "9f8d383484475ed4f447acb6e78184aa64f67a7219e0305d375329181a04346b"
     },
     "candidate": {
-      "correct": 29,
-      "model_sha256": "716052a9dc53250c20bffbd0f252443140d15f220468236a0fd96dde056372fe"
+      "correct": 103,
+      "model_sha256": "8334728fe1701a111de61117c25693439fd6201680fd4413fe9f83d1fc4f4b97"
     }
   },
   "history": {
     "math-v1": {
       "multiarith_correct": 4,
-      "total": 180
+      "total": 180,
+      "svamp_correct": 22,
+      "svamp_total": 1000
     },
     "math-v2": {
       "multiarith_correct": 130,
       "total": 180,
       "svamp_correct": 29,
       "svamp_total": 1000
+    },
+    "math-v3": {
+      "multiarith_correct": 129,
+      "total": 180,
+      "svamp_correct": 103,
+      "svamp_total": 1000
     }
-  }
+  },
+  "previous": {
+    "model_sha256": "716052a9dc53250c20bffbd0f252443140d15f220468236a0fd96dde056372fe",
+    "multiarith_correct": 130,
+    "svamp_correct": 29,
+    "model": "math30m-v2"
+  },
+  "default_model": "math30m-v2",
+  "candidate_model": "math30m-v3"
 }

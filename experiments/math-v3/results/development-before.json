@@ -1,0 +1,1389 @@
+{
+  "benchmark": "development.json",
+  "dataset_sha256": "44173db1ad8109058264001829bff0f2b79c56142a2349161722932f06eba3f7",
+  "model_sha256": "716052a9dc53250c20bffbd0f252443140d15f220468236a0fd96dde056372fe",
+  "temperature": 0,
+  "max_tokens": 128,
+  "correct": 6,
+  "total": 172,
+  "accuracy": 0.03488372093023256,
+  "seconds": 16.14116096496582,
+  "results": [
+    {
+      "index": 0,
+      "prompt": "James has 232 balloons. Amy has 101 balloons. How many more balloons does James have than Amy?\nSolve step by step. End with Answer: <number>.",
+      "expected": "131",
+      "predicted": 232.0,
+      "correct": false,
+      "text": "Maman has 232 balloons because 101 x 2 = 232 Answer: 232"
+    },
+    {
+      "index": 1,
+      "prompt": "Sara has saved 11 quarters from washing cars. How many cents does Sara have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "275",
+      "predicted": 13.0,
+      "correct": false,
+      "text": "11 + 1 = 12. 12 + 1 = 13. Answer: 13"
+    },
+    {
+      "index": 2,
+      "prompt": "A box of books weighs 42 pounds. Each book weighs 3 pounds. How many books are there in the box?\nSolve step by step. End with Answer: <number>.",
+      "expected": "14",
+      "predicted": 135.0,
+      "correct": false,
+      "text": "42 + 3 = 45. 45 * 3 = 135. Answer: 135"
+    },
+    {
+      "index": 3,
+      "prompt": "You have 7 balloons and your friend has 5 balloons. How many more balloons do you have than your friend?\nSolve step by step. End with Answer: <number>.",
+      "expected": "2",
+      "predicted": 7.0,
+      "correct": false,
+      "text": "7 + 5 = 12. 12 - 5 = 7. Answer: 7"
+    },
+    {
+      "index": 4,
+      "prompt": "lucy has 212 fish. how many more fish does she need to buy to have 280 fish?\nSolve step by step. End with Answer: <number>.",
+      "expected": "68",
+      "predicted": 58.0,
+      "correct": false,
+      "text": "212 - 2 = 222. 222 / 2 = 58. Answer: 58"
+    },
+    {
+      "index": 5,
+      "prompt": "There are 8 calories in a candy bar. How many calories are there in 3 candy bars?\nSolve step by step. End with Answer: <number>.",
+      "expected": "24",
+      "predicted": 4.0,
+      "correct": false,
+      "text": "8 + 8 = 14. 14 / 3 = 4. Answer: 4"
+    },
+    {
+      "index": 6,
+      "prompt": "If Anne wandered for 3 hours at 2 miles per hour. How far did Anne go?\nSolve step by step. End with Answer: <number>.",
+      "expected": "6",
+      "predicted": 3.0,
+      "correct": false,
+      "text": "The distance from 0 to 3 is 2 miles / 0 = 3 miles. The distance from 0 to 3 is 3 miles / 0 = 3 miles. The distance from 0 to 3 is 3 miles / 0 = 3 miles. Answer: 3"
+    },
+    {
+      "index": 7,
+      "prompt": "There are 9 pencils and 4 rulers in the drawer. Sally took 4 pencils out of the drawer. How many pencils are there now?\nSolve step by step. End with Answer: <number>.",
+      "expected": "5",
+      "predicted": 9.0,
+      "correct": false,
+      "text": "9 - 4 = 5. 5 + 4 = 9. Answer: 9"
+    },
+    {
+      "index": 8,
+      "prompt": "There are 37 short bushes and 30 tall trees currently in the park. Park workers will plant 20 short bushes today. How many short bushes will the park have when the workers are finished?\nSolve step by step. End with Answer: <number>.",
+      "expected": "57",
+      "predicted": 33.0,
+      "correct": false,
+      "text": "The number of short bushes in the park is 37 + 30 = 67. The number of short bushes in the park is 67 - 20 = 51. The number of short bushes in the park is 51 - 20 = 33. Answer: 33"
+    },
+    {
+      "index": 9,
+      "prompt": "Peter has 3 candies stored in boxes. If there are 3 boxes, how many candies must go in each box?\nSolve step by step. End with Answer: <number>.",
+      "expected": "1",
+      "predicted": 0.0,
+      "correct": false,
+      "text": "3 - 3 = 0. 0 / 3 = 0. Answer: 0"
+    },
+    {
+      "index": 10,
+      "prompt": "Mark's father gave him $ 85. Mark bought 10 books, each of which cost $ 5. How much money does Mark have left?\nSolve step by step. End with Answer: <number>.",
+      "expected": "35",
+      "predicted": 80.0,
+      "correct": false,
+      "text": "Mark has $ 85 x 10 = $80. Mark has $80 x 10 = $80. Answer: 80"
+    },
+    {
+      "index": 11,
+      "prompt": "Rachel strolled to Nicholas's house. It is 10 miles from Rachel's house to Nicholas's house. It took Rachel 5 hours to get there. How fast did Rachel go?\nSolve step by step. End with Answer: <number>.",
+      "expected": "2",
+      "predicted": 1.0,
+      "correct": false,
+      "text": "Rachel had 5 hours to get there. It takes Rachel 5 hours to get there, so it takes Rachel 5 hours / 5 hours = 1.5 hours to get there. Answer: 1"
+    },
+    {
+      "index": 12,
+      "prompt": "Keith found 6 seashells, Jessica found 8 seashells, and Tim found 7 seashells on the beach. When they cleaned them, they discovered that 3 were cracked. How many seashells did they find together?\nSolve step by step. End with Answer: <number>.",
+      "expected": "21",
+      "predicted": 10.0,
+      "correct": false,
+      "text": "6 + 7 = 13. 13 - 3 = 10. Answer: 10"
+    },
+    {
+      "index": 13,
+      "prompt": "There are 42 walnut trees and 12 orange trees currently in the park. Park workers had to cut down 13 walnut trees that were damaged. How many walnut trees will be in the park when the workers are finished?\nSolve step by step. End with Answer: <number>.",
+      "expected": "29",
+      "predicted": 4.0,
+      "correct": false,
+      "text": "42 + 12 = 54. 54 / 13 = 4. Answer: 4"
+    },
+    {
+      "index": 14,
+      "prompt": "Jenny sold 24 boxes of Trefoils. How many cases of 8 boxes, plus extra boxes does Jenny need to deliver?\nSolve step by step. End with Answer: <number>.",
+      "expected": "3",
+      "predicted": 328.0,
+      "correct": false,
+      "text": "Jenny sold 24 boxes * 8 = 248 boxes of \u201c. Jenny sold 248 boxes * 8 = 328 cases of total number of boxes Answer: 328"
+    },
+    {
+      "index": 15,
+      "prompt": "There are 7 dogwood trees currently in the park. Park workers will plant 5 dogwood trees today and 4 dogwood trees tomorrow. It took 8 workers to finish the work. How many dogwood trees will the park have when the workers are finished?\nSolve step by step. End with Answer: <number>.",
+      "expected": "16",
+      "predicted": 24.0,
+      "correct": false,
+      "text": "The number of dog 34 trees is 7*5=35. The number of dog 34 trees is 8*2=16. The number of dog 34 trees is 8*2=16. The number of dog 34 trees is 16+8=24. Answer: 24"
+    },
+    {
+      "index": 16,
+      "prompt": "You want to give your baseball cards to your 5 best friends. You have 455 baseball cards. How many would each get, if you share them equally?\nSolve step by step. End with Answer: <number>.",
+      "expected": "91",
+      "predicted": 69.0,
+      "correct": false,
+      "text": "455 - 5 = 459. 459 / 5 = 69. Answer: 69"
+    },
+    {
+      "index": 17,
+      "prompt": "jane's mom picked cherry tomatoes from their backyard. if she gathered 56 cherry tomatoes and is about to place them in small jars which can contain 8 cherry tomatoes at a time how many jars will she need?\nSolve step by step. End with Answer: <number>.",
+      "expected": "7",
+      "predicted": 58.0,
+      "correct": false,
+      "text": "jane has 56 * 8 = 336 jars. If she has a total of 56 + 8 = 58 41 jars, she will need to be in small jars. Answer: 58"
+    },
+    {
+      "index": 18,
+      "prompt": "Harold has 53 marbles. He gets 16 more from Steve. How many marbles does Harold have in all?\nSolve step by step. End with Answer: <number>.",
+      "expected": "69",
+      "predicted": 53.0,
+      "correct": false,
+      "text": "53 + 16 = 69. 69 - 16 = 53. Answer: 53"
+    },
+    {
+      "index": 19,
+      "prompt": "Each bottle cap costs $ 2. How much do 6 bottle caps cost?\nSolve step by step. End with Answer: <number>.",
+      "expected": "12",
+      "predicted": 2.0,
+      "correct": false,
+      "text": "Answer: 2"
+    },
+    {
+      "index": 20,
+      "prompt": "Jennifer has 72 cards. 61 are eaten by a hippopotamus. How many cards will Jennifer have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "11",
+      "predicted": 25.0,
+      "correct": false,
+      "text": "62 - 61 = 5. 5 * 5 = 25. Answer: 25"
+    },
+    {
+      "index": 21,
+      "prompt": "Paula has 6 boxes of peanuts. Each box holds 4 peanuts. How many peanuts does Paula have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "24",
+      "predicted": 6.0,
+      "correct": false,
+      "text": "6 * 4 = 24. 24 / 4 = 6. Answer: 6"
+    },
+    {
+      "index": 22,
+      "prompt": "Jessica has 3 dozen red marbles. Sandy has 4 times more red marbles than Jessica. How many red marbles does Sandy have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "144",
+      "predicted": 36.0,
+      "correct": false,
+      "text": "Jessica has 3 x 12 = 36 red marbles. Jessica has 3 x 12 = 36 red marbles. Answer: 36"
+    },
+    {
+      "index": 23,
+      "prompt": "betty also bought 140 shiny blue round stones. if 14 pieces of this stone is in each bracelet how many bracelets of blue shiny round stones will there be?\nSolve step by step. End with Answer: <number>.",
+      "expected": "10",
+      "predicted": 924.0,
+      "correct": false,
+      "text": "140 + 14 = 144. 144 * 14 = 924. Answer: 924"
+    },
+    {
+      "index": 24,
+      "prompt": "Joan grew 24 pumpkins, Keith grew 42 pumpkins, and Alyssa grew 13 pumpkins. They worked for 34 days on the farm. How many pumpkins did they grow in all?\nSolve step by step. End with Answer: <number>.",
+      "expected": "79",
+      "predicted": 24.0,
+      "correct": false,
+      "text": "Joan has 24 + 13 = 35 to grow. They also have 35 - 13 = 24 to grow. Answer: 24"
+    },
+    {
+      "index": 25,
+      "prompt": "There are 33 walnut trees currently in the park. Park workers will plant 44 more walnut trees today. How many walnut trees will the park have when the workers are finished?\nSolve step by step. End with Answer: <number>.",
+      "expected": "77",
+      "predicted": 125.0,
+      "correct": false,
+      "text": "There are 33 + 44 = 79 wal worksheets in the park. So, the park has 79 + 44 = 125 wal worksheets in the park. Answer: 125"
+    },
+    {
+      "index": 26,
+      "prompt": "Jason has 43 blue and 16 red marbles. Tom has 24 blue marbles. How many blue marbles do they have in all?\nSolve step by step. End with Answer: <number>.",
+      "expected": "67",
+      "predicted": 49.0,
+      "correct": false,
+      "text": "J 47 + 16 = 73. 73 - 24 = 49. Answer: 49"
+    },
+    {
+      "index": 27,
+      "prompt": "There are 46 rulers in the drawer. Tim took 25 rulers from the drawer. How many rulers are now in the drawer?\nSolve step by step. End with Answer: <number>.",
+      "expected": "21",
+      "predicted": 46.0,
+      "correct": false,
+      "text": "46 + 25 = 69. 69 - 25 = 46. Answer: 46"
+    },
+    {
+      "index": 28,
+      "prompt": "Beka flew 873 miles to visit her aunt. Jackson flew 563 miles to visit his aunt. How many more miles did Beka fly than Jackson?\nSolve step by step. End with Answer: <number>.",
+      "expected": "310",
+      "predicted": 563.0,
+      "correct": false,
+      "text": "Malry flew 563 miles to the aunt. 2 + 563 miles to the aunt. 2 + 563 miles to the aunt. 2 + 563 miles to the aunt. 2 + 563 miles to the aunt. 2 + 563 miles to the aunt. 2 + 563 miles to the aunt. 2 + 563 miles to the aunt. 2 + 563 miles to the aunt. 2 + 563 miles to the aunt. 2 + 563 miles to the aunt. 2 + 563 miles to the aunt. 2 + 563 miles"
+    },
+    {
+      "index": 29,
+      "prompt": "Norma has 88 cards. She loses 70. How many cards will Norma have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "18",
+      "predicted": 88.0,
+      "correct": false,
+      "text": "88 - 70 = 24. 88 * 0 = 88. Answer: 88"
+    },
+    {
+      "index": 30,
+      "prompt": "a pet supply store has 600 bags of dog food and 327 bags of cat food. how many more bags of dog food are there than cat food?\nSolve step by step. End with Answer: <number>.",
+      "expected": "273",
+      "predicted": 6.0,
+      "correct": false,
+      "text": "The number of bags of dog food in 600 is 600-327 = 9.8 If the number of bags of dog food in the 327 bags is 327-327 = 6, then the number of bags of dog food in the 327 bags is 6+327 = 63.8 The number of bags of dog food in the 327 bags is 63-327 = 6.8 Answer: 6"
+    },
+    {
+      "index": 31,
+      "prompt": "Mark sprinted 24 miles at 6 miles per hour. How long did Mark sprint?\nSolve step by step. End with Answer: <number>.",
+      "expected": "4",
+      "predicted": 12.0,
+      "correct": false,
+      "text": "Mark geographicinted 24 miles/ hour * 6 miles/hour = 6 miles/hour.\nSample = 6 miles/hour * 6 miles/hour = 12 miles/hour. Answer: 12"
+    },
+    {
+      "index": 32,
+      "prompt": "Rose has 9 apples and 12 erasers. If she shares the apples among 3 friends, how many apples does each friend get?\nSolve step by step. End with Answer: <number>.",
+      "expected": "3",
+      "predicted": 1.0,
+      "correct": false,
+      "text": "9 - 12 = 1. 1 / 3 = 1. Answer: 1"
+    },
+    {
+      "index": 33,
+      "prompt": "Mary had 7 nickels in her bank. Her dad gave her 5 more nickels. How many nickels does Mary have now?\nSolve step by step. End with Answer: <number>.",
+      "expected": "12",
+      "predicted": 7.0,
+      "correct": false,
+      "text": "7 + 5 = 12. 12 - 5 = 7. Answer: 7"
+    },
+    {
+      "index": 34,
+      "prompt": "Eugene has 51 pencils. He gets 6 more from Joyce. How many pencils does Eugene have in all?\nSolve step by step. End with Answer: <number>.",
+      "expected": "57",
+      "predicted": 800.0,
+      "correct": false,
+      "text": "Eu91 has 5*6=30 pencils. Eu91 has 30*30=800 pencils. Answer: 800"
+    },
+    {
+      "index": 35,
+      "prompt": "Martha starts with 3 cards. She gets 76 more from Emily. How many cards does Martha end with?\nSolve step by step. End with Answer: <number>.",
+      "expected": "79",
+      "predicted": 50.0,
+      "correct": false,
+      "text": "3 + 76 = 59. 59 - 7 = 50. Answer: 50"
+    },
+    {
+      "index": 36,
+      "prompt": "Tim found 679 seashells and 110 starfish on the beach. He gave 172 of the seashells to Sara. How many seashells does Tim now have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "507",
+      "predicted": 50.0,
+      "correct": false,
+      "text": "Tim found 679 seashells + 110 on the beach = 96 seashells. He gave 172 of the seashells to S 34, so he has 3 + 172 = 50 seashells. Answer: 50"
+    },
+    {
+      "index": 37,
+      "prompt": "bobby ate 26 pieces of candy. then he ate 17 more. how many pieces of candy did bobby eat?\nSolve step by step. End with Answer: <number>.",
+      "expected": "43",
+      "predicted": 2.0,
+      "correct": false,
+      "text": "Answer: 2"
+    },
+    {
+      "index": 38,
+      "prompt": "Marie starts with 95 erasers. She loses 42. How many erasers does Marie end with?\nSolve step by step. End with Answer: <number>.",
+      "expected": "53",
+      "predicted": 51.0,
+      "correct": false,
+      "text": "95 - 42 = 51. Answer: 51"
+    },
+    {
+      "index": 39,
+      "prompt": "Sandy grew 8 carrots and 7 turnips. Mary grew 6 carrots. How many carrots did they grow in all?\nSolve step by step. End with Answer: <number>.",
+      "expected": "14",
+      "predicted": 21.0,
+      "correct": false,
+      "text": "Sandy has 8 + 7 = 15 carrots. So, they will have 8 + 15 = 21 carrots in all. Answer: 21"
+    },
+    {
+      "index": 40,
+      "prompt": "mrs. hilt wants to make a border around her garden. she needs 125 rocks to complete the border. she has 64 rocks. how many more rocks does she need to complete the border?\nSolve step by step. End with Answer: <number>.",
+      "expected": "61",
+      "predicted": 390.0,
+      "correct": false,
+      "text": "125 - 64 = 15. 125 * 15 = 390. Answer: 390"
+    },
+    {
+      "index": 41,
+      "prompt": "179 birds were sitting in a tree. 38 more birds flew up to the tree. how many birds were there altogether in the tree?\nSolve step by step. End with Answer: <number>.",
+      "expected": "217",
+      "predicted": 76.0,
+      "correct": false,
+      "text": "38 + 38 = 76. 1 * 76 = 76. Answer: 76"
+    },
+    {
+      "index": 42,
+      "prompt": "Melanie had 19 dimes in her bank. Her dad gave her 39 dimes and her mother gave her 25 dimes. How many dimes does Melanie have now?\nSolve step by step. End with Answer: <number>.",
+      "expected": "83",
+      "predicted": 17.0,
+      "correct": false,
+      "text": "19 + 39 = 56. 56 - 39 = 17. Answer: 17"
+    },
+    {
+      "index": 43,
+      "prompt": "The school is planning a field trip. There are 180 students and 60 seats on each school bus. How many buses are needed to take the trip?\nSolve step by step. End with Answer: <number>.",
+      "expected": "3",
+      "predicted": 1.0,
+      "correct": false,
+      "text": "180 + 60 = 130. 130 / 60 = 1. Answer: 1"
+    },
+    {
+      "index": 44,
+      "prompt": "Charles has 25 Skittles. Diana takes 7 away. How many Skittles will Charles have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "18",
+      "predicted": 4.0,
+      "correct": false,
+      "text": "25 + 7 = 32. 32 / 7 = 4. Answer: 4"
+    },
+    {
+      "index": 45,
+      "prompt": "There are 107 walnut trees currently in the park. Park workers will plant 104 walnut trees today. How many walnut trees will the park have when the workers are finished?\nSolve step by step. End with Answer: <number>.",
+      "expected": "211",
+      "predicted": 280.0,
+      "correct": false,
+      "text": "There are 107 + 104 = 280 wal worksheet trees in the park. So, the park has a total of 107 + 104 = 280 wal worksheet trees. Answer: 280"
+    },
+    {
+      "index": 46,
+      "prompt": "rosa had 67 flowers. andre gave her some more flowers. now rosa has 90 flowers. how many flowers did andre give to rosa?\nSolve step by step. End with Answer: <number>.",
+      "expected": "23",
+      "predicted": 71.0,
+      "correct": false,
+      "text": "67 - 6 = 61. 61 + more = 71. Answer: 71"
+    },
+    {
+      "index": 47,
+      "prompt": "Joan grew 29 carrots and 14 watermelons. Jessica grew 11 carrots. How many carrots did they grow in all?\nSolve step by step. End with Answer: <number>.",
+      "expected": "40",
+      "predicted": 21.0,
+      "correct": false,
+      "text": "Joan + 14 watermelons = 21. 7 + 14 = 21. Answer: 21"
+    },
+    {
+      "index": 48,
+      "prompt": "If Norma wandered for 5 hours at 3 miles per hour. How far did Norma go?\nSolve step by step. End with Answer: <number>.",
+      "expected": "15",
+      "predicted": 3.0,
+      "correct": false,
+      "text": "Midday, worksheetsan wandered for 5 hours * 3 miles per hour = 3 miles. So, worksheetsan wandered for 5 hours * 3 miles per hour = 3 miles. Answer: 3"
+    },
+    {
+      "index": 49,
+      "prompt": "If there are 7 eggs in a box and Daniel puts 4 more eggs inside, how many eggs are in the box?\nSolve step by step. End with Answer: <number>.",
+      "expected": "11",
+      "predicted": 7.0,
+      "correct": false,
+      "text": "7 - 4 = 3. 3 + 4 = 7. Answer: 7"
+    },
+    {
+      "index": 50,
+      "prompt": "Joan found 6 seashells and Jessica found 8 seashells on the beach. How many seashells did they find together?\nSolve step by step. End with Answer: <number>.",
+      "expected": "14",
+      "predicted": 2.0,
+      "correct": false,
+      "text": "6 + Jessica = 6 seashells. Joan found 8 seashells on the beach, so they found 8 - 8 = 2 seashells. Answer: 2"
+    },
+    {
+      "index": 51,
+      "prompt": "There are 77 apples in a box. Louise has 9 apples in a bag. Scott takes 75 apples out of the box. How many apples are left in the box?\nSolve step by step. End with Answer: <number>.",
+      "expected": "2",
+      "predicted": 0.0,
+      "correct": false,
+      "text": "77 - 75 = 25. 25 - 75 = 0. Answer: 0"
+    },
+    {
+      "index": 52,
+      "prompt": "There are 8 oranges. 8 oranges more are added. How many are there total?\nSolve step by step. End with Answer: <number>.",
+      "expected": "16",
+      "predicted": 408.0,
+      "correct": false,
+      "text": "8 * 8 = 64. 8 * 64 = 408. Answer: 408"
+    },
+    {
+      "index": 53,
+      "prompt": "2 birds were sitting on the fence. 4 more birds came to join them. how many birds are sitting on the fence?\nSolve step by step. End with Answer: <number>.",
+      "expected": "6",
+      "predicted": 1.0,
+      "correct": false,
+      "text": "The total number of birds is 4 + 4 = 8 birds. The total number of birds is 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 =1 Answer: 1"
+    },
+    {
+      "index": 54,
+      "prompt": "ethan has 31 presents. alissa has 22 more than ethan. how many presents does alissa have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "53",
+      "predicted": 69.0,
+      "correct": false,
+      "text": "31 + 22 = 51. 51 + 22 = 69. Answer: 69"
+    },
+    {
+      "index": 55,
+      "prompt": "There are 8 marbles in each box. How many marbles are in 6 boxes?\nSolve step by step. End with Answer: <number>.",
+      "expected": "48",
+      "predicted": 48.0,
+      "correct": true,
+      "text": "8 * 6 = 48. Answer: 48"
+    },
+    {
+      "index": 56,
+      "prompt": "There are 7 students in the class and 42 apples. If the apples are divided equally among the students, how many does each student get?\nSolve step by step. End with Answer: <number>.",
+      "expected": "6",
+      "predicted": 0.0,
+      "correct": false,
+      "text": "7 - 7 = 0. 0 / 42 = 0. Answer: 0"
+    },
+    {
+      "index": 57,
+      "prompt": "There are 9 students in the class and 81 tickets. If the tickets are divided equally among the students, how many does each student get?\nSolve step by step. End with Answer: <number>.",
+      "expected": "9",
+      "predicted": 1.0,
+      "correct": false,
+      "text": "9 - 8 = 1. 1 / 1 = 1. Answer: 1"
+    },
+    {
+      "index": 58,
+      "prompt": "My car gets 20 miles per gallon of gas. How many miles can I drive on 5 gallons of gas?\nSolve step by step. End with Answer: <number>.",
+      "expected": "100",
+      "predicted": 20.0,
+      "correct": false,
+      "text": "To find out how many miles can I drive on 5 gallons of gas, we need to find out how many miles can I drive on 5 gallons of gas. Since I can drive 20 miles per gallon of gas, I can drive 20 miles per gallon of gas. Answer: 20"
+    },
+    {
+      "index": 59,
+      "prompt": "A restaurant sold 8 pies every day for a week. How many pies were sold during the week?\nSolve step by step. End with Answer: <number>.",
+      "expected": "56",
+      "predicted": 72.0,
+      "correct": false,
+      "text": "8 * 8 = 64. 64 + 8 = 72. Answer: 72"
+    },
+    {
+      "index": 60,
+      "prompt": "warren has 252 guests coming to his party. each table will hold 4 guests. how many tables will he need?\nSolve step by step. End with Answer: <number>.",
+      "expected": "63",
+      "predicted": 69.0,
+      "correct": false,
+      "text": "252 - 25 = 243. 243 / 4 = 69. Answer: 69"
+    },
+    {
+      "index": 61,
+      "prompt": "Virginia starts with 96 eggs. Amy takes 3 away. How many eggs does Virginia end with?\nSolve step by step. End with Answer: <number>.",
+      "expected": "93",
+      "predicted": 87.0,
+      "correct": false,
+      "text": "96 - 3 = 87. Answer: 87"
+    },
+    {
+      "index": 62,
+      "prompt": "If Victor split 25 Skittles between 5 people in her class and kept the left overs, how many Skittles did each classmate get?\nSolve step by step. End with Answer: <number>.",
+      "expected": "5",
+      "predicted": 0.0,
+      "correct": false,
+      "text": "5 - 5 = 0. 0 / 25 = 0. Answer: 0"
+    },
+    {
+      "index": 63,
+      "prompt": "Sara had 21 quarters in her bank. Her dad gave her 49 more quarters. How many quarters does she have now?\nSolve step by step. End with Answer: <number>.",
+      "expected": "70",
+      "predicted": 17.0,
+      "correct": false,
+      "text": "21 + 49 = 66. 66 - 49 = 17. Answer: 17"
+    },
+    {
+      "index": 64,
+      "prompt": "Melanie picked 4 plums, Dan picked 9 plums, and Sally picked 3 plums from the plum tree. How many plums were picked in total?\nSolve step by step. End with Answer: <number>.",
+      "expected": "16",
+      "predicted": 153.0,
+      "correct": false,
+      "text": "4 + 9 = 13. 13 * 13 = 153. Answer: 153"
+    },
+    {
+      "index": 65,
+      "prompt": "Misha has 34 dollars. How many more dollars does she have to earn to have 47 dollars?\nSolve step by step. End with Answer: <number>.",
+      "expected": "13",
+      "predicted": 68.0,
+      "correct": false,
+      "text": "34 + 34 = 68. Answer: 68"
+    },
+    {
+      "index": 66,
+      "prompt": "Keith picked 3 pears and Jason picked 2 pears from the pear tree. Joan picked 5 apples from the apple tree. How many pears were picked in total?\nSolve step by step. End with Answer: <number>.",
+      "expected": "5",
+      "predicted": 14.0,
+      "correct": false,
+      "text": "3 * 3 = 9. 9 + 5 = 14. Answer: 14"
+    },
+    {
+      "index": 67,
+      "prompt": "Tessa has 4 apples. Anita gave her 5 more. She needs 10 apples to make a pie. Does she have enough to make a pie?\nSolve step by step. End with Answer: <number>.",
+      "expected": "9",
+      "predicted": 10.0,
+      "correct": false,
+      "text": "Answer: 10"
+    },
+    {
+      "index": 68,
+      "prompt": "Mike went to 15 basketball games this year, but missed 41. He went to 39 games last year. How many basketball games did Mike go to in total?\nSolve step by step. End with Answer: <number>.",
+      "expected": "54",
+      "predicted": 51.0,
+      "correct": false,
+      "text": "Mike and 39 are both 2 + 39 = 45. Mike and 39 are both 2 + 39 = 45. Mike and 39 are both 2 + 45 = 51. Answer: 51"
+    },
+    {
+      "index": 69,
+      "prompt": "Maria has 3 boxes of eggs. Each box holds 7 eggs and there are 8 boxes in a case. How many eggs does Maria have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "21",
+      "predicted": 147.0,
+      "correct": false,
+      "text": "3 * 7 = 21. 21 * 7 = 147. Answer: 147"
+    },
+    {
+      "index": 70,
+      "prompt": "Fred grew 38 cantelopes. Tim grew 44 cantelopes. How many cantelopes did they grow in total?\nSolve step by step. End with Answer: <number>.",
+      "expected": "82",
+      "predicted": 45.0,
+      "correct": false,
+      "text": "Sarah has 38 - 44 = 0. 1 + 44 = 45. Answer: 45"
+    },
+    {
+      "index": 71,
+      "prompt": "Carlos has 58 blocks. He gives 21 to Rachel. How many blocks will Carlos have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "37",
+      "predicted": 37.0,
+      "correct": true,
+      "text": "58 - 21 = 37. Answer: 37"
+    },
+    {
+      "index": 72,
+      "prompt": "Anna collects 6 blocks. Anna's father gives Anna 8 more. How many blocks does Anna have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "14",
+      "predicted": 168.0,
+      "correct": false,
+      "text": "6 + 8 = 14. 14 * 14 = 168. Answer: 168"
+    },
+    {
+      "index": 73,
+      "prompt": "Jason grew 23 watermelons and 18 turnips. Nancy grew 28 watermelons. How many watermelons did they grow in total?\nSolve step by step. End with Answer: <number>.",
+      "expected": "51",
+      "predicted": 58.0,
+      "correct": false,
+      "text": "J 47 - 18 = 35 watermelons. So, they will have a total of 23 + 35 = 58 watermelons in total. Answer: 58"
+    },
+    {
+      "index": 74,
+      "prompt": "There are 54 scissors in the drawer. Keith placed 22 scissors in the drawer. How many scissors are now there in all?\nSolve step by step. End with Answer: <number>.",
+      "expected": "76",
+      "predicted": 1.0,
+      "correct": false,
+      "text": "54 - 22 = 30. 30 / 30 = 1. Answer: 1"
+    },
+    {
+      "index": 75,
+      "prompt": "There are 4 walnut trees currently in the park. Park workers will plant 6 walnut trees today. How many walnut trees will the park have when the workers are finished?\nSolve step by step. End with Answer: <number>.",
+      "expected": "10",
+      "predicted": 32.0,
+      "correct": false,
+      "text": "The park has 4 + 6 = 10 wal worksheet trees. The park has 10 + 6 = 16 wal worksheet trees. The park has 16 + 16 = 32 wal worksheet trees. Answer: 32"
+    },
+    {
+      "index": 76,
+      "prompt": "Jessica is baking a cake. The recipe calls for 8 cups of flour and 2 cups of sugar. She already put in 4 cups of flour. How many cups of flour does she need to add?\nSolve step by step. End with Answer: <number>.",
+      "expected": "4",
+      "predicted": 24.0,
+      "correct": false,
+      "text": "The amount of flour in the cake is 8 cups * 2 cups = 16 cups of flour. The amount of flour in the flour is 2 cups * 2 cups = 8 cups of flour. The total amount of flour in the flour is 8 cups + 8 cups + 8 cups + 8 cups + 8 cups = 24 cups of flour. Answer: 24"
+    },
+    {
+      "index": 77,
+      "prompt": "marcus has 210 baseball cards. he has 58 more than carter. how many baseball cards does carter have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "152",
+      "predicted": 118.0,
+      "correct": false,
+      "text": "m 47 + 58 = 118. 210 * 1 = 118. Answer: 118"
+    },
+    {
+      "index": 78,
+      "prompt": "Marie can bike at a speed of 12 miles an hour. How far can she bike in 31 hours?\nSolve step by step. End with Answer: <number>.",
+      "expected": "372",
+      "predicted": 39.0,
+      "correct": false,
+      "text": "First find the distance she bike bike bike in 31 hours: 12 miles/ 39 hours = 3 miles/ 39 hours Then divide the distance she bike bike bike bike bike bike bike bike bike bike bike bike bike bike bike bike bike bike bike bike bike bike bike bike bike bike bike bike bike bike bike bike bike bike bike bike bike bike bike bike bike bike bike bike bike bike bike bike b"
+    },
+    {
+      "index": 79,
+      "prompt": "Edward starts with 92 eggs. He gives 40 to Phillip. How many eggs does Edward end with?\nSolve step by step. End with Answer: <number>.",
+      "expected": "52",
+      "predicted": 48.0,
+      "correct": false,
+      "text": "92 - 40 = 48. Answer: 48"
+    },
+    {
+      "index": 80,
+      "prompt": "Benny goes to lunch with Sally and Sandy. The total bill came to 15 dollars. They decided to equally split up the bill, how much will each person have to pay?\nSolve step by step. End with Answer: <number>.",
+      "expected": "5",
+      "predicted": 700.0,
+      "correct": false,
+      "text": "Sally and Sally are 2 * 15 = 30 dollars. They are also 30 * 30 = 900 dollars. They are also 30 + 900 = 700 dollars. Answer: 700"
+    },
+    {
+      "index": 81,
+      "prompt": "Sara grew 43 pumpkins, but the rabbits ate 23 pumpkins. How many pumpkins does Sara have left?\nSolve step by step. End with Answer: <number>.",
+      "expected": "20",
+      "predicted": 1.0,
+      "correct": false,
+      "text": "S26 - 23 = 12. 12 - 23 = 1. Answer: 1"
+    },
+    {
+      "index": 82,
+      "prompt": "It took Amanda 5 hours to stroll to Kimberly's house at 2 miles per hour. How far is it between Amanda's house and Kimberly's house?\nSolve step by step. End with Answer: <number>.",
+      "expected": "10",
+      "predicted": 125.0,
+      "correct": false,
+      "text": "The number of hours Am 43 + 5 = 51 hours is 2 * 51 = 125 hours. Answer: 125"
+    },
+    {
+      "index": 83,
+      "prompt": "Jack starts with 62 marbles. He shares 33 with Rebecca. How many marbles does Jack end with?\nSolve step by step. End with Answer: <number>.",
+      "expected": "29",
+      "predicted": 29.0,
+      "correct": true,
+      "text": "62 - 33 = 29. Answer: 29"
+    },
+    {
+      "index": 84,
+      "prompt": "13 ducks are swimming in a lake. 20 more ducks come to join them. how many ducks are swimming in the lake?\nSolve step by step. End with Answer: <number>.",
+      "expected": "33",
+      "predicted": 2.0,
+      "correct": false,
+      "text": "20 + 20 = 40. 40 / 20 = 2. Answer: 2"
+    },
+    {
+      "index": 85,
+      "prompt": "Sandy grew 51 pumpkins. Mike grew 23 pumpkins. How many pumpkins did they grow in total?\nSolve step by step. End with Answer: <number>.",
+      "expected": "74",
+      "predicted": 102.0,
+      "correct": false,
+      "text": "Mike + 51 = 111. 111 - 1 = 102. Answer: 102"
+    },
+    {
+      "index": 86,
+      "prompt": "There are 7 crayons in the drawer and 6 crayons on the desk. Sam placed 4 crayons and 8 scissors on the desk. How many crayons are now there in total?\nSolve step by step. End with Answer: <number>.",
+      "expected": "17",
+      "predicted": 210.0,
+      "correct": false,
+      "text": "7 + 8 = 15. 15 * 15 = 210. Answer: 210"
+    },
+    {
+      "index": 87,
+      "prompt": "Theresa has 32 crayons. Janice has 12 crayons. She shares 13 with Nancy. How many crayons will Theresa have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "19",
+      "predicted": 6.0,
+      "correct": false,
+      "text": "Theresa has 32 crayons - 12 crayons = 18 crayons. Theresa has 32 crayons / 18 crayons = 6 crayons. Answer: 6"
+    },
+    {
+      "index": 88,
+      "prompt": "shannon brenda's neighbor joined brenda in making bracelets. she brought 48 heart-shaped stones and wanted to have 8 of this type of stone in each of the bracelet she makes. how many bracelets with heart-shaped stones can shannon make?\nSolve step by step. End with Answer: <number>.",
+      "expected": "6",
+      "predicted": 56.0,
+      "correct": false,
+      "text": "She has a total of 8*8 = 64 heart- cms in the bracelet she makes. She has a total of 8*8 = 64 heart- cms in the bracelet she makes. She has a total of 8+64 = 56 bracelet she makes. Answer: 56"
+    },
+    {
+      "index": 89,
+      "prompt": "Scott has 4 tickets. Ernest has with 9 tickets. Ernest finds another 72. How many tickets does Ernest end with?\nSolve step by step. End with Answer: <number>.",
+      "expected": "81",
+      "predicted": 62.0,
+      "correct": false,
+      "text": "Answer: 62"
+    },
+    {
+      "index": 90,
+      "prompt": "white t-shirts can be purchased in packages of 6 if mom buys 71 packages how many white t-shirts will she have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "426",
+      "predicted": 11.0,
+      "correct": false,
+      "text": "71 - 6 = 67. 67 / 6 = 11. Answer: 11"
+    },
+    {
+      "index": 91,
+      "prompt": "5 red peaches and 14 green peaches are in the basket. how many peaches are in the basket?\nSolve step by step. End with Answer: <number>.",
+      "expected": "19",
+      "predicted": 2.0,
+      "correct": false,
+      "text": "Answer: 2"
+    },
+    {
+      "index": 92,
+      "prompt": "brian has 0 fewer oranges than marcie. marcie has 12 oranges. how many oranges does brian have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "12",
+      "predicted": 936.0,
+      "correct": false,
+      "text": "m94 - 12 = 96. 96 * 36 = 936. Answer: 936"
+    },
+    {
+      "index": 93,
+      "prompt": "4 birds are sitting on a branch. 1 flies away. how many birds are left on the branch?\nSolve step by step. End with Answer: <number>.",
+      "expected": "3",
+      "predicted": 0.0,
+      "correct": false,
+      "text": "1 - 1 = 0. 0 - 1 = 0. Answer: 0"
+    },
+    {
+      "index": 94,
+      "prompt": "mrs. hilt made 5 rice krispie treats. she used 8 large marshmallows and 10 mini marshmallows. how many marshmallows did she use altogether?\nSolve step by step. End with Answer: <number>.",
+      "expected": "18",
+      "predicted": 25.0,
+      "correct": false,
+      "text": "The number of m worksheetlls in the m worksheetllow is 5 + 10 + 10 = 25 m worksheetlls. The number of m worksheetlls in the m worksheetllow is 5 + 10 + 10 = 25 m worksheetlls. Answer: 25"
+    },
+    {
+      "index": 95,
+      "prompt": "jose has 28 chickens and 18 ducks. how many fowls does he have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "46",
+      "predicted": 46.0,
+      "correct": true,
+      "text": "28 + 18 = 46. Answer: 46"
+    },
+    {
+      "index": 96,
+      "prompt": "alex had some candles for his jack o'lanterns. he used 32 of them. now he has 12 left. how many candles did alex have to start with?\nSolve step by step. End with Answer: <number>.",
+      "expected": "44",
+      "predicted": 2.0,
+      "correct": false,
+      "text": "After the first 24, he used 32 - 12 = 24 candles. After the second 24, he used 24 - 24 = 2 candles. After the third 24, he used 2 * 2 = 4 candles. After the third 24, he used 4 * 2 = 8 candles. After the third 24, he used 8 * 2 = 16 candles. After the third 24, he used 8 * 2 = 16 candles. After the third 24, he used 16 * 2 = 32 candles. After the third 24, he used 32 - 32 = 2 candles. After the third 24, he used 2"
+    },
+    {
+      "index": 97,
+      "prompt": "cindy had 41 pieces of candy. she ate 6 pieces in the morning and 12 more pieces in the afternoon. how many pieces of candy does she have left?\nSolve step by step. End with Answer: <number>.",
+      "expected": "23",
+      "predicted": 29.0,
+      "correct": false,
+      "text": "41 - 6 = 35. 35 - 6 = 29. Answer: 29"
+    },
+    {
+      "index": 98,
+      "prompt": "karen has 252 markers. her mother gives her 34 more markers. karen loses 11 markers. how many markers does she have now?\nSolve step by step. End with Answer: <number>.",
+      "expected": "275",
+      "predicted": 24.0,
+      "correct": false,
+      "text": "Answer: 24"
+    },
+    {
+      "index": 99,
+      "prompt": "upon finishing the treehouse charlie's mother served them freshly baked cookies. if charlie ate 15 cookies his father ate 10 and his mother only ate 5 how many cookies were eaten in total?\nSolve step by step. End with Answer: <number>.",
+      "expected": "30",
+      "predicted": 38.0,
+      "correct": false,
+      "text": "The tree 39 - 10 = 33. 33 + 5 = 38. Answer: 38"
+    },
+    {
+      "index": 100,
+      "prompt": "next in their itinerary was the insectarium home to hundreds of insect species. penny who likes butterflies and ants took pictures of the different species. she was able to capture 60 species of butterflies 15 species of ants and 20 species of other insects. how many species of insects did penny capture?\nSolve step by step. End with Answer: <number>.",
+      "expected": "95",
+      "predicted": 1.0,
+      "correct": false,
+      "text": "The total number of\npenny who has to wait is 60 + 20 = 90. The number of\npenny who has to wait is 90 - 60 = 30. The number of\npenny who has to wait is 30 / 30 = 1. Answer: 1"
+    },
+    {
+      "index": 101,
+      "prompt": "mr. fortree a businessman also gave seedlings for the tree planting activity. if he gave 14 seedlings of cedar and 38 seedlings of pine how many seedlings did he give in total?\nSolve step by step. End with Answer: <number>.",
+      "expected": "52",
+      "predicted": 92.0,
+      "correct": false,
+      "text": "Mr. 36 is the number of cedar and 38 is the number of trees. The number of trees in the tree is 14+38 = 54. The number of trees in the tree is 54+38 = 92. Answer: 92"
+    },
+    {
+      "index": 102,
+      "prompt": "the following week they decided to go to lake huron and lake michigan. during their stay there they caught a total of 30 pikes 40 sturgeons and 75 herrings. how many fishes did they catch from the 2 lakes?\nSolve step by step. End with Answer: <number>.",
+      "expected": "145",
+      "predicted": 900.0,
+      "correct": false,
+      "text": "The number of founts in the 2iot is 30 x 40 = 1200. The number of founts in the 2iot is 75 x 40 = 1200. The number of founts in the 2iot is 75 x 2 = 130. The total number of founts in the 2iot is 130 + 130 = 900. Answer: 900"
+    },
+    {
+      "index": 103,
+      "prompt": "helen the hippo and her friends are preparing for thanksgiving at helen's house. helen baked 435 chocolate chip cookies yesterday and 139 cookies this morning. how many cookies did helen bake?\nSolve step by step. End with Answer: <number>.",
+      "expected": "574",
+      "predicted": 910.0,
+      "correct": false,
+      "text": "The hippo and her friends are planning the hippo and her friends, so they are planning the hippo and her friends. The total number of cookies they are planning is 435 + 139 = 910 cookies. Answer: 910"
+    },
+    {
+      "index": 104,
+      "prompt": "the last place that he went to was the city animal shelter. there he donated some money to make sure the dogs and cats there are being taken care of. if there are 645 cats and 567 dogs there how many animals are there in the shelter?\nSolve step by step. End with Answer: <number>.",
+      "expected": "1212",
+      "predicted": 125.0,
+      "correct": false,
+      "text": "There are 645 cats in the dog's dog, so there are 645 - 645 = 15 dogs. The total number of animals is 645 + 567 = 125 dogs. Answer: 125"
+    },
+    {
+      "index": 105,
+      "prompt": "to carry heavy construction materials they employed 413 red ants and 487 black ants. how many ants did they employ in total?\nSolve step by step. End with Answer: <number>.",
+      "expected": "900",
+      "predicted": 13.0,
+      "correct": false,
+      "text": "13 + 48 = 61. 61 / 4 = 13. Answer: 13"
+    },
+    {
+      "index": 106,
+      "prompt": "the wolves though accustomed to cold weather also wanted to move away from the incoming winter. if there are 43 packs of wolves living in the forest and 31 packs went away how many wolf packs were left in the forest?\nSolve step by step. End with Answer: <number>.",
+      "expected": "12",
+      "predicted": 5.0,
+      "correct": false,
+      "text": "The w worksheetsing is 43-31=15 w worksheetsing. The trees are 43-31=10 w worksheetsing. The trees are 45/10=5 w worksheetsing. Answer: 5"
+    },
+    {
+      "index": 107,
+      "prompt": "rob also matched the london eye which stands at 443 ft and las vegas ' high roller standing at 550 ft. being the tallest ferris wheel in the world how much taller is high roller than the london eye?\nSolve step by step. End with Answer: <number>.",
+      "expected": "107",
+      "predicted": null,
+      "correct": false,
+      "text": "The l worksheet-liter, the most well-pres flash of the l worksheet-liter, is a stunning, l worksheet-liter, and one that's been around for years. The l worksheet-liter, the most well-pres worksheet of the l worksheet-liter, is a stunning, l worksheet-liter, and one that's been around for years. The l worksheet-liter, the most well-pres worksheet of the l worksheet-liter, is a stunning, l worksheet-liter, and one that's been around for years. The l"
+    },
+    {
+      "index": 108,
+      "prompt": "at the end of the cave they found a golden chest. if the chest contains 421 diamonds and 377 rubies how many more diamonds are there than rubies?\nSolve step by step. End with Answer: <number>.",
+      "expected": "44",
+      "predicted": 508.0,
+      "correct": false,
+      "text": "The total number of worksheetonds in the Edward is 421 + 377 = 945. 945 - 945 = 508. Answer: 508"
+    },
+    {
+      "index": 109,
+      "prompt": "for the frosting and final touches willie will need to have 300 lbs. of whipped cream. if he got 149 lbs. of cream from his farm how much more cream is needed to be bought?\nSolve step by step. End with Answer: <number>.",
+      "expected": "151",
+      "predicted": 320.0,
+      "correct": false,
+      "text": "The total amount of coffee in the cups is 300 lbs. of cream = 300 lbs. of cream. The total amount of coffee in the cups is 300 lbs/cups = 320 lbs. of cream. The total amount of coffee in the cups is 320 lbs/cups = 320 lbs. Answer: 320"
+    },
+    {
+      "index": 110,
+      "prompt": "next on her list are the homeless people where she spent a total of $ 900. if she gave $ 325 to the first set of homeless families and $ 260 to the second set of families how much did she give to the last set of homeless families?\nSolve step by step. End with Answer: <number>.",
+      "expected": "315",
+      "predicted": null,
+      "correct": false,
+      "text": "The first set of-edge and third set of-edge and third set of-edge and third set of-edge and third set of-edge and third set of-edge and third set of-edge and third set of-edge and third set of-edge and third set of-edge and third set of-edge and third set of-edge and third set of-edge and third set of-edge and third set of third set of-edge and third set of-edge and third set of third set of-edge and third set"
+    },
+    {
+      "index": 111,
+      "prompt": "lastly andrew tried to compute his expenses for the game night. if he spent $ 9 for each game they played and they played a total of 5 games how much money did he spend that night?\nSolve step by step. End with Answer: <number>.",
+      "expected": "45",
+      "predicted": 81.0,
+      "correct": false,
+      "text": "lastly andrew - 9 = $9. 9 * 9 = 81. Answer: 81"
+    },
+    {
+      "index": 112,
+      "prompt": "her mom also baked some cookies. if she baked 5 pans of cookies and there are 8 cookies per pan how many cookies did her mom bake for her birthday?\nSolve step by step. End with Answer: <number>.",
+      "expected": "40",
+      "predicted": 2.0,
+      "correct": false,
+      "text": "5 + 5 = 10. 10 - 8 = 2. Answer: 2"
+    },
+    {
+      "index": 113,
+      "prompt": "for the roof john would need 2 sets of metal bars for support. if each set has 7 metal bars how many metal bars are there in all?\nSolve step by step. End with Answer: <number>.",
+      "expected": "14",
+      "predicted": 63.0,
+      "correct": false,
+      "text": "2 + 7 = 9. 9 * 7 = 63. Answer: 63"
+    },
+    {
+      "index": 114,
+      "prompt": "for the final touches john wanted to paint the house using the 3 primary colors. if he has 5 liters of paint for each color how many liters of paint does he have in all?\nSolve step by step. End with Answer: <number>.",
+      "expected": "15",
+      "predicted": 100.0,
+      "correct": false,
+      "text": "The number of bags in the house is 5 * 5 = 25. The number of bags in the house is 5 * 25 = 100. The number of bags in the house is 5 * 100 = 300. The number of bags in the house is 5 * 100 = 300. The number of bags in the house is 300 - 300 = 100. Answer: 100"
+    },
+    {
+      "index": 115,
+      "prompt": "at the back of the zoo is a mountain where the birds can roam free in a natural habitat. the children saw 6 types of eagles living on each section of the mountain. if the mountain has 3 sections how many types of eagles did the children see in total?\nSolve step by step. End with Answer: <number>.",
+      "expected": "18",
+      "predicted": 6.0,
+      "correct": false,
+      "text": "The total number of eagles in the-z33 part of the-z33 is 6 types of eagles + 6 types of eagles = 6 types of eagles. The children saw 6 types of eagles + 6 types of eagles = 6 types of eagles. The children saw 6 types of eagles + 6 types of eagles = 6 types of eagles. Answer: 6"
+    },
+    {
+      "index": 116,
+      "prompt": "when she got to school she saw that the school is composed of 9 buildings each having 30 classrooms. how many classrooms does the school have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "270",
+      "predicted": 540.0,
+      "correct": false,
+      "text": "9 + 9 = 18. 18 * 30 = 540. Answer: 540"
+    },
+    {
+      "index": 117,
+      "prompt": "it is harvest season in the country. lewis whose family owns a fruit farm is busy overseeing their farmers while they are harvesting the fruits. his day starts by going to the apple orchard. the farmers reported that they harvest 45 sacks of apples from each of the 8 sections of the orchard daily. how many apples are harvested every day?\nSolve step by step. End with Answer: <number>.",
+      "expected": "360",
+      "predicted": 9.0,
+      "correct": false,
+      "text": "The total number of apples in the orchard is 8 + 8 + 45 = 63. The number of apples in the orchard is 63 / 8 = 9. Answer: 9"
+    },
+    {
+      "index": 118,
+      "prompt": "he also had 8 aquariums for saltwater animals. each aquarium has 64 animals in it. how many saltwater animals does tyler have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "512",
+      "predicted": 1.0,
+      "correct": false,
+      "text": "8 + 8 = 16. 16 / 64 = 1. Answer: 1"
+    },
+    {
+      "index": 119,
+      "prompt": "haley loves to collect things. this year she decided to give away part of her collection as it was taking too much space in her room. 9 of her closest friends like stickers. if she plans to give all of them an equal number of stickers how many will each receive if she has 72 stickers?\nSolve step by step. End with Answer: <number>.",
+      "expected": "8",
+      "predicted": 0.0,
+      "correct": false,
+      "text": "9 - 9 = 0. 0 / 7 = 0. Answer: 0"
+    },
+    {
+      "index": 120,
+      "prompt": "marian also baked oatmeal cookies for her classmates. if she can place 12 cookies on a tray at a time how many trays will she need to prepare 276 oatmeal cookies at a time?\nSolve step by step. End with Answer: <number>.",
+      "expected": "23",
+      "predicted": 6.0,
+      "correct": false,
+      "text": "If she can place 12 cookies on a tray at a time, she will need 276/12 = 27 trays. If she can place 12 cookies on a tray at a time, she will need 276/27 = 6 trays. Answer: 6"
+    },
+    {
+      "index": 121,
+      "prompt": "they also gathered paper to create some star-shaped papier-mache. if each star requires 20 pieces of paper and they had 680 pieces of paper how many stars were they able to make?\nSolve step by step. End with Answer: <number>.",
+      "expected": "34",
+      "predicted": -20.0,
+      "correct": false,
+      "text": "There are 680 / 20 = 24/2=12-20-20-20-20-20-20-20-20-20-20-20-20-20-20-20-20-20-20-20-20-20-20-20-20-20-20-20-20-20-20-20-20-20-20-20-20-20-20-20-20-20-20-20-20-20-20-20-20-20-20-20-20-20-20-20-20-20-20"
+    },
+    {
+      "index": 122,
+      "prompt": "shelby had 92 pieces of candy. she gave 4 pieces each to 9 friends. how many pieces of candy does shelby have left?\nSolve step by step. End with Answer: <number>.",
+      "expected": "56",
+      "predicted": 0.0,
+      "correct": false,
+      "text": "9 - 9 = 0. 0 - 4 = 0. Answer: 0"
+    },
+    {
+      "index": 123,
+      "prompt": "at a store there are 92 computers. 31 are sold. 20 are shipped away to a company. how many computers are left?\nSolve step by step. End with Answer: <number>.",
+      "expected": "41",
+      "predicted": 52.0,
+      "correct": false,
+      "text": "92 - 20 = 72. 72 - 20 = 52. Answer: 52"
+    },
+    {
+      "index": 124,
+      "prompt": "there are 96 trees in a park. 15 of them are huge ancient oaks and another 23 of them are medium-sized fir trees. the rest are saplings. how many saplings are in the park?\nSolve step by step. End with Answer: <number>.",
+      "expected": "58",
+      "predicted": 72.0,
+      "correct": false,
+      "text": "The number of trees in the park is 96-15 = 88 trees. The number of trees in the park is 96-23 = 72 trees. Answer: 72"
+    },
+    {
+      "index": 125,
+      "prompt": "ryan collected 89 leaves. he lost 24 leaves and threw away 43 leaves. how many leaves did ryan have left?\nSolve step by step. End with Answer: <number>.",
+      "expected": "22",
+      "predicted": 22.0,
+      "correct": true,
+      "text": "89 - 24 = 63. 63 - 43 = 22. Answer: 22"
+    },
+    {
+      "index": 126,
+      "prompt": "the music room has 27 violins. there are also 15 flutes. 18 students are in the school band. how many instruments are in the music room?\nSolve step by step. End with Answer: <number>.",
+      "expected": "42",
+      "predicted": 945.0,
+      "correct": false,
+      "text": "27 + 18 = 45. 27 * 45 = 945. Answer: 945"
+    },
+    {
+      "index": 127,
+      "prompt": "there are 45 questions on the math test. 17 questions are word problems. 28 questions are addition and subtraction problems. steve can only answer 38 questions. how many questions did steve leave blank?\nSolve step by step. End with Answer: <number>.",
+      "expected": "7",
+      "predicted": 24.0,
+      "correct": false,
+      "text": "17 + 45 = 62. 62 - 38 = 24. Answer: 24"
+    },
+    {
+      "index": 128,
+      "prompt": "tommy has $ 79. he wants to buy a $ 35 camera. he also wants to buy a $ 59 cd player. how much more money does tommy need?\nSolve step by step. End with Answer: <number>.",
+      "expected": "15",
+      "predicted": 148.0,
+      "correct": false,
+      "text": "The total amount of money he needs is 79 cd * 59 cd = $148. The total amount of money he needs is 79 cd * 59 cd = $148. Answer: 148"
+    },
+    {
+      "index": 129,
+      "prompt": "j.t. has some superhero trading cards. he lost 14 of them. he gave 19 of them to his best friend. now he has 45 cards left. how many cards did j.t. have at first?\nSolve step by step. End with Answer: <number>.",
+      "expected": "78",
+      "predicted": 19.0,
+      "correct": false,
+      "text": "j.t. has 45 cards - 14 = 28 cards. j.t. has 45 cards - 19 of them = 21 cards. j.t. has 45 cards - 21 cards = 19 cards. j.t. has 45 cards - 19 cards = 19 cards. Answer: 19"
+    },
+    {
+      "index": 130,
+      "prompt": "evan has a large collection of books. he gave his best friend 14 books. he gave his little brother 8 books. now evan has 60 books in his collection. how many books did he have at first?\nSolve step by step. End with Answer: <number>.",
+      "expected": "82",
+      "predicted": 58.0,
+      "correct": false,
+      "text": "The total number of books in the books is 14 books + 8 books = 26 books. The total number of books in the books is 26 books + 26 books = 58 books. Answer: 58"
+    },
+    {
+      "index": 131,
+      "prompt": "lou's shoes must sell 80 pairs of shoes each month. they sold 27 pairs last week and 12 pairs this week. how many more pairs of shoes must they sell?\nSolve step by step. End with Answer: <number>.",
+      "expected": "41",
+      "predicted": 2.0,
+      "correct": false,
+      "text": "lou's pairs sold 27 + 12 = 35 pairs of shoes. So, they sold 27 + 12 = 35 pairs of shoes. Therefore, they should sell 35 - 35 = 2 more pairs of shoes than they would have. Answer: 2"
+    },
+    {
+      "index": 132,
+      "prompt": "andy had 31 baseball cards. his dad gave him some more. then andy had 50 baseball cards. how many baseball cards did andy get from his dad?\nSolve step by step. End with Answer: <number>.",
+      "expected": "19",
+      "predicted": 41.0,
+      "correct": false,
+      "text": "31 + 50 = 81. 81 / 2 = 41. Answer: 41"
+    },
+    {
+      "index": 133,
+      "prompt": "carey and pat are moving chairs to the gym. they agreed to move 74 chairs. carey moved 28 chairs. pat has moved 29 chairs. how many more chairs do they have left to move?\nSolve step by step. End with Answer: <number>.",
+      "expected": "17",
+      "predicted": 30.0,
+      "correct": false,
+      "text": "The number of chairs thaty and pat have to 74 chairs is 74 - 74 = 12 chairs. The number of chairs thaty and pat have to 74 chairs is 12 * 3 = 36 chairs. So, they have to 74 - 36 = 30 chairs left to be 74 chairs. Answer: 30"
+    },
+    {
+      "index": 134,
+      "prompt": "charlene made 60 bead necklaces. she sold 16 at a craft fair. she gave 18 to her friends. how many necklaces did charlene have then?\nSolve step by step. End with Answer: <number>.",
+      "expected": "26",
+      "predicted": 216.0,
+      "correct": false,
+      "text": "Answer: 216"
+    },
+    {
+      "index": 135,
+      "prompt": "amy has 67 balloons. 29 of them are red and 17 are green. the rest of the balloons are blue. how many blue balloons does amy have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "21",
+      "predicted": 6.0,
+      "correct": false,
+      "text": "67 - 29 = 36. 36 / 6 = 6. Answer: 6"
+    },
+    {
+      "index": 136,
+      "prompt": "chris has 18 soccer cards. his friend charlie has 32 cards. how many fewer cards does chris have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "14",
+      "predicted": 18.0,
+      "correct": false,
+      "text": "18 + 32 = 50. 50 - 32 = 18. Answer: 18"
+    },
+    {
+      "index": 137,
+      "prompt": "a museum had 14 paintings. after they got rid of some they had 4 left. what's the difference between the number of paintings before they got rid of and the left?\nSolve step by step. End with Answer: <number>.",
+      "expected": "10",
+      "predicted": 6.0,
+      "correct": false,
+      "text": "14 - 4 = 10. 10 - 4 = 6. Answer: 6"
+    },
+    {
+      "index": 138,
+      "prompt": "amy had some candy. she gave her friend 6 pieces and had 5 left. what's the difference between of the pieces of candy amy gave away and the left?\nSolve step by step. End with Answer: <number>.",
+      "expected": "1",
+      "predicted": 0.0,
+      "correct": false,
+      "text": "The difference between the pieces of candy and the left is 6 - 6 = 0. The difference between the pieces of candy and the left is 0 - 5 = 0. The difference between the pieces of candy and the left is 0 - 5 = 0. The difference between the pieces of candy and the left is 0 - 0 = 0. The difference between the pieces of candy and the left is 0 - 0 = 0. The difference between the pieces of candy and the left is 0 - 0 = 0. The difference between the pieces of candy and the left is 0 - 0 = 0. The difference"
+    },
+    {
+      "index": 139,
+      "prompt": "at a bus stop 5 people got off the bus. now there were 90 people on the bus. what's the difference between the number of people getting off the bus and still on the bus?\nSolve step by step. End with Answer: <number>.",
+      "expected": "85",
+      "predicted": 6.0,
+      "correct": false,
+      "text": "The number of people get off the bus is 90 - 5 = 95 people get on the bus. The difference between the number of people get on the bus and the still is 95 - 95 = 6. The difference between the number of people get on the bus and the still is 95 - 95 = 6. Answer: 6"
+    },
+    {
+      "index": 140,
+      "prompt": "a fast food restaurant had 91 hotdogs. after selling some they had 20 left. what's the difference between the number of hotdogs before selling and after selling?\nSolve step by step. End with Answer: <number>.",
+      "expected": "71",
+      "predicted": 36.0,
+      "correct": false,
+      "text": "The number of hotd 42 hotd boxes is 91 - 20 = 72. The difference between the number of hotd boxes and the afterword is 72 - 20 = 52. The difference between the number of hotd boxes and the afterword is 52 - 20 = 36. Answer: 36"
+    },
+    {
+      "index": 141,
+      "prompt": "after paying 6 dollars for the pie sandy has 57 dollars left. how much money did she have before buying the pie?\nSolve step by step. End with Answer: <number>.",
+      "expected": "63",
+      "predicted": 210.0,
+      "correct": false,
+      "text": "57 - 5 = 52. 5 * 52 = 210. Answer: 210"
+    },
+    {
+      "index": 142,
+      "prompt": "at the carnival 6 friends bought 234 tickets total. if they each bought the same amount how many tickets did each person buy?\nSolve step by step. End with Answer: <number>.",
+      "expected": "39",
+      "predicted": 38.0,
+      "correct": false,
+      "text": "234 - 6 = 238. 238 / 6 = 38. Answer: 38"
+    },
+    {
+      "index": 143,
+      "prompt": "the ring toss game at the carnival made 420 dollars in 3 days. if they made the same amount of money each day how much did they make per day?\nSolve step by step. End with Answer: <number>.",
+      "expected": "140",
+      "predicted": 4.0,
+      "correct": false,
+      "text": "420 - 420 = 20. 20 / 3 = 4. Answer: 4"
+    },
+    {
+      "index": 144,
+      "prompt": "amy uploaded 180 pics to facebook. if she put the pics into 9 albums with the same number of photos in each album how many photos were in each album?\nSolve step by step. End with Answer: <number>.",
+      "expected": "20",
+      "predicted": 17.0,
+      "correct": false,
+      "text": "180 - 9 = 177. 177 / 9 = 17. Answer: 17"
+    },
+    {
+      "index": 145,
+      "prompt": "adam had to wash 14 loads of clothes. by noon he had only washed 8 loads. how many does he still need to wash?\nSolve step by step. End with Answer: <number>.",
+      "expected": "6",
+      "predicted": 1.0,
+      "correct": false,
+      "text": "14 - 8 = 6. 6 / 6 = 1. Answer: 1"
+    },
+    {
+      "index": 146,
+      "prompt": "victor bought several boxes of books at a yard sale and ended up with 24 books total. if each box had 3 books how many boxes did he buy?\nSolve step by step. End with Answer: <number>.",
+      "expected": "8",
+      "predicted": 62.0,
+      "correct": false,
+      "text": "Answer: 62"
+    },
+    {
+      "index": 147,
+      "prompt": "adam could fit 9 action figures on each shelf in his room. his room has 3 shelves. how many action figures total could his shelves hold?\nSolve step by step. End with Answer: <number>.",
+      "expected": "27",
+      "predicted": 4500.0,
+      "correct": false,
+      "text": "The number of action 340 is 9 * 3 = 4500. The number of action 340 is 9 * 3 = 4500. Answer: 4500"
+    },
+    {
+      "index": 148,
+      "prompt": "billy was making ice using ice trays. each tray held 9 ice cubes. if he had 8 trays how many cubes could he make?\nSolve step by step. End with Answer: <number>.",
+      "expected": "72",
+      "predicted": 3.0,
+      "correct": false,
+      "text": "8 + 9 = 17. 17 / 9 = 3. Answer: 3"
+    },
+    {
+      "index": 149,
+      "prompt": "maria was placing her spare change into stacks. each stack had 3 coins. if she had 5 stacks how many coins did she have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "15",
+      "predicted": 64.0,
+      "correct": false,
+      "text": "3 + 5 = 8. 8 * 8 = 64. Answer: 64"
+    },
+    {
+      "index": 150,
+      "prompt": "on the last day of school only 16 students showed up. if 7 of them were checked out early how many students were left?\nSolve step by step. End with Answer: <number>.",
+      "expected": "9",
+      "predicted": 7.0,
+      "correct": false,
+      "text": "Answer: 7"
+    },
+    {
+      "index": 151,
+      "prompt": "larry's lawn care charges 9 bucks to trim a hedge. if henry has 3 hedges how much money would he spend?\nSolve step by step. End with Answer: <number>.",
+      "expected": "27",
+      "predicted": 12.0,
+      "correct": false,
+      "text": "If henry has 3 hedges, then he would spend 3*3=12 hedge. If henry has 3 hedge, then he would spend 3+12=12 hedge. Answer: 12"
+    },
+    {
+      "index": 152,
+      "prompt": "for a potluck lunch bianca brought 9 bottles of soda. if someone else had already brought 8 sodas how many were there total?\nSolve step by step. End with Answer: <number>.",
+      "expected": "17",
+      "predicted": 1.0,
+      "correct": false,
+      "text": "The total number of sodas in the bianca brought is 9 - 9 = 2. 9 - 8 = 1. Answer: 1"
+    },
+    {
+      "index": 153,
+      "prompt": "mike has 64 action figures he wants to display. if each shelf in his room can hold 8 figures how many shelves does he need?\nSolve step by step. End with Answer: <number>.",
+      "expected": "8",
+      "predicted": 16.0,
+      "correct": false,
+      "text": "64 + 64 = 128. 128 / 8 = 16. Answer: 16"
+    },
+    {
+      "index": 154,
+      "prompt": "janet was practicing for a marathon. she practiced for 9 days running 8 miles each day. how many miles did janet run altogether?\nSolve step by step. End with Answer: <number>.",
+      "expected": "72",
+      "predicted": 900.0,
+      "correct": false,
+      "text": "janet had 39 + 9 = 50 hours. 9 days * 50 hours = 900 miles. Answer: 900"
+    },
+    {
+      "index": 155,
+      "prompt": "adam was reading through his favorite book series. the first week he read 5 different books. the next week he read 8 books. how many books did he read total?\nSolve step by step. End with Answer: <number>.",
+      "expected": "13",
+      "predicted": 70.0,
+      "correct": false,
+      "text": "The first week he read 5 books + 8 books = 15 books. The next week he read 15 books + 15 books = 35 books. The next week he read 35 books + 35 books = 70 books. Answer: 70"
+    },
+    {
+      "index": 156,
+      "prompt": "there were 9 kinds of sandwiches on the menu. unfortunately 5 of them had been sold out how many kinds of sandwiches do they actually provide now?\nSolve step by step. End with Answer: <number>.",
+      "expected": "4",
+      "predicted": 108.0,
+      "correct": false,
+      "text": "9 + 5 = 14. 9 * 14 = 108. Answer: 108"
+    },
+    {
+      "index": 157,
+      "prompt": "ned gave away 13 of his video games to a friend. now ned has 6 games. how many games did ned have before he gave the games away?\nSolve step by step. End with Answer: <number>.",
+      "expected": "19",
+      "predicted": 13.0,
+      "correct": false,
+      "text": "13 - 6 = 7. 7 + 6 = 13. Answer: 13"
+    },
+    {
+      "index": 158,
+      "prompt": "isabel had some candy. she gave her friend 27 pieces and had 61 left. how many pieces did she have to start with?\nSolve step by step. End with Answer: <number>.",
+      "expected": "88",
+      "predicted": 61.0,
+      "correct": false,
+      "text": "27 - 61 = 0. 0 + 61 = 61. Answer: 61"
+    },
+    {
+      "index": 159,
+      "prompt": "at the arcade dave spent 43 tickets on stuffed tiger. then he had 55 left. how many tickets did dave have to start with?\nSolve step by step. End with Answer: <number>.",
+      "expected": "98",
+      "predicted": 55.0,
+      "correct": false,
+      "text": "43 - 43 = 0. 0 + 55 = 55. Answer: 55"
+    },
+    {
+      "index": 160,
+      "prompt": "adam had some quarters. he spent 9 of them at the arcade and had 79 left over. how many quarters did he have to start with?\nSolve step by step. End with Answer: <number>.",
+      "expected": "88",
+      "predicted": 93.0,
+      "correct": false,
+      "text": "Answer: 93"
+    },
+    {
+      "index": 161,
+      "prompt": "will was picking up sticks from his yard. he picked up 38 but there were still 61 left. how many sticks were originally in the yard?\nSolve step by step. End with Answer: <number>.",
+      "expected": "99",
+      "predicted": 61.0,
+      "correct": false,
+      "text": "38 - 38 = 0. 0 + 61 = 61. Answer: 61"
+    },
+    {
+      "index": 162,
+      "prompt": "gwen prepared 98 books to sell in the flea market. after the activity ended she had 96 books left. how many did she sell?\nSolve step by step. End with Answer: <number>.",
+      "expected": "2",
+      "predicted": 441.0,
+      "correct": false,
+      "text": "98 - 96 = 49. 49 * 9 = 441. Answer: 441"
+    },
+    {
+      "index": 163,
+      "prompt": "at the zoo a cage had 68 snakes. if 42 were hiding how many snakes were not hiding?\nSolve step by step. End with Answer: <number>.",
+      "expected": "26",
+      "predicted": 44.0,
+      "correct": false,
+      "text": "68 - 42 = 22. 22 + 22 = 44. Answer: 44"
+    },
+    {
+      "index": 164,
+      "prompt": "roger had 2 new crayons 4 used crayons and 8 broken crayons. how many crayons did roger have total?\nSolve step by step. End with Answer: <number>.",
+      "expected": "14",
+      "predicted": 100.0,
+      "correct": false,
+      "text": "2 + 8 = 10. 10 * 10 = 100. Answer: 100"
+    },
+    {
+      "index": 165,
+      "prompt": "while playing a game sam had 92 points. if he scored another 3 points how many points would he have total?\nSolve step by step. End with Answer: <number>.",
+      "expected": "95",
+      "predicted": 774.0,
+      "correct": false,
+      "text": "92 - 3 = 87. 87 * 8 = 774. Answer: 774"
+    },
+    {
+      "index": 166,
+      "prompt": "debby received 21 text messages before noon and another 18 after noon. how many text messages did debby receive total?\nSolve step by step. End with Answer: <number>.",
+      "expected": "39",
+      "predicted": 987.0,
+      "correct": false,
+      "text": "21 + 18 = 39. 39 * 39 = 987. Answer: 987"
+    },
+    {
+      "index": 167,
+      "prompt": "sam was playing basketball with his friend. sam scored 75 points and his friend scored 12 points. how many points did they score total?\nSolve step by step. End with Answer: <number>.",
+      "expected": "87",
+      "predicted": 250.0,
+      "correct": false,
+      "text": "75 - 75 = 25. 25 * 25 = 250. Answer: 250"
+    },
+    {
+      "index": 168,
+      "prompt": "haley watched tv for 6 hours on saturday and 3 hours on sunday. how many hours did haley watch tv total?\nSolve step by step. End with Answer: <number>.",
+      "expected": "9",
+      "predicted": 81.0,
+      "correct": false,
+      "text": "6 + 3 = 9. 9 * 9 = 81. Answer: 81"
+    },
+    {
+      "index": 169,
+      "prompt": "faye had 7 books. if she bought 12 more at a yard sale how many would she have total?\nSolve step by step. End with Answer: <number>.",
+      "expected": "19",
+      "predicted": 31.0,
+      "correct": false,
+      "text": "7 + 12 = 19. 19 + 12 = 31. Answer: 31"
+    },
+    {
+      "index": 170,
+      "prompt": "at the fair haley went on 6 rides in the day and 3 at night. how many rides did haley go on total?\nSolve step by step. End with Answer: <number>.",
+      "expected": "9",
+      "predicted": 1.0,
+      "correct": false,
+      "text": "6 + 3 = 9. 9 / 9 = 1. Answer: 1"
+    },
+    {
+      "index": 171,
+      "prompt": "the cafeteria had 51 apples. for lunch they handed out 41 to students and decided to use the rest to make pies. if each pie takes 5 apples how many pies could they make?\nSolve step by step. End with Answer: <number>.",
+      "expected": "2",
+      "predicted": 2.0,
+      "correct": true,
+      "text": "51 - 41 = 10. 10 / 5 = 2. Answer: 2"
+    }
+  ]
+}

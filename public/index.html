@@ -272,6 +272,10 @@
         font-size: 11px;
       }
       @media (max-width: 700px) {
+        .scores td {
+          font-size: 18px;
+          letter-spacing: -0.5px;
+        }
         main {
           padding: 20px 18px 40px;
         }
@@ -313,7 +317,7 @@
           >snowcone<span style="color: var(--accent)">.</span></span
         ><span class="tag">Local models / Live experiments</span>
       </header>
-      <p class="eyebrow">LLM Tester · Experiment 02</p>
+      <p class="eyebrow">LLM Tester · Training experiments</p>
       <h1>Small models.<br />Real measurements.</h1>
       <p class="intro">
         Trained on an iMac. Running in your browser. Compare our original
@@ -323,7 +327,12 @@
         <aside>
           <label for="model">Choose your model</label
           ><select id="model">
-            <option value="math30m-v2">MathChat 30M v2 · latest</option>
+            <option value="math30m-v2">
+              MathChat 30M v2 · compact / recommended
+            </option>
+            <option value="math30m-v3">
+              MathChat 30M v3 · broader / experimental
+            </option>
             <option value="math30m">MathChat 30M v1 · first experiment</option>
             <option value="generalchat">GeneralChat 30M · original</option>
           </select>
@@ -361,7 +370,9 @@
                 data-prompt="A shop has 4 boxes with 6 pencils each. It sells 5 pencils. How many remain?"
               >
                 Two-step problem</button
-              ><button type="button" data-prompt="Hi">Say hello</button>
+              ><button type="button" data-prompt="Hi" id="third-example">
+                Say hello
+              </button>
             </div>
             <p id="instruction" class="note"></p>
             <div class="actions">
@@ -380,24 +391,27 @@
       </div>
       <section class="evidence" aria-label="Evaluation results">
         <div>
-          <h2>Held-out results · exact answers</h2>
+          <h2>Benchmark results · exact answers</h2>
           <table class="scores" aria-label="Benchmark accuracy">
             <thead>
               <tr>
                 <th scope="col">Dataset</th>
                 <th scope="col">Original</th>
                 <th scope="col">MathChat v2</th>
+                <th scope="col">MathChat v3</th>
               </tr>
             </thead>
             <tbody>
               <tr>
                 <th scope="row">MultiArith · 180</th>
                 <td id="baseline-score">—</td>
+                <td id="previous-score">—</td>
                 <td id="candidate-score">—</td>
               </tr>
               <tr>
                 <th scope="row">SVAMP · 1,000</th>
                 <td id="svamp-baseline-score">—</td>
+                <td id="svamp-previous-score">—</td>
                 <td id="svamp-candidate-score">—</td>
               </tr>
             </tbody>
@@ -422,6 +436,14 @@
     </main>
     <script type="module">
       const models = {
+        "math30m-v3": {
+          path: "./llm/math30m-v3/index.js",
+          description:
+            "Broader word-problem training using annotated equations, with the earlier math skills replayed during training.",
+          size: "115 MiB · FP32",
+          temperature: 0,
+          math: true,
+        },
         "math30m-v2": {
           path: "./llm/math30m-v2/index.js",
           description:
@@ -458,6 +480,12 @@
       function describe() {
         const selected = models[modelSelect.value];
         $("model-info").textContent = selected.description;
+        $("third-example").dataset.prompt = selected.math
+          ? "What is 48 divided by 6?"
+          : "Hi";
+        $("third-example").textContent = selected.math
+          ? "Division"
+          : "Say hello";
         $("size").textContent = selected.size;
         $("instruction").textContent = models[modelSelect.value].math
           ? "Math mode adds: “Solve step by step. End with Answer: <number>.” Uses deterministic decoding."
@@ -575,8 +603,12 @@
           `${((100 * result.svamp.baseline.correct) / result.svamp.total).toFixed(1)}%`;
         $("svamp-candidate-score").textContent =
           `${((100 * result.svamp.candidate.correct) / result.svamp.total).toFixed(1)}%`;
+        $("previous-score").textContent =
+          `${((100 * result.previous.multiarith_correct) / result.total).toFixed(1)}%`;
+        $("svamp-previous-score").textContent =
+          `${((100 * result.previous.svamp_correct) / result.svamp.total).toFixed(1)}%`;
         const note = $("benchmark-note");
-        note.textContent = `MultiArith: original ${result.baseline.correct}/${result.total}; v2 ${result.candidate.correct}/${result.total}. Exploratory, after diagnosing v1. SVAMP: original ${result.svamp.baseline.correct}/${result.svamp.total}; v2 ${result.svamp.candidate.correct}/${result.svamp.total}. Not used for training or model selection. Both use greedy decoding and 128 output tokens. `;
+        note.textContent = `Original → v3: MultiArith ${result.baseline.correct}/${result.total} → ${result.candidate.correct}/${result.total}; SVAMP ${result.svamp.baseline.correct}/${result.svamp.total} → ${result.svamp.candidate.correct}/${result.svamp.total}. Both benchmarks informed these iterations; results are exploratory. Test questions were excluded from training; separate development data selected checkpoints. Greedy decoding, 128 output tokens. `;
         const link = document.createElement("a");
         link.href = "./evaluation.json";
         link.textContent = "Protocol & results ↗";
