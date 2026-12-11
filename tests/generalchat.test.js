@@ -51,4 +51,3 @@ test('importing the model does not initialize a worker or fetch weights', async 
     globalThis.fetch = originalFetch;
   }
 });
-
