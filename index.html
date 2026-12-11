@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LLM Tester</title>
+  <style>
+    body { max-width: 720px; margin: 48px auto; padding: 0 20px; font: 16px/1.6 system-ui, sans-serif; }
+    textarea, button { font: inherit; }
+    textarea { box-sizing: border-box; width: 100%; padding: 12px; }
+    button { padding: 8px 16px; cursor: pointer; }
+    button:disabled { cursor: default; }
+    .actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+    #output { min-height: 120px; padding: 16px; background: #f3f4f6; white-space: pre-wrap; overflow-wrap: anywhere; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>LLM Tester</h1>
+    <p>Load the model, enter a prompt, and generate a response in your browser.</p>
+    <p>This example targets a future Snowcone LLM module. It will work once that module and its model assets are published.</p>
+
+    <button id="load" type="button">Load model</button>
+    <p id="status" role="status">Model not loaded.</p>
+
+    <form id="form">
+      <label for="prompt">Prompt</label>
+      <textarea id="prompt" rows="5" required placeholder="Why does ice float in water?"></textarea>
+      <div class="actions">
+        <button id="generate" type="submit" disabled>Generate</button>
+        <button id="stop" type="button" disabled>Stop</button>
+      </div>
+    </form>
+
+    <h2>Response</h2>
+    <div id="output" aria-label="Generated response"></div>
+  </main>
+
+  <script type="module">
+    // Proposed direct module: snowcone/llms/generalchat (not implemented yet).
+    // Default export: loadModel({ onProgress({ loaded, total }) }) -> model.
+    // model.generate(prompt, { maxTokens, temperature, signal }) yields text chunks.
+    // The loader fetches weights separately; they are not part of the npm package.
+    const moduleURL = 'https://esm.sh/snowcone/llms/generalchat';
+
+    const loadButton = document.querySelector('#load');
+    const generateButton = document.querySelector('#generate');
+    const stopButton = document.querySelector('#stop');
+    const prompt = document.querySelector('#prompt');
+    const status = document.querySelector('#status');
+    const output = document.querySelector('#output');
+    let model;
+    let controller;
+
+    loadButton.addEventListener('click', async () => {
+      loadButton.disabled = true;
+      status.textContent = 'Loading model… The first download may take a while.';
+
+      try {
+        // A CDN turns the npm module into a browser-compatible JavaScript import.
+        // Pin this URL to a specific Snowcone version when the module is published.
+        const { default: loadModel } = await import(moduleURL);
+        model = await loadModel({
+          onProgress({ loaded, total }) {
+            if (total > 0) status.textContent = `Downloading model: ${Math.round(loaded / total * 100)}%`;
+          },
+        });
+        status.textContent = 'Model ready. Generation runs on this device.';
+        generateButton.disabled = false;
+        loadButton.textContent = 'Model loaded';
+      } catch (error) {
+        status.textContent = `Could not load the model: ${error.message}`;
+        loadButton.disabled = false;
+      }
+    });
+
+    document.querySelector('#form').addEventListener('submit', async (event) => {
+      event.preventDefault();
+      const text = prompt.value.trim();
+      if (!model || controller || !text) return;
+
+      controller = new AbortController();
+      generateButton.disabled = true;
+      stopButton.disabled = false;
+      output.textContent = '';
+      status.textContent = 'Generating…';
+
+      try {
+        for await (const chunk of model.generate(text, {
+          maxTokens: 128,
+          temperature: 0.45,
+          signal: controller.signal,
+        })) {
+          if (controller.signal.aborted) break;
+          output.textContent += chunk;
+        }
+        status.textContent = controller.signal.aborted ? 'Stopped.' : 'Done.';
+      } catch (error) {
+        status.textContent = controller.signal.aborted ? 'Stopped.' : `Generation failed: ${error.message}`;
+      } finally {
+        controller = undefined;
+        generateButton.disabled = false;
+        stopButton.disabled = true;
+      }
+    });
+
+    stopButton.addEventListener('click', () => {
+      controller?.abort();
+      stopButton.disabled = true;
+      status.textContent = 'Stopping…';
+    });
+  </script>
+</body>
+</html>
