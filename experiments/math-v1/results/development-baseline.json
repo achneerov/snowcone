@@ -1,0 +1,813 @@
+{
+  "benchmark": "development.json",
+  "dataset_sha256": "51bc7ade69e0d85236f4b402b58ec2f9537bd1b9a97817b16b0bf9488acf963a",
+  "model_sha256": "9f8d383484475ed4f447acb6e78184aa64f67a7219e0305d375329181a04346b",
+  "temperature": 0,
+  "max_tokens": 128,
+  "correct": 3,
+  "total": 100,
+  "accuracy": 0.03,
+  "seconds": 131.1763792037964,
+  "results": [
+    {
+      "index": 0,
+      "prompt": "Ella buys 10 packs containing 12 cards each and receives 8 extra cards. How many cards is that in total?\nSolve step by step. End with Answer: <number>.",
+      "expected": "128",
+      "predicted": 5.0,
+      "correct": false,
+      "text": "To find the number of cards that are in total, we need to add the number of cards to the total number of cards.\n\nSolving for 5 cards, we get:\n\nSolving for 5 cards, we get:\n\nSolving for 5 cards, we get:\n\nSolving for 5 cards, we get:\n\nSolving for 5 cards, we get:\n\nSolving for 5 cards, we get:\n\nSolving for 5 cards, we get:\n\nSolving for 5 cards, we get:\n\nSolving for 5 cards, we get:\n\nS"
+    },
+    {
+      "index": 1,
+      "prompt": "Ben buys 19 packs of 3 marbles each and uses 11 marbles. How many are left?\nSolve step by step. End with Answer: <number>.",
+      "expected": "46",
+      "predicted": 7.0,
+      "correct": false,
+      "text": "To find the number of left-handed individuals, we need to find the number of left-handed individuals.\n\n1. The total number of right-handed individuals is 18.\n2. The total number of left-handed individuals is 18.\n3. The total number of left-handed individuals is 18.\n4. The total number of left-handed individuals is 18.\n5. The total number of left-handed individuals is 18.\n6. The total number of left-handed individuals is 18.\n7. The total number of left-handed individuals is"
+    },
+    {
+      "index": 2,
+      "prompt": "Ben has 5 bags with 9 marbles in each bag. After giving away 5 bags, how many marbles remain?\nSolve step by step. End with Answer: <number>.",
+      "expected": "0",
+      "predicted": 3.0,
+      "correct": false,
+      "text": "To find the number of marbles in the given bag, we need to find the total number of marbles in each bag.\n\nnumber of marbles in the given bag is 3 * 3 = 3.\n\nNow, we need to find the total number of marbles in each bag.\n\nnumber of marbles in the given bag is 3 * 3 = 3.\n\nNow, we need to find the total number of marbles in each bag.\n\nnumber of marbles in the given bag is 3 * 3 = 3.\n\nSo, the total number of marbles in the"
+    },
+    {
+      "index": 3,
+      "prompt": "A shop has 22 large boxes and 11 small boxes. Each box contains 11 cards. How many cards are in all the boxes?\nSolve step by step. End with Answer: <number>.",
+      "expected": "363",
+      "predicted": 1.0,
+      "correct": false,
+      "text": "To find the number of cards in the shop, we need to find the number of cards in the shop.\n\nnumber of cards in the shop is:\n1 * (1 + 2) * (1 + 3) * (1 + 3) * (1 + 3) * (1 + 3) * (1 + 3) * (1 + 3) * (1 + 3) * (1 + 3) * (1 + 3) * (1 + 3) * (1 + 3) * (1 + 3) * (1 + 3) * (1 + 3) * (1"
+    },
+    {
+      "index": 4,
+      "prompt": "A shop has 11 large boxes and 13 small boxes. Each box contains 3 marbles. How many marbles are in all the boxes?\nSolve step by step. End with Answer: <number>.",
+      "expected": "72",
+      "predicted": null,
+      "correct": false,
+      "text": "To find the number of marbles in all the coins in all the coins in all the coins in all the coins in all the coins in all the coins in all the coins in all the coins in all the coins in all the coins in all the coins in all the coins in all the coins in all the coins in all the coins in all the coins in all the coins in all the coins in all the coins in all the coins in all the coins in all the coins in all the coins in all the coins in all the coins in all the coins in all the coins in all the coins in all the coins in all the coins in"
+    },
+    {
+      "index": 5,
+      "prompt": "Ella starts with 51 stickers, loses 47, then gets 11 more. How many stickers does Ella have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "15",
+      "predicted": 1.0,
+      "correct": false,
+      "text": "To find the number of stickers in a given number, we need to find the number of stickers in the given number.\n\nnumber of stickers in the given number is 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 +"
+    },
+    {
+      "index": 6,
+      "prompt": "There are 310 marbles. After 25 are removed, the rest are shared equally among 5 people. How many does each person get?\nSolve step by step. End with Answer: <number>.",
+      "expected": "57",
+      "predicted": 310.0,
+      "correct": false,
+      "text": "To find the number of marbles in each person, we need to find the number of marbles in each person. \n\nThe total number of marbles in each person is 310. \n\nNow, we need to find the number of marbles in each person. \n\nSum of marbles in each person is 310. \n\nSum of marbles in each person is 310. \n\nSum of marbles in each person is 310. \n\nSum of marbles in each person is 310. \n\nSum of marbles in each"
+    },
+    {
+      "index": 7,
+      "prompt": "What is 74 - 13?\nSolve step by step. End with Answer: <number>.",
+      "expected": "61",
+      "predicted": null,
+      "correct": false,
+      "text": "To find the number of terms in the given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given input.\n\nTo find the number of terms in the given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given"
+    },
+    {
+      "index": 8,
+      "prompt": "A shop has 12 large boxes and 3 small boxes. Each box contains 11 pencils. How many pencils are in all the boxes?\nSolve step by step. End with Answer: <number>.",
+      "expected": "165",
+      "predicted": 12.0,
+      "correct": false,
+      "text": "To find the number ofpairs in all the box, we need to find the number ofpairs in all the box.\n\nnumber ofpairs in all the box is 12 * 6 = 12.\n\nNow, we need to find the number ofpairs in all the box.\n\nnumber ofpairs in all the box is 12 * 6 = 12.\n\nSo, the number ofpairs in all the box is 12 * 6 = 12.\n\nSo, the number ofpairs in all the box is 12 * 6 = 12.\n\nSo, the number ofp"
+    },
+    {
+      "index": 9,
+      "prompt": "Aaron has some brothers. Bennett has 6 brothers. If the number of Bennett's brothers is two less than twice the number of Aaron's brothers, what is the number of Aaron's brothers?\nSolve step by step. End with Answer: <number>.",
+      "expected": "4",
+      "predicted": 6.0,
+      "correct": false,
+      "text": "To find the number of Aaron's ancestry, we need to find the number of Benn-konos, which is the number of Benn-konos.\n\nSum of Benn-konos:\n1. The number of Benn-konos is 2.\n2. The number of Benn-konos is 2.\n3. The number of Benn-konos is 2.\n4. The number of Benn-konos is 2.\n5. The number of Benn-konos is 2.\n6."
+    },
+    {
+      "index": 10,
+      "prompt": "Nora has 73 pencils and finds 47 more. How many pencils does Nora have now?\nSolve step by step. End with Answer: <number>.",
+      "expected": "120",
+      "predicted": null,
+      "correct": false,
+      "text": "To find the number ofpairs of api, we need to find the number ofpairs of the paired paired paired paired paired paired paired paired paired paired paired paired paired paired paired paired paired paired paired paired paired paired paired paired paired paired paired paired paired paired paired paired paired paired paired paired paired paired paired paired paired paired paired paired paired paired paired paired paired paired paired paired p"
+    },
+    {
+      "index": 11,
+      "prompt": "Alex has 21 bags with 6 cookies in each bag. After giving away 13 bags, how many cookies remain?\nSolve step by step. End with Answer: <number>.",
+      "expected": "48",
+      "predicted": 6.0,
+      "correct": false,
+      "text": "To find the number of containers in the given bag, we need to find the number of containers in the given bag.\n\nnumber of plastics in the given bag is 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 *"
+    },
+    {
+      "index": 12,
+      "prompt": "A shop has 9 large boxes and 12 small boxes. Each box contains 6 pencils. How many pencils are in all the boxes?\nSolve step by step. End with Answer: <number>.",
+      "expected": "126",
+      "predicted": 6.0,
+      "correct": false,
+      "text": "To find the number ofpairs in all the box, we need to find the number ofpairs in all the box.\n\nnumber ofpairs = 6\n\nNow, we need to find the number ofpairs in all the box.\n\nnumber ofpairs = 6\n\nSo, the number ofpairs in all the box is 6."
+    },
+    {
+      "index": 13,
+      "prompt": "Calculate 125 / 5.\nSolve step by step. End with Answer: <number>.",
+      "expected": "25",
+      "predicted": 7.0,
+      "correct": false,
+      "text": "To find the total number of possible outcomes, we need to find the total number of possible outcomes.\n\nSum of the first two outcomes:\n1, 2, 3, 4, 5, 6, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7"
+    },
+    {
+      "index": 14,
+      "prompt": "Calculate 19 * 5.\nSolve step by step. End with Answer: <number>.",
+      "expected": "95",
+      "predicted": null,
+      "correct": false,
+      "text": "To solve the problem, we need to understand the relationship between the number of terms and the number of terms. The number of terms is given by the formula:\n\nnumber of terms = (number of terms) / (number of terms)\n\nNow, we can solve for the number of terms:\n\nnumber of terms = (number of terms) / (number of terms)\n\nNow, we can solve for the number of terms:\n\nnumber of terms = (number of terms) / (number of terms)\n\nSo, the number of terms is:"
+    },
+    {
+      "index": 15,
+      "prompt": "At the Johnson family reunion, there were 45 children and one third as many adults.  One third of the adults wore blue.  How many adults did not wear blue?\nSolve step by step. End with Answer: <number>.",
+      "expected": "10",
+      "predicted": 5.0,
+      "correct": false,
+      "text": "To find the number of adults who were not wear blue, we need to calculate the number of adults who were not wear blue. \n\nThe number of adults who were not wear blue is 5. \n\nTo find the number of adults who were not wear blue, we need to add up all the numbers and divide by the number of adults. \n\nSum of numbers: 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 +"
+    },
+    {
+      "index": 16,
+      "prompt": "Nora buys 15 packs of 9 apples each and uses 9 apples. How many are left?\nSolve step by step. End with Answer: <number>.",
+      "expected": "126",
+      "predicted": 1.0,
+      "correct": false,
+      "text": "To find the number of left-handednesses in the given list, we need to find the total number of left-handednesses in the list.\n\nnumber of left-handednesses in the list is 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1"
+    },
+    {
+      "index": 17,
+      "prompt": "Sam has 58 stickers, receives 26 more, then gives away 7. How many are left?\nSolve step by step. End with Answer: <number>.",
+      "expected": "77",
+      "predicted": 5.0,
+      "correct": false,
+      "text": "To find the number of left-handed individuals, we need to find the number of left-handed individuals.\n\nSam has 58.\nSam has 58.\nSam has 58.\nSam has 58.\nSam has 58.\nSam has 58.\nSam has 58.\nSam has 58.\nSam has 58.\nSam has 58.\nSam has 58.\nSam has 58.\nSam has 58.\nSam has 58.\nSam has 5"
+    },
+    {
+      "index": 18,
+      "prompt": "Calculate 66 minus 16.\nSolve step by step. End with Answer: <number>.",
+      "expected": "50",
+      "predicted": 66.0,
+      "correct": false,
+      "text": "To find the 66 minus 16, we need to find the number of terms in the given list.\n\nnumber = 66\n\nNow, we need to find the number of terms in the list.\n\nnumber = 66\n\nNow, we need to find the number of terms in the list.\n\nnumber = 66\n\nNow, we need to find the number of terms in the list.\n\nnumber = 66\n\nNow, we need to find the number of terms in the list.\n\nnumber = 66\n\nNow, we need to"
+    },
+    {
+      "index": 19,
+      "prompt": "Calculate 24 * 6.\nSolve step by step. End with Answer: <number>.",
+      "expected": "144",
+      "predicted": null,
+      "correct": false,
+      "text": "To find the total number of possible outcomes, we need to find the total number of possible outcomes.\n\nNumber of possible outcomes is given by the formula:\nNumber of possible outcomes is given by the formula:\nNumber of possible outcomes is given by the formula:\nNumber of possible outcomes is given by the formula:\nNumber of possible outcomes is given by the formula:\nNumber of possible outcomes is given by the formula:\nNumber of possible outcomes is given by the formula:\nNumber of possible outcomes is given by the formula:\nNumber of possible outcomes is given by the formula"
+    },
+    {
+      "index": 20,
+      "prompt": "A shop has 19 large boxes and 24 small boxes. Each box contains 3 shells. How many shells are in all the boxes?\nSolve step by step. End with Answer: <number>.",
+      "expected": "129",
+      "predicted": null,
+      "correct": false,
+      "text": "To find the number of-size-average items in all the boxs, we need to find the total number of-size-average items in each box.\n\nnumber of boxs in all the boxs is given by the total number of-size-average items in each box.\n\nnumber of boxs in all the boxs is given by the total number of-size-average items in each box.\n\nnumber of boxs in all the boxs is given by the total number of-size-average items in each box.\n"
+    },
+    {
+      "index": 21,
+      "prompt": "Alex has 13 shells, receives 32 more, then gives away 9. How many are left?\nSolve step by step. End with Answer: <number>.",
+      "expected": "36",
+      "predicted": 3.0,
+      "correct": false,
+      "text": "To find the number of left-handed individuals, we need to find the number of left-handed individuals. \n\nThe total number of left-handed individuals is:\n1 + (1 + 2 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 +"
+    },
+    {
+      "index": 22,
+      "prompt": "Ben has 30 books and finds 27 more. How many books does Ben have now?\nSolve step by step. End with Answer: <number>.",
+      "expected": "57",
+      "predicted": null,
+      "correct": false,
+      "text": "To find the number of books in the given list, we need to find the total number of books in the list.\n\nnumber of books in the list:\nnumber of books in the list:\nnumber of books in the list:\nnumber of books in the list:\nnumber of books in the list:\nnumber of books in the list:\nnumber of books in the list:\nnumber of books in the list:\nnumber of books in the list:\nnumber of books in the list:\nnumber of books in the list:\nnumber of"
+    },
+    {
+      "index": 23,
+      "prompt": "Leo has 7 books, receives 38 more, then gives away 5. How many are left?\nSolve step by step. End with Answer: <number>.",
+      "expected": "40",
+      "predicted": 3.0,
+      "correct": false,
+      "text": "To find the number of left-handed individuals, we need to find the number of left-handed individuals. \n\nSum of the first two books:\n1.2 + 2 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 +"
+    },
+    {
+      "index": 24,
+      "prompt": "Lina has 23 bags with 6 shells in each bag. After giving away 6 bags, how many shells remain?\nSolve step by step. End with Answer: <number>.",
+      "expected": "102",
+      "predicted": null,
+      "correct": false,
+      "text": "To find the number of-number- remainder of a given number, we need to find the number of-number- remainder of the number.\n\nnumber of-number- remainder of the number is given by the formula:\n\nnumber of-number- remainder of the number is given by the formula:\n\nnumber of-number- remainder of the number is given by the formula:\n\nnumber of-number- remainder of the number is given by the formula:\n\nnumber of-number- remainder of the number is"
+    },
+    {
+      "index": 25,
+      "prompt": "A shop has 16 large boxes and 9 small boxes. Each box contains 2 marbles. How many marbles are in all the boxes?\nSolve step by step. End with Answer: <number>.",
+      "expected": "50",
+      "predicted": null,
+      "correct": false,
+      "text": "To find the number of marbles in all the coins in all the coins in all the coins in all the coins in all the coins in all the coins in all the coins in all the coins in all the coins in all the coins in all the coins in all the coins in all the coins in all the coins in all the coins in all the coins in all the coins in all the coins in all the coins in all the coins in all the coins in all the coins in all the coins in all the coins in all the coins in all the coins in all the coins in all the coins in all the coins in all the coins in"
+    },
+    {
+      "index": 26,
+      "prompt": "Nora buys 25 packs containing 8 cookies each and receives 10 extra cookies. How many cookies is that in total?\nSolve step by step. End with Answer: <number>.",
+      "expected": "210",
+      "predicted": 10.0,
+      "correct": false,
+      "text": "To find the number of plates that are in total, we need to find the number of packs containing 8 and 10.\n\nSolving for packs, we get:\n\nSolving for packs containing 8 and 10, we get:\n\nSolving for packs containing 8 and 10, we get:\n\nSolving for packs containing 8 and 10, we get:\n\nSolving for packs containing 8 and 10, we get:\n\nSolving for packs containing 8 and 10, we get:\n\nSolving for packs containing 8 and 10, we get:\n\n"
+    },
+    {
+      "index": 27,
+      "prompt": "A shop has 13 large boxes and 1 small boxes. Each box contains 5 shells. How many shells are in all the boxes?\nSolve step by step. End with Answer: <number>.",
+      "expected": "70",
+      "predicted": 1.0,
+      "correct": false,
+      "text": "To solve this problem, we need to understand the problem. The shop has 13 large box and 1 small box.\n\nSolving for the number of-size box, we get:\n\nnumber of-size box = (3 + 1)(3 + 1)(3 + 1)(3 + 1)(3 + 1)(3 + 1)(3 + 1)(3 + 1)(3 + 1)(3 + 1)(3 + 1)(3 + 1)(3 + 1)(3 + 1)(3 + 1)(3 + 1"
+    },
+    {
+      "index": 28,
+      "prompt": "There are 1250 pairs of shoes in the warehouse. There are 540 pairs that are blue. The rest are either green or purple. The number of green shoes is equal to the number of purple shoes. How many pairs of purple shoes are in the warehouse?\nSolve step by step. End with Answer: <number>.",
+      "expected": "355",
+      "predicted": null,
+      "correct": false,
+      "text": "To find the number of pairs of yellow and blue shoes, we need to find the number of blue and blue shoes.\nSum of the two numbers is given by the formula:\nSum of the two numbers is given by the formula:\nSum of the two numbers is given by the formula:\nSum of the two numbers is given by the formula:\nSum of the two numbers is given by the formula:\nSum of the two numbers is given by the formula:\nSum of the two numbers is given by the formula:\nSum of the two numbers is given by the formula:"
+    },
+    {
+      "index": 29,
+      "prompt": "Owen reads 9 pages before lunch and 22 after lunch each day. How many pages does Owen read in 7 days?\nSolve step by step. End with Answer: <number>.",
+      "expected": "217",
+      "predicted": 7.0,
+      "correct": false,
+      "text": "To find the number of page lengths in 7 days, we need to find the number of page lengths in 7 days.\n\nSolving for x, we get:\n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n-"
+    },
+    {
+      "index": 30,
+      "prompt": "Calculate 13 * 1.\nSolve step by step. End with Answer: <number>.",
+      "expected": "13",
+      "predicted": 7.0,
+      "correct": false,
+      "text": "Sure, here's a step-by-step approach to help you solve the problem:\n\n1. Identify the key elements of the problem you're trying to solve.\n2. Identify the key elements that are crucial to the problem.\n3. Identify the key elements that are crucial to the problem.\n4. Identify the key elements that are crucial to the problem.\n5. Identify the key elements that are essential to the problem.\n6. Identify the key elements that are essential to the problem.\n7. Identify the key elements that are essential to the problem.\n"
+    },
+    {
+      "index": 31,
+      "prompt": "Tom decides to renovate a house.  There are 3 bedrooms and each bedroom takes 4 hours to renovate.  The kitchen takes 50% longer than each bedroom.  The living room took twice as much time as everything else combined.  How long did everything take?\nSolve step by step. End with Answer: <number>.",
+      "expected": "54",
+      "predicted": null,
+      "correct": false,
+      "text": "To solve this problem, let's break it down into manageable parts. We know that the living room is a large, manageable space, and the living room is a large, manageable space. \n\nWe know that the living room is a large, manageable space, and the living room is a large, manageable space. We can start by renovating the living room, which is a large, manageable space. We can then renovate the living room, which is a large, manageable space.\n\nNow, we can renovate the living room, which is a large, manage"
+    },
+    {
+      "index": 32,
+      "prompt": "A shop has 19 large boxes and 19 small boxes. Each box contains 9 books. How many books are in all the boxes?\nSolve step by step. End with Answer: <number>.",
+      "expected": "342",
+      "predicted": 18.0,
+      "correct": false,
+      "text": "To find the number of books in all the box, we need to find the number of books in all the box. \n\nThe total number of books in all the box is 18. \n\nTo find the number of books in all the box, we need to find the number of books in all the box. \n\nThe total number of books in all the box is 18. \n\nTo find the number of books in all the box, we need to find the number of books in all the box. \n\nThe total number of books in all the box is 18. \n\nTo find"
+    },
+    {
+      "index": 33,
+      "prompt": "Sam has 29 cards, receives 46 more, then gives away 4. How many are left?\nSolve step by step. End with Answer: <number>.",
+      "expected": "71",
+      "predicted": 29.0,
+      "correct": false,
+      "text": "To find the number of left-handed cards, we need to find the number of left-handed cards.\n\nSam has 29 cards, so we need to find the number of left-handed cards.\n\nSam has 29 cards, so we need to find the number of left-handed cards.\n\nSam has 29 cards, so we need to find the number of left-handed cards.\n\nSam has 29 cards, so we need to find the number of left-handed cards.\n\nSam has 29 cards, so we need to find the number of"
+    },
+    {
+      "index": 34,
+      "prompt": "What is 8 + 9?\nSolve step by step. End with Answer: <number>.",
+      "expected": "17",
+      "predicted": null,
+      "correct": false,
+      "text": "To find the number of terms in the given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given input.\n\nTo find the number of terms in the given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given input"
+    },
+    {
+      "index": 35,
+      "prompt": "What is 60 - 26?\nSolve step by step. End with Answer: <number>.",
+      "expected": "34",
+      "predicted": null,
+      "correct": false,
+      "text": "To find the number of terms in the given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given input.\n\nTo find the number of terms in the given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given given input"
+    },
+    {
+      "index": 36,
+      "prompt": "There are 350 stickers. After 7 are removed, the rest are shared equally among 7 people. How many does each person get?\nSolve step by step. End with Answer: <number>.",
+      "expected": "49",
+      "predicted": null,
+      "correct": false,
+      "text": "To find the number of people who get the number of stickers, we need to find the number of people who get the number of stickers.\n\nnumber of stickers is given by the formula:\nnumber of stickers is given by the formula:\nnumber of stickers is given by the formula:\nnumber of stickers is given by the formula:\nnumber of stickers is given by the formula:\nnumber of stickers is given by the formula:\nnumber of stickers is given by the formula:\nnumber of stickers is given by the formula:\n"
+    },
+    {
+      "index": 37,
+      "prompt": "What is 62 + 22?\nSolve step by step. End with Answer: <number>.",
+      "expected": "84",
+      "predicted": 62.0,
+      "correct": false,
+      "text": "To find the number of terms in 62 + 22, we can use the formula for the number of terms in 62 + 22. \n\nFirst, we need to find the first term in 62 + 22. \n\nNow, we can find the first term in 62 + 22. \n\nNow, we can find the first term in 62 + 22. \n\nNow, we can find the first term in 62 + 22. \n\nNow, we can find the first term in 62 + 22. \n\nNow, we can find the first term in 62"
+    },
+    {
+      "index": 38,
+      "prompt": "Leo has 23 bags with 11 shells in each bag. After giving away 19 bags, how many shells remain?\nSolve step by step. End with Answer: <number>.",
+      "expected": "44",
+      "predicted": null,
+      "correct": false,
+      "text": "To find the number of-number- remainder of the number, we need to find the number of-number- remainder of the number.\n\nnumber of-number- remainder of the number is:\nnumber of-number- remainder of the number is:\nnumber of-number- remainder of the number is:\nnumber of-number- remainder of the number is:\nnumber of-number- remainder of the number is:\nnumber of-number- remainder of the number is:\nnumber of-"
+    },
+    {
+      "index": 39,
+      "prompt": "Annie walked 5 blocks from her house to the bus stop. She rode the bus 7 blocks to the coffee shop. Later, she came home the same way. How many blocks did Annie travel in all?\nSolve step by step. End with Answer: <number>.",
+      "expected": "24",
+      "predicted": null,
+      "correct": false,
+      "text": "To find out how many blockchain technology is in the form of a single, multiple, multiple, multiple, multiple, multiple, multiple, multiple, multiple, multiple, multiple, multiple, multiple, multiple, multiple, multiple, multiple, multiple, multiple, multiple, multiple, multiple, multiple, multiple, multiple, multiple, multiple, multiple, multiple, multiple, multiple, multiple, multiple, multiple, multiple, multiple, multiple, multiple, multiple, multiple, multiple, multiple, multiple, multiple, multiple, multiple, multiple, multiple, multiple, multiple, multiple, multiple, multiple, multiple, multiple, multiple, multiple"
+    },
+    {
+      "index": 40,
+      "prompt": "Leo has 25 bags with 6 apples in each bag. After giving away 16 bags, how many apples remain?\nSolve step by step. End with Answer: <number>.",
+      "expected": "54",
+      "predicted": 6.0,
+      "correct": false,
+      "text": "To find the number of apples in the given bag, we need to find the number of apples in each bag.\n\nnumber of apples in the given bag is 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6 * 6"
+    },
+    {
+      "index": 41,
+      "prompt": "Ella has 18 cookies and gives away 1. How many cookies remain?\nSolve step by step. End with Answer: <number>.",
+      "expected": "17",
+      "predicted": null,
+      "correct": false,
+      "text": "To find the number of safer-looking-array-squared-squared-squared-squared-squared-squared-squared-squared-squared-squared-squared-squared-squared-squared-squared-squared-squared-squared-squared-squared-squared-squared-squared-squared-squared-squared-squared-squared-squared"
+    },
+    {
+      "index": 42,
+      "prompt": "Owen reads 14 pages before lunch and 13 after lunch each day. How many pages does Owen read in 4 days?\nSolve step by step. End with Answer: <number>.",
+      "expected": "108",
+      "predicted": 1.0,
+      "correct": false,
+      "text": "To find the number of page lengths in Owen reads, we need to find the number of page lengths in each page.\n\n1. The number of page lengths in each page is:\n- 1.2\n- 1.3\n- 1.3\n- 1.3\n- 1.3\n- 1.3\n- 1.3\n- 1.3\n- 1.3\n- 1.3\n- 1.3\n- 1.3\n- 1.3\n- 1.3\n- 1.3\n- 1.3\n- 1."
+    },
+    {
+      "index": 43,
+      "prompt": "Zoe has 20 bags with 10 cards in each bag. After giving away 14 bags, how many cards remain?\nSolve step by step. End with Answer: <number>.",
+      "expected": "60",
+      "predicted": 10.0,
+      "correct": false,
+      "text": "To find the number of cards in the first bag, we need to find the number of cards in the second bag.\n\nnumber of cards in the second bag is 10 * 10 = 10.\n\nNow, we need to find the number of cards in the second bag:\n\nnumber of cards in the second bag = 10 * 10 = 10\n\nSo, the number of cards in the second bag is 10 * 10 = 10.\n\nSo, the number of cards in the second bag is 10 * 10 = 10.\n\nSo, the number of cards in the second bag is 10 * 10"
+    },
+    {
+      "index": 44,
+      "prompt": "Ben has 72 cookies and finds 21 more. How many cookies does Ben have now?\nSolve step by step. End with Answer: <number>.",
+      "expected": "93",
+      "predicted": null,
+      "correct": false,
+      "text": "To find the number of safer-split areas, we need to find the total number of-around areas.\n\nnumber of-around areas is the number of-around areas, so we can set up the equation:\n\nnumber of-around areas = (number of-around areas) / (number of-around areas)\n\nnumber of-around areas = (number of-around areas) / (number of-around areas)\n\nnumber of-around areas = (number of-around areas)"
+    },
+    {
+      "index": 45,
+      "prompt": "What is 33 - 28?\nSolve step by step. End with Answer: <number>.",
+      "expected": "5",
+      "predicted": 1.0,
+      "correct": false,
+      "text": "<number>.\n\nSum of the numbers in the given list:\n1 + (number of numbers) + (number of numbers) + (number of numbers) + (number of numbers) + (number of numbers) + (number of numbers) + (number of numbers) + (number of numbers) + (number of numbers) + (number of numbers) + (number of numbers) + (number of numbers) + (number of numbers) + (number of numbers) + (number of numbers) + (number"
+    },
+    {
+      "index": 46,
+      "prompt": "Maya buys 15 packs of 9 cookies each and uses 5 cookies. How many are left?\nSolve step by step. End with Answer: <number>.",
+      "expected": "130",
+      "predicted": null,
+      "correct": false,
+      "text": "To find the number of left-handed individuals, we need to find the number of left-handed individuals.\n\nSetting the number of left-handed individuals, we get:\nSetting the number of left-handed individuals:\nSetting the number of left-handed individuals:\nSetting the number of left-handed individuals:\nSetting the number of left-handed individuals:\nSetting the number of left-handed individuals:\nSetting the number of left-handed individuals:\nSetting the number of left-"
+    },
+    {
+      "index": 47,
+      "prompt": "A shop has 17 large boxes and 23 small boxes. Each box contains 9 apples. How many apples are in all the boxes?\nSolve step by step. End with Answer: <number>.",
+      "expected": "360",
+      "predicted": 17.0,
+      "correct": false,
+      "text": "To find the number of apples in all the box, we need to find the number of apples in each box.\n\nnumber of apples in the box is 17 + 1 = 17.\n\nNow, we need to find the number of apples in each box.\n\nnumber of apples in the box is 17 + 1 = 17.\n\nSo, the number of apples in the box is 17 + 1 = 17.\n\nSo, the number of apples in the box is 17 + 1 = 17.\n\nSo, the number of apples in the box is 17"
+    },
+    {
+      "index": 48,
+      "prompt": "Calculate 26 minus 3.\nSolve step by step. End with Answer: <number>.",
+      "expected": "23",
+      "predicted": 3.0,
+      "correct": false,
+      "text": "To find the number of minus 3, we need to find the number of minus 3.\n\nSum of 3 is 3.\nSum of 3 is 3.\nSum of 3 is 3.\nSum of 3 is 3.\nSum of 3 is 3.\nSum of 3 is 3.\nSum of 3 is 3.\nSum of 3 is 3.\nSum of 3 is 3.\nSum of 3 is 3.\nSum of 3 is 3.\nSum of 3 is 3.\nSum of 3 is 3.\nSum"
+    },
+    {
+      "index": 49,
+      "prompt": "Nora has 81 stickers, receives 31 more, then gives away 5. How many are left?\nSolve step by step. End with Answer: <number>.",
+      "expected": "107",
+      "predicted": 3.0,
+      "correct": false,
+      "text": "To find the number of left-handed individuals, we need to find the number of left-handed individuals.\n\nSum of the numbers:\n1 + (1 + 2 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 +"
+    },
+    {
+      "index": 50,
+      "prompt": "There are 1 boxes with 11 books in each box. How many books are there altogether?\nSolve step by step. End with Answer: <number>.",
+      "expected": "11",
+      "predicted": 1.0,
+      "correct": false,
+      "text": "To find the number of books in the given box, we need to find the number of books in each box.\n\nnumber of books in the given box is 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 +"
+    },
+    {
+      "index": 51,
+      "prompt": "What is 13 times 7?\nSolve step by step. End with Answer: <number>.",
+      "expected": "91",
+      "predicted": null,
+      "correct": false,
+      "text": "Setting a set of numbers is a crucial step in solving problems. The key is to understand the problem and its relationships. The problem is a set of numbers that can be expressed as a set of numbers. The set of numbers is given by the set of numbers.\n\nSetting a set of numbers is a crucial step in solving problems. The set of numbers is given by the set of numbers. The set of numbers is given by the set of numbers. The set of numbers is given by the set of numbers.\n\nSetting a set of numbers is a crucial step in solving problems. The set of"
+    },
+    {
+      "index": 52,
+      "prompt": "Alex starts with 5 apples, loses 5, then gets 1 more. How many apples does Alex have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "1",
+      "predicted": 2.0,
+      "correct": false,
+      "text": "To solve this problem, we need to find the number of apples that Alex has. \n\nThe number of apples that Alex has is 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 *"
+    },
+    {
+      "index": 53,
+      "prompt": "Owen has 19 bags with 12 pencils in each bag. After giving away 1 bags, how many pencils remain?\nSolve step by step. End with Answer: <number>.",
+      "expected": "216",
+      "predicted": 2.0,
+      "correct": false,
+      "text": "To find the number ofpath of the number ofpath of the number of papercils, we need to find the number of papercils.\n\nnumber of papercils is given by the formula:\nnumber of papercils = (number of papercils) / 2\nnumber of papercils = (number of papercils) / 2\nnumber of papercils = (number of papercils) / 2\nnumber of papercils = (number of papercils) / 2\nnumber of papercils = (n"
+    },
+    {
+      "index": 54,
+      "prompt": "Ben buys 18 packs containing 2 pencils each and receives 3 extra pencils. How many pencils is that in total?\nSolve step by step. End with Answer: <number>.",
+      "expected": "39",
+      "predicted": 2.0,
+      "correct": false,
+      "text": "To find the number ofpacks in total, we need to find the number ofpacks in each of the two numbers.\n\nnumber ofpacks = 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 *"
+    },
+    {
+      "index": 55,
+      "prompt": "What is 47 - 1?\nSolve step by step. End with Answer: <number>.",
+      "expected": "46",
+      "predicted": 5.0,
+      "correct": false,
+      "text": "Sure, here's a step-by-step approach to help you understand the problem and its implications:\n\n1. **Setting the Sentence**: This involves setting the Sentence and the Sentence.\n2. **Sentence**: This involves setting the Sentence and the Sentence.\n3. **Sentence**: This involves setting the Sentence and the Sentence.\n4. **Sentence**: This involves setting the Sentence and the Sentence.\n5. **Sentence**"
+    },
+    {
+      "index": 56,
+      "prompt": "Owen shares 56 apples equally among 7 people. How many does each person get?\nSolve step by step. End with Answer: <number>.",
+      "expected": "8",
+      "predicted": 5.0,
+      "correct": false,
+      "text": "To find the number of people who get the number of apples, we need to find the number of people who get the number of apples.\n\nSum of 56 people:\n1.2 * 56 = 56\n2.5 * 56 = 56\n3.5 * 56 = 56\n4.5 * 56 = 56\n5.5 * 56 = 56\n5.5 * 56 = 56\n6.5 * 56 = 56\n7.5 * 56 = 56\n7.5 * 56 = 5"
+    },
+    {
+      "index": 57,
+      "prompt": "A shop has 19 large boxes and 5 small boxes. Each box contains 2 pencils. How many pencils are in all the boxes?\nSolve step by step. End with Answer: <number>.",
+      "expected": "48",
+      "predicted": 2.0,
+      "correct": false,
+      "text": "To find the number ofpairs in all the box, we need to find the number ofpairs in each box.\n\nnumber ofpairs in all the box is 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2 * 2"
+    },
+    {
+      "index": 58,
+      "prompt": "Sam has 8 bags with 5 cards in each bag. After giving away 5 bags, how many cards remain?\nSolve step by step. End with Answer: <number>.",
+      "expected": "15",
+      "predicted": 5.0,
+      "correct": false,
+      "text": "To find the number of cards in the given bag, we need to find the number of cards in each bag.\n\nnumber of cards in the given bag is 8 * 5 * 5 * 5 * 5 * 5 * 5 * 5 * 5 * 5 * 5 * 5 * 5 * 5 * 5 * 5 * 5 * 5 * 5 * 5 * 5 * 5 * 5 * 5 * 5 * 5 * 5 * 5 * 5 * 5 * 5 * 5 * 5 * 5 * 5 * 5 * 5 * 5 * 5 * 5 * 5 * 5 * 5 * 5 * 5 * 5 * 5 *"
+    },
+    {
+      "index": 59,
+      "prompt": "A shop has 15 large boxes and 17 small boxes. Each box contains 12 cookies. How many cookies are in all the boxes?\nSolve step by step. End with Answer: <number>.",
+      "expected": "384",
+      "predicted": 12.0,
+      "correct": false,
+      "text": "To find the number of containers in all the box, we need to find the total number of items in the shop.\n\nnumber of items in the shop is 15 * 12 = 15.\n\nNow, we need to find the total number of items in the shop.\n\nnumber of items in the shop is 15 * 12 = 15.\n\nSo, the total number of items in the shop is 15 * 12 = 15.\n\nSo, the total number of items in the shop is 15 * 12 = 15.\n\nSo, the total number of items in the shop is 15 * 12 ="
+    },
+    {
+      "index": 60,
+      "prompt": "What is 11 times 8?\nSolve step by step. End with Answer: <number>.",
+      "expected": "88",
+      "predicted": 8.0,
+      "correct": false,
+      "text": "To find the number of times 8 is 8, we can use the formula for the number of times 8 is 8. \n\nSum of 8 is 8. \n\nNow, we can use the formula for the number of times 8 is 8. \n\nSum of 8 is 8. \n\nSum of 8 is 8. \n\nSum of 8 is 8. \n\nSum of 8 is 8. \n\nSum of 8 is 8. \n\nSum of 8 is 8. \n\nSum of 8 is 8. \n\nSum"
+    },
+    {
+      "index": 61,
+      "prompt": "Calculate 6 plus 43.\nSolve step by step. End with Answer: <number>.",
+      "expected": "49",
+      "predicted": 1.0,
+      "correct": false,
+      "text": "To find the 6 + (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 - (1 -"
+    },
+    {
+      "index": 62,
+      "prompt": "A shop has 17 large boxes and 4 small boxes. Each box contains 8 books. How many books are in all the boxes?\nSolve step by step. End with Answer: <number>.",
+      "expected": "168",
+      "predicted": 8.0,
+      "correct": false,
+      "text": "To find the number of books in all the box, we need to find the total number of books in all the box.\n\nnumber of books in all the box is 8 * 8 * 8 * 8 * 8 * 8 * 8 * 8 * 8 * 8 * 8 * 8 * 8 * 8 * 8 * 8 * 8 * 8 * 8 * 8 * 8 * 8 * 8 * 8 * 8 * 8 * 8 * 8 * 8 * 8 * 8 * 8 * 8 * 8 * 8 * 8 * 8 * 8 * 8 * 8 * 8 * 8 * 8 * 8 * 8 * 8 *"
+    },
+    {
+      "index": 63,
+      "prompt": "Sam starts with 60 cookies, loses 27, then gets 8 more. How many cookies does Sam have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "41",
+      "predicted": 6.0,
+      "correct": false,
+      "text": "To find the number of safer-loses-buzzarelles, we need to find the number of new-buzzarelles.\n\nnumber of new-buzzarelles is 10 * 3 = 6.\n\nNow, we need to find the number of new-buzzarelles:\n\nnumber of new-buzzarelles = 6\n\nSo, the number of new-buzzarelles is 6."
+    },
+    {
+      "index": 64,
+      "prompt": "What is 41 - 7?\nSolve step by step. End with Answer: <number>.",
+      "expected": "34",
+      "predicted": 7.0,
+      "correct": false,
+      "text": "To solve the problem, we need to understand the relationship between the number of terms and the number of terms. The first term is 7, and the second term is 7.\n\nSolving the second term is crucial because it allows us to solve the equation as follows:\n\nnumber of terms = 7\n\nNow, we need to find the value of the first term. The first term is 7, and the second term is 7.\n\nNow, we need to find the value of the second term. The second term is 7, and the third term is 7.\n\nNow, we need to find the"
+    },
+    {
+      "index": 65,
+      "prompt": "Leo starts with 18 shells, loses 15, then gets 10 more. How many shells does Leo have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "13",
+      "predicted": 18.0,
+      "correct": false,
+      "text": "Sure, here's a simple example:\n\n1. The number of-day-a-day (Mo) is 18 + 1 = 18 + 1 = 18 + 1 = 18 + 1 = 18 + 1 = 18 + 1 = 18 + 1 = 18 + 1 = 18 + 1 = 18 + 1 = 18 + 1 = 18 + 1 = 18 + 1 = 18 + 1 = 18 + 1 = 18 + 1 = 18 + 1 = 18 + 1 = 18 + 1 = 18 + 1 = 18 + 1 = 18 + 1 = 18 + 1 = 18 + 1 = 18 + 1 = 18"
+    },
+    {
+      "index": 66,
+      "prompt": "A shop has 6 large boxes and 16 small boxes. Each box contains 4 shells. How many shells are in all the boxes?\nSolve step by step. End with Answer: <number>.",
+      "expected": "88",
+      "predicted": 6.0,
+      "correct": false,
+      "text": "To find the number of-size-average items in all the boxs, we need to find the total number of-size-average items in each box.\n\nnumber of boxs in all the boxs is 6 * 4 = 6.\n\nNow, we need to find the total number of-size-average items in each box.\n\nnumber of boxs in all the boxs is 6 * 4 = 6.\n\nSo, the total number of-size-average items in all the boxs is 6 * 4 = 6.\n\nSo"
+    },
+    {
+      "index": 67,
+      "prompt": "Ben buys 9 packs of 3 marbles each and uses 3 marbles. How many are left?\nSolve step by step. End with Answer: <number>.",
+      "expected": "24",
+      "predicted": 3.0,
+      "correct": false,
+      "text": "To find the total number of left-handed individuals, we need to find the total number of left-handed individuals.\n\nnumber of right-handed individuals = (3 * 3 * 3 * 3 * 3 * 3 * 3 * 3 * 3 * 3 * 3 * 3 * 3 * 3 * 3 * 3 * 3 * 3 * 3 * 3 * 3 * 3 * 3 * 3 * 3 * 3 * 3 * 3 * 3 * 3 * 3 * 3 * 3 * 3 * 3 * 3 * 3 * 3 * 3 * 3 * 3 * 3 * 3 * 3 * 3 *"
+    },
+    {
+      "index": 68,
+      "prompt": "Maya buys 17 packs containing 1 cookies each and receives 6 extra cookies. How many cookies is that in total?\nSolve step by step. End with Answer: <number>.",
+      "expected": "23",
+      "predicted": 1.0,
+      "correct": false,
+      "text": "To find the total number of plates in total, we need to find the total number of plates in each of the 5-10-year-old items.\n\nSolving for 1, we get:\nSolving for 1, we get:\nSolving for 1, we get:\nSolving for 1, we get:\nSolving for 1, we get:\nSolving for 1, we get:\nSolving for 1, we get:\nSolving for 1, we get:\nSolving for 1, we get:\nSolving for 1, we get:\nSolving for 1"
+    },
+    {
+      "index": 69,
+      "prompt": "There are 572 shells. After 451 are removed, the rest are shared equally among 11 people. How many does each person get?\nSolve step by step. End with Answer: <number>.",
+      "expected": "11",
+      "predicted": null,
+      "correct": false,
+      "text": "To find the number of people who get the number of people who get the number of people who get the number of people who get the number of people who get the number of people who get the number of people who get the number of people who get the number of people who get the number of people who get the number of people who get the number of people who get the number of people who get the number of people who get the number of people who get the number of people who get the number of people who get the number of people who get the number of people who get the number of people who get the number of people who get"
+    },
+    {
+      "index": 70,
+      "prompt": "Calculate 23 minus 20.\nSolve step by step. End with Answer: <number>.",
+      "expected": "3",
+      "predicted": 3.0,
+      "correct": true,
+      "text": "To find the number of minus 20, we need to find the number of minus 20.\nSum of the number of minus 20 is:\n\n1 + (1 + 2 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3"
+    },
+    {
+      "index": 71,
+      "prompt": "Alex has 89 stickers and gives away 25. How many stickers remain?\nSolve step by step. End with Answer: <number>.",
+      "expected": "64",
+      "predicted": 8.0,
+      "correct": false,
+      "text": "To find the number of stickers in a given number, we need to find the number of stickers in the given number.\n\nnumber of stickers in the given number is 8.\n\nNow, we need to find the number of stickers in the given number.\n\nnumber of stickers in the given number is 8.\n\nSo, the number of stickers in the given number is 8."
+    },
+    {
+      "index": 72,
+      "prompt": "Leo has 76 apples, receives 29 more, then gives away 2. How many are left?\nSolve step by step. End with Answer: <number>.",
+      "expected": "103",
+      "predicted": null,
+      "correct": false,
+      "text": "To find the number of left-handed people in the world, we need to find the number of left-handed people in the world. \n\nSetting the number of left-handed people in the world, we get:\nSetting the number of left-handed people in the world, we get:\nSetting the number of left-handed people in the world, we get:\nSetting the number of left-handed people in the world, we get:\nSetting the number of left-handed people in the world, we get:\n"
+    },
+    {
+      "index": 73,
+      "prompt": "Ella buys 24 packs of 5 books each and uses 10 books. How many are left?\nSolve step by step. End with Answer: <number>.",
+      "expected": "110",
+      "predicted": 10.0,
+      "correct": false,
+      "text": "To find the number of left-handed individuals, we need to find the number of left-handed individuals.\n\nnumber of left-handed individuals = 10\n\nNow, we need to find the number of left-handed individuals.\n\nnumber of left-handed individuals = 10\n\nSo, the number of left-handed individuals is 10."
+    },
+    {
+      "index": 74,
+      "prompt": "Nora has 8 bags with 5 pencils in each bag. After giving away 2 bags, how many pencils remain?\nSolve step by step. End with Answer: <number>.",
+      "expected": "30",
+      "predicted": 8.0,
+      "correct": false,
+      "text": "To find the number ofpaths in the given bag, we need to find the number ofpaths in each bag.\n\nSum of the paths in the bag is 8.\nSum of the paths in the bag is 8.\nSum of the paths in the bag is 8.\nSum of the paths in the bag is 8.\nSum of the paths in the bag is 8.\nSum of the paths in the bag is 8.\nSum of the paths in the bag is 8.\nS"
+    },
+    {
+      "index": 75,
+      "prompt": "Ella has 13 marbles, receives 9 more, then gives away 2. How many are left?\nSolve step by step. End with Answer: <number>.",
+      "expected": "20",
+      "predicted": 3.0,
+      "correct": false,
+      "text": "To find the number of left-handed individuals, we need to find the number of left-handed individuals.\n\nSum of the two numbers is:\n1 + (1 + 2 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 +"
+    },
+    {
+      "index": 76,
+      "prompt": "Nora has 14 bags with 11 books in each bag. After giving away 9 bags, how many books remain?\nSolve step by step. End with Answer: <number>.",
+      "expected": "55",
+      "predicted": 10.0,
+      "correct": false,
+      "text": "To find the number of books in the given bag, we need to find the number of books in each bag.\n\nnumber of books in the given bag is 10 * 10 * 10 * 10 * 10 * 10 * 10 * 10 * 10 * 10 * 10 * 10 * 10 * 10 * 10 * 10 * 10 * 10 * 10 * 10 * 10 * 10 * 10 * 10 * 10 * 10 * 10 * 10 * 10 * 10 * 10 * 10 * 10 * 10 * 10 * 10 * 10 * 10 * 10 * 10 * 10 * 10 * 10 * 10 * 10 * 10 * 10 *"
+    },
+    {
+      "index": 77,
+      "prompt": "Maya starts with 44 apples, loses 14, then gets 7 more. How many apples does Maya have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "37",
+      "predicted": 3.0,
+      "correct": false,
+      "text": "To find the number of apples that Maya has, we need to calculate the number of apples that Maya has.\nSum of apples:\n1.2 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 +"
+    },
+    {
+      "index": 78,
+      "prompt": "Jackson has 5 times more money than Williams. Together, they have $150. How much money, in dollars, does Jackson have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "125",
+      "predicted": 5.0,
+      "correct": false,
+      "text": "To find the total amount of money, we need to find the total amount of money.\n\nNumber of days:\n150 + 5 = 5\n\nSo, the total amount of money is 5."
+    },
+    {
+      "index": 79,
+      "prompt": "Ben buys 3 packs of 2 pencils each and uses 6 pencils. How many are left?\nSolve step by step. End with Answer: <number>.",
+      "expected": "0",
+      "predicted": 6.0,
+      "correct": false,
+      "text": "To find the number of left-handedness in the given problem, we need to find the total number of left-handedness in the problem.\n\nnumber of right-handedness = 6\n\nNow, we need to find the total number of left-handedness in the problem.\n\nnumber of left-handedness = 6\n\nSo, the total number of left-handedness in the problem is 6."
+    },
+    {
+      "index": 80,
+      "prompt": "Nora reads 4 pages before lunch and 3 after lunch each day. How many pages does Nora read in 7 days?\nSolve step by step. End with Answer: <number>.",
+      "expected": "49",
+      "predicted": 6.0,
+      "correct": false,
+      "text": "To find the number of page numbers in 7 days, we need to find the number of page numbers in 7 days.\n\nnumber of page numbers in 7 days = 6\n\nNow, we can find the number of page numbers in 7 days by dividing the number of page numbers in 7 days by the number of page numbers in 7 days.\n\nnumber of page numbers in 7 days = 6\n\nSo, the number of page numbers in 7 days is 6."
+    },
+    {
+      "index": 81,
+      "prompt": "In a bookstore, a book costs $5. When Sheryll bought 10 books, she was given a discount of $0.5 each. How much did Sheryll pay in all?\nSolve step by step. End with Answer: <number>.",
+      "expected": "45",
+      "predicted": 5.0,
+      "correct": false,
+      "text": "To find the total cost of the book, we need to calculate the total cost of the book.\n\nNumber of books is $0.5.\n\nTo find the total cost of the book, we need to add up all the cost of the book and divide by the total cost of the book.\n\nNumber of books is $0.5 * $0.5 = $5.\n\nSo, the total cost of the book is $5."
+    },
+    {
+      "index": 82,
+      "prompt": "Lina has 43 books, receives 41 more, then gives away 7. How many are left?\nSolve step by step. End with Answer: <number>.",
+      "expected": "77",
+      "predicted": 3.0,
+      "correct": false,
+      "text": "To find the number of left-handed books in a book, we need to find the number of left-handed books in the book.\n\nSum of the books in the book is:\n1. 2. 3. 3. 3. 3. 3. 3. 3. 3. 3. 3. 3. 3. 3. 3. 3. 3. 3. 3. 3. 3. 3. 3. 3. 3. 3. 3. 3. 3. 3. 3. 3. 3. 3. 3. 3. 3. 3. 3. 3. 3. 3"
+    },
+    {
+      "index": 83,
+      "prompt": "Leo buys 16 packs of 11 pencils each and uses 3 pencils. How many are left?\nSolve step by step. End with Answer: <number>.",
+      "expected": "173",
+      "predicted": 6.0,
+      "correct": false,
+      "text": "To find the number of left-handedness in the given problem, we need to find the total number of left-handedness in the problem.\n\nnumber of right-handedness = 6\n\nNow, we need to find the total number of left-handedness in the problem.\n\nnumber of left-handedness = 6\n\nSo, the total number of left-handedness in the problem is 6."
+    },
+    {
+      "index": 84,
+      "prompt": "Ben has 1 bags with 10 marbles in each bag. After giving away 1 bags, how many marbles remain?\nSolve step by step. End with Answer: <number>.",
+      "expected": "0",
+      "predicted": 10.0,
+      "correct": false,
+      "text": "To find the number of marbles in the given bag, we need to find the total number of marbles in each bag.\n\nnumber of marbles in the given bag is 10 * 10 = 10.\n\nNow, we need to find the total number of marbles in the given bag.\n\nnumber of marbles in the given bag is 10 * 10 = 10.\n\nSo, the total number of marbles in the given bag is 10 * 10 = 10.\n\nSo, the total number of marbles in the given bag is 10 * 10 = 10.\n\nSo, the"
+    },
+    {
+      "index": 85,
+      "prompt": "Zoe shares 90 books equally among 9 people. How many does each person get?\nSolve step by step. End with Answer: <number>.",
+      "expected": "10",
+      "predicted": 10.0,
+      "correct": true,
+      "text": "To find the number of people who get the number of books, we need to find the number of people who get the number of books.\n\nSum of books is 10.\nSum of books is 10.\nSum of books is 10.\nSum of books is 10.\nSum of books is 10.\nSum of books is 10.\nSum of books is 10.\nSum of books is 10.\nSum of books is 10.\nSum of books is 10.\nSum of books is 10.\nSum of books is 10.\nSum"
+    },
+    {
+      "index": 86,
+      "prompt": "Nora starts with 48 cookies, loses 13, then gets 12 more. How many cookies does Nora have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "47",
+      "predicted": null,
+      "correct": false,
+      "text": "To find the number of safer-split areas of a given area, we need to find the total number of areas of the area.\n\nnumber of areas of the area is given by the formula:\nnumber of areas of the area is given by the formula:\nnumber of areas of the area is given by the formula:\nnumber of areas of the area is given by the formula:\nnumber of areas of the area is given by the formula:\nnumber of areas of the area is given by the formula:\nnumber of areas of the area is given by the formula:"
+    },
+    {
+      "index": 87,
+      "prompt": "There are 528 stickers. After 48 are removed, the rest are shared equally among 12 people. How many does each person get?\nSolve step by step. End with Answer: <number>.",
+      "expected": "40",
+      "predicted": null,
+      "correct": false,
+      "text": "To find the number of people who get each person on the left side of the list, we need to find the number of people who get each person on the right side of the list.\n\nnumber of people:\nnumber of people: \n                                                                           "
+    },
+    {
+      "index": 88,
+      "prompt": "Ellen is in charge of parking at a golf tournament. Once the main lot is full, she must direct cars to park in the overflow lot. She must transport the patrons who parked in the overflow lot up to the main lot using a golf cart. Ellen can fit 3 patrons in a golf cart. There are 12 patrons who came in cars and 27 from a bus waiting in the overflow parking lot. How many golf carts does Ellen need to transport them?\nSolve step by step. End with Answer: <number>.",
+      "expected": "13",
+      "predicted": null,
+      "correct": false,
+      "text": "To find the number of golf balls that can be transported to parking at a golf ball, we need to calculate the number of golf balls that can be transported to parking at a golf ball.\n\nThe total number of golf balls that can be transported to parking at a gchoin' golf ball is:\n\nnumber of golf balls that can be transported to parking at a gchoin' gchoin' gchoin' ball\n\nnumber of golf balls that can be transported to parking at a"
+    },
+    {
+      "index": 89,
+      "prompt": "Nora buys 18 packs of 5 books each and uses 11 books. How many are left?\nSolve step by step. End with Answer: <number>.",
+      "expected": "79",
+      "predicted": 18.0,
+      "correct": false,
+      "text": "To find the number of left-handed individuals, we need to find the number of left-handed individuals.\n\nnumber of left-handed individuals is 18 * 10 = 18.\n\nNow, we need to find the number of left-handed individuals.\n\nnumber of left-handed individuals is 18 * 10 = 18.\n\nSo, the number of left-handed individuals is 18 * 10 = 18.\n\nSo, the number of left-handed individuals is 18."
+    },
+    {
+      "index": 90,
+      "prompt": "Maya buys 2 packs of 3 marbles each and uses 6 marbles. How many are left?\nSolve step by step. End with Answer: <number>.",
+      "expected": "0",
+      "predicted": null,
+      "correct": false,
+      "text": "To find the number of left-handednesses, we need to find the number of right-handednesses.\n\nSetting the number of right-handednesses, we get:\nSetting the number of right-handednesses, we get:\nSetting the number of right-handednesses, we get:\nSetting the number of right-handednesses, we get:\nSetting the number of right-handednesses, we get:\nSetting the number of right-handednesses, we get"
+    },
+    {
+      "index": 91,
+      "prompt": "A shop has 5 large boxes and 17 small boxes. Each box contains 10 books. How many books are in all the boxes?\nSolve step by step. End with Answer: <number>.",
+      "expected": "220",
+      "predicted": 10.0,
+      "correct": false,
+      "text": "To find the number of books in all the box, we need to find the number of books in all the box.\n\nnumber of books in all the box is 10 * 10 = 10 books.\n\nNow, we need to find the number of books in all the box.\n\nnumber of books in all the box is 10 * 10 = 10 books.\n\nSo, the number of books in all the box is 10 * 10 = 10 books.\n\nSo, the number of books in all the box is 10 * 10 = 10 books.\n\nSo, the number of books in all the"
+    },
+    {
+      "index": 92,
+      "prompt": "Leo shares 44 pencils equally among 11 people. How many does each person get?\nSolve step by step. End with Answer: <number>.",
+      "expected": "4",
+      "predicted": 4.0,
+      "correct": true,
+      "text": "To find the number of people who get each person getting:\n\n1. **Sum of all people in the world**:\n2. **Sum of all people in the world**:\n3. **Sum of all people in the world**:\n4. **Sum of all people in the world**:\n4. **Sum of all people in the world**:\n4. **Sum of all people in the world**:\n4. **Sum of all people in the world**:\n4. **Sum of all people"
+    },
+    {
+      "index": 93,
+      "prompt": "Ella has 98 cards and gives away 16. How many cards remain?\nSolve step by step. End with Answer: <number>.",
+      "expected": "82",
+      "predicted": 1.0,
+      "correct": false,
+      "text": "To find the number of cards in the given number, we need to find the number of cards in the given number.\n\nnumber of cards in the given number is 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1"
+    },
+    {
+      "index": 94,
+      "prompt": "Zoe reads 22 pages before lunch and 6 after lunch each day. How many pages does Zoe read in 10 days?\nSolve step by step. End with Answer: <number>.",
+      "expected": "280",
+      "predicted": 10.0,
+      "correct": false,
+      "text": "To find the number of page numbers in a given number, we need to find the number of page numbers in the given number.\n\nNumber of page numbers in 10 days is given by the formula:\n\nNumber of page numbers in 10 days is given by the formula:\n\nNumber of page numbers in 10 days is given by the formula:\n\nNumber of page numbers in 10 days is given by the formula:\n\nNumber of page numbers in 10 days is given by the formula:\n\nNumber of page numbers in 10 days is given by the formula:\n\nNumber of page"
+    },
+    {
+      "index": 95,
+      "prompt": "There are 384 pencils. After 180 are removed, the rest are shared equally among 12 people. How many does each person get?\nSolve step by step. End with Answer: <number>.",
+      "expected": "17",
+      "predicted": null,
+      "correct": false,
+      "text": "To find the number of people who get the number of people who get the number of people who get the number of people who get the number of people who get the number of people who get the number of people who get the number of people who get the number of people who get the number of people who get the number of people who get the number of people who get the number of people who get the number of people who get the number of people who get the number of people who get the number of people who get the number of people who get the number of people who get the number of people who get the number of people who get"
+    },
+    {
+      "index": 96,
+      "prompt": "Sam has 21 bags with 12 stickers in each bag. After giving away 15 bags, how many stickers remain?\nSolve step by step. End with Answer: <number>.",
+      "expected": "72",
+      "predicted": 12.0,
+      "correct": false,
+      "text": "To find the number of stickers in the given bag, we need to find the number of stickers in each bag.\n\nnumber of stickers in the given bag is 12 * 12 * 12 * 12 * 12 * 12 * 12 * 12 * 12 * 12 * 12 * 12 * 12 * 12 * 12 * 12 * 12 * 12 * 12 * 12 * 12 * 12 * 12 * 12 * 12 * 12 * 12 * 12 * 12 * 12 * 12 * 12 * 12 * 12 * 12 * 12 * 12 * 12 * 12 * 12 * 12 * 12 * 12 * 12 * 12 * 12"
+    },
+    {
+      "index": 97,
+      "prompt": "Ben has 97 shells, receives 20 more, then gives away 10. How many are left?\nSolve step by step. End with Answer: <number>.",
+      "expected": "107",
+      "predicted": 3.0,
+      "correct": false,
+      "text": "To find the number of left-handed individuals, we need to find the number of left-handed individuals.\n\nSum of the numbers:\n1 + (1 + 2 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 + 3 +"
+    },
+    {
+      "index": 98,
+      "prompt": "There are 1188 marbles. After 96 are removed, the rest are shared equally among 12 people. How many does each person get?\nSolve step by step. End with Answer: <number>.",
+      "expected": "91",
+      "predicted": null,
+      "correct": false,
+      "text": "To find the number of people who get the number of people who get the number of people who get the number of people who get the number of people who get the number of people who get the number of people who get the number of people who get the number of people who get the number of people who get the number of people who get the number of people who get the number of people who get the number of people who get the number of people who get the number of people who get the number of people who get the number of people who get the number of people who get the number of people who get the number of people who get"
+    },
+    {
+      "index": 99,
+      "prompt": "Leo starts with 97 books, loses 3, then gets 7 more. How many books does Leo have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "101",
+      "predicted": 1.0,
+      "correct": false,
+      "text": "Sure, here's a simple example:\n\n1. The number of books in the book is 1.\n2. The number of books in the book is 1.\n3. The number of books in the book is 1.\n4. The number of books in the book is 1.\n5. The number of books in the book is 1.\n6. The number of books in the book is 1.\n7. The number of books in the book is 1.\n7. The number of books in the book is 1.\n8. The number of books in the book is 1.\n"
+    }
+  ]
+}

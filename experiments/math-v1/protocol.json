@@ -1,0 +1,104 @@
+{
+  "target": "Improve strict numeric-answer accuracy on the full 180-row ChilleD/MultiArith test split without adding an external solver.",
+  "baseline": {
+    "correct": 4,
+    "total": 180,
+    "accuracy": 0.022222222222222223,
+    "model_sha256": "9f8d383484475ed4f447acb6e78184aa64f67a7219e0305d375329181a04346b"
+  },
+  "selection": "Lowest held-out training-distribution validation loss, never benchmark accuracy.",
+  "decode": {
+    "temperature": 0,
+    "max_tokens": 128,
+    "prompt_suffix": "\nSolve step by step. End with Answer: <number>.",
+    "scorer": "Use the last numeric Answer: field; if absent, use the last numeric string. Remove commas, parse number, compare to reference. Save the full raw output. No solver, reranking, or repeated sampling."
+  },
+  "training": {
+    "init": "our GeneralChat 29,897,088-parameter SFT checkpoint",
+    "steps": 4000,
+    "batch": 8,
+    "sequence": 192,
+    "optimizer": "AdamW",
+    "peak_learning_rate": 0.0002,
+    "replay": "one original general-chat row per batch",
+    "experiment": "math-packed-sft-v1",
+    "train_examples": 64715,
+    "validation_examples": 1812,
+    "packing": "complete conversations with assistant-only loss; canonical questions assigned to one split",
+    "data_sha256": {
+      "math-manifest.json": "527f6c1e839786be6e2616511b14f35cb14676f866ab6276d23c6ce0824bb7ad",
+      "math-train.mask": "a41b1135f4d9762b4694941848a9297f3241376fb91b10d2e1e6f4e7a2a391f0",
+      "math-valid.tok": "2fc6ea0a05af265da4ef8c0eb223104255fbb12273da8ebb9b4e3a43c4304b9a",
+      "math-valid.mask": "e3ea2a7f28d23af09fff4d853f15b833a226b42c3010fd0f2098d06802c851b3",
+      "math-train.tok": "641c02036d999f89b290901b87b2367537a668a4a78f016fdbbcb398a0d998e9"
+    },
+    "validation_selection": "Minimum assistant-token loss over the same 10 batches of 8 held-out packed sequences (seed 99231), checked every 500 steps."
+  },
+  "research": [
+    {
+      "url": "https://arxiv.org/abs/2502.02737",
+      "decision": "Prioritize focused, high-quality data suited to model capacity."
+    },
+    {
+      "url": "https://arxiv.org/abs/2607.18266",
+      "decision": "Use concise verified arithmetic supervision; assess transfer separately from in-domain loss."
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.09003",
+      "decision": "Track answer structure, numerical errors and generalization; retain general-chat replay."
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.21555",
+      "decision": "Keep AdamW for the first controlled trial; optimizer novelty does not guarantee faster language-model training."
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.04871",
+      "decision": "Defer recursive puzzle architectures; reported puzzle-specific results do not establish general chat or arithmetic capability."
+    },
+    {
+      "url": "https://arxiv.org/abs/2312.09241",
+      "decision": "Defer verifier and multi-sample approaches until single-sample accuracy improves."
+    },
+    {
+      "url": "https://proceedings.mlr.press/v306/kreitner26a.html",
+      "decision": "Numeric representation is a promising next architecture experiment. Keep the tokenizer unchanged in this first controlled fine-tune."
+    },
+    {
+      "url": "https://arxiv.org/abs/2402.14903",
+      "decision": "Audit number tokenization: our BPE encodes 127 as [12,7], and contextual spaces change number merges. Distinguish learning the output format from exact calculation."
+    }
+  ],
+  "limitations": [
+    "Single training seed.",
+    "Pretraining corpus has not been independently audited for benchmark contamination.",
+    "Same parameter count and tokenizer as baseline; not directly comparable with published larger-model few-shot scores.",
+    "No claim of state-of-the-art performance."
+  ],
+  "audits": {
+    "unique_training_questions": 60256,
+    "unique_validation_questions": 1690,
+    "exact_train_validation_overlap": 0,
+    "exact_train_multiarith_test_overlap": 0,
+    "aborted_pilot": "Initial bounded-number generator was rejected after distribution audit; its checkpoint is never used."
+  },
+  "environment": {
+    "training": "MLX 0.31.2, NumPy 2.2.6, tokenizers 0.22.2; Apple Silicon GPU; BF16 forward and float32 master weights",
+    "export": "ONNX 1.23.2, ONNX Runtime 1.32.0, NumPy 2.5.5",
+    "browser": "onnxruntime-web 1.31.1; WASM, one thread; SHA-256 verified assets"
+  },
+  "quantization_selection": "Before the final benchmark, compare INT8 and FP32 on the same 100 held-out development questions. Ship INT8 if its accuracy is no more than two percentage points below FP32; otherwise ship FP32. Benchmark results do not select the precision.",
+  "outcome": {
+    "selected_step": 4000,
+    "validation_loss_before": 3.6391185522,
+    "validation_loss_after": 0.5813412696123124,
+    "training_seconds": 2017.1674191951752,
+    "development": {
+      "total": 100,
+      "baseline_correct": 3,
+      "fp32_correct": 57,
+      "int8_correct": 59
+    },
+    "precision": "dynamic-int8",
+    "precision_selected_before_final_benchmark": true
+  }
+}

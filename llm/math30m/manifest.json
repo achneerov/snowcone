@@ -1,0 +1,32 @@
+{
+  "name": "MathChat 30M",
+  "format": "onnx",
+  "precision": "dynamic-int8",
+  "contextLength": 512,
+  "parameters": 29897088,
+  "bytes": 49414728,
+  "sha256": "4f2cc04fa12c797596796591d997d3572ab62fba6b740a2f3ae651723b098577",
+  "sourceSha256": "fa24ac47730e81ba08785db40c56d285430d577568dbfa53e9626e688cf41e19",
+  "tokenizer": {
+    "file": "tokenizer.json",
+    "bytes": 842587,
+    "sha256": "74c70da4b4d4628f14b5319da9c82916fb4366c88cf36af520a2b6097eac4f3c"
+  },
+  "chunks": [
+    {
+      "file": "model-001.bin",
+      "bytes": 16777216,
+      "sha256": "f3f122a1409b0ee5f575f8b5dedad16908b9a26a229d082d98d0f5e3d87ba8f0"
+    },
+    {
+      "file": "model-002.bin",
+      "bytes": 16777216,
+      "sha256": "4ddda0b15019588f5f3f5c21787618e69d006ca3f6873771b8d4dc41b792dfd5"
+    },
+    {
+      "file": "model-003.bin",
+      "bytes": 15860296,
+      "sha256": "c47a83d7ee201ab2fd6577ed26b4ff1684332f8359b7f89d3635a1fb908d7b12"
+    }
+  ]
+}

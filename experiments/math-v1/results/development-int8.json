@@ -1,0 +1,813 @@
+{
+  "benchmark": "development.json",
+  "dataset_sha256": "51bc7ade69e0d85236f4b402b58ec2f9537bd1b9a97817b16b0bf9488acf963a",
+  "model_sha256": "4f2cc04fa12c797596796591d997d3572ab62fba6b740a2f3ae651723b098577",
+  "temperature": 0,
+  "max_tokens": 128,
+  "correct": 59,
+  "total": 100,
+  "accuracy": 0.59,
+  "seconds": 4.589044809341431,
+  "results": [
+    {
+      "index": 0,
+      "prompt": "Ella buys 10 packs containing 12 cards each and receives 8 extra cards. How many cards is that in total?\nSolve step by step. End with Answer: <number>.",
+      "expected": "128",
+      "predicted": 128.0,
+      "correct": true,
+      "text": "10 * 12 = 120. 120 + 8 = 128. Answer: 128"
+    },
+    {
+      "index": 1,
+      "prompt": "Ben buys 19 packs of 3 marbles each and uses 11 marbles. How many are left?\nSolve step by step. End with Answer: <number>.",
+      "expected": "46",
+      "predicted": 44.0,
+      "correct": false,
+      "text": "19 * 3 = 57. 57 - 11 = 44. Answer: 44"
+    },
+    {
+      "index": 2,
+      "prompt": "Ben has 5 bags with 9 marbles in each bag. After giving away 5 bags, how many marbles remain?\nSolve step by step. End with Answer: <number>.",
+      "expected": "0",
+      "predicted": 0.0,
+      "correct": true,
+      "text": "5 - 5 = 0. 0 * 9 = 0. Answer: 0"
+    },
+    {
+      "index": 3,
+      "prompt": "A shop has 22 large boxes and 11 small boxes. Each box contains 11 cards. How many cards are in all the boxes?\nSolve step by step. End with Answer: <number>.",
+      "expected": "363",
+      "predicted": 385.0,
+      "correct": false,
+      "text": "22 + 11 = 35. 35 * 11 = 385. Answer: 385"
+    },
+    {
+      "index": 4,
+      "prompt": "A shop has 11 large boxes and 13 small boxes. Each box contains 3 marbles. How many marbles are in all the boxes?\nSolve step by step. End with Answer: <number>.",
+      "expected": "72",
+      "predicted": 72.0,
+      "correct": true,
+      "text": "11 + 13 = 24. 24 * 3 = 72. Answer: 72"
+    },
+    {
+      "index": 5,
+      "prompt": "Ella starts with 51 stickers, loses 47, then gets 11 more. How many stickers does Ella have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "15",
+      "predicted": 15.0,
+      "correct": true,
+      "text": "51 - 47 = 4. 4 + 11 = 15. Answer: 15"
+    },
+    {
+      "index": 6,
+      "prompt": "There are 310 marbles. After 25 are removed, the rest are shared equally among 5 people. How many does each person get?\nSolve step by step. End with Answer: <number>.",
+      "expected": "57",
+      "predicted": 70.0,
+      "correct": false,
+      "text": "310 - 25 = 210. 210 / 5 = 70. Answer: 70"
+    },
+    {
+      "index": 7,
+      "prompt": "What is 74 - 13?\nSolve step by step. End with Answer: <number>.",
+      "expected": "61",
+      "predicted": 61.0,
+      "correct": true,
+      "text": "74 - 13 = 61. Answer: 61"
+    },
+    {
+      "index": 8,
+      "prompt": "A shop has 12 large boxes and 3 small boxes. Each box contains 11 pencils. How many pencils are in all the boxes?\nSolve step by step. End with Answer: <number>.",
+      "expected": "165",
+      "predicted": 165.0,
+      "correct": true,
+      "text": "12 + 3 = 15. 15 * 11 = 165. Answer: 165"
+    },
+    {
+      "index": 9,
+      "prompt": "Aaron has some brothers. Bennett has 6 brothers. If the number of Bennett's brothers is two less than twice the number of Aaron's brothers, what is the number of Aaron's brothers?\nSolve step by step. End with Answer: <number>.",
+      "expected": "4",
+      "predicted": 24.0,
+      "correct": false,
+      "text": "Benn: 2 * 2 = 4 Benn: 4 * 2 = 8 Benn: 8 * 2 = 16 Benn: 16 + 8 = 24 Answer: 24"
+    },
+    {
+      "index": 10,
+      "prompt": "Nora has 73 pencils and finds 47 more. How many pencils does Nora have now?\nSolve step by step. End with Answer: <number>.",
+      "expected": "120",
+      "predicted": 128.0,
+      "correct": false,
+      "text": "73 + 47 = 128. Answer: 128"
+    },
+    {
+      "index": 11,
+      "prompt": "Alex has 21 bags with 6 cookies in each bag. After giving away 13 bags, how many cookies remain?\nSolve step by step. End with Answer: <number>.",
+      "expected": "48",
+      "predicted": 48.0,
+      "correct": true,
+      "text": "21 - 13 = 8. 8 * 6 = 48. Answer: 48"
+    },
+    {
+      "index": 12,
+      "prompt": "A shop has 9 large boxes and 12 small boxes. Each box contains 6 pencils. How many pencils are in all the boxes?\nSolve step by step. End with Answer: <number>.",
+      "expected": "126",
+      "predicted": 126.0,
+      "correct": true,
+      "text": "9 + 12 = 21. 21 * 6 = 126. Answer: 126"
+    },
+    {
+      "index": 13,
+      "prompt": "Calculate 125 / 5.\nSolve step by step. End with Answer: <number>.",
+      "expected": "25",
+      "predicted": 25.0,
+      "correct": true,
+      "text": "125 / 5 = 25. Answer: 25"
+    },
+    {
+      "index": 14,
+      "prompt": "Calculate 19 * 5.\nSolve step by step. End with Answer: <number>.",
+      "expected": "95",
+      "predicted": 95.0,
+      "correct": true,
+      "text": "19 * 5 = 95. Answer: 95"
+    },
+    {
+      "index": 15,
+      "prompt": "At the Johnson family reunion, there were 45 children and one third as many adults.  One third of the adults wore blue.  How many adults did not wear blue?\nSolve step by step. End with Answer: <number>.",
+      "expected": "10",
+      "predicted": 39.0,
+      "correct": false,
+      "text": "There were 45/3=15 adults. There were 45/3=15 adults. There were 15-15=3 adults. There were 45-3=39 adults. Answer: 39"
+    },
+    {
+      "index": 16,
+      "prompt": "Nora buys 15 packs of 9 apples each and uses 9 apples. How many are left?\nSolve step by step. End with Answer: <number>.",
+      "expected": "126",
+      "predicted": 122.0,
+      "correct": false,
+      "text": "15 * 9 = 135. 135 - 9 = 122. Answer: 122"
+    },
+    {
+      "index": 17,
+      "prompt": "Sam has 58 stickers, receives 26 more, then gives away 7. How many are left?\nSolve step by step. End with Answer: <number>.",
+      "expected": "77",
+      "predicted": 72.0,
+      "correct": false,
+      "text": "58 + 26 = 83. 83 - 7 = 72. Answer: 72"
+    },
+    {
+      "index": 18,
+      "prompt": "Calculate 66 minus 16.\nSolve step by step. End with Answer: <number>.",
+      "expected": "50",
+      "predicted": 52.0,
+      "correct": false,
+      "text": "66 - 16 = 52. Answer: 52"
+    },
+    {
+      "index": 19,
+      "prompt": "Calculate 24 * 6.\nSolve step by step. End with Answer: <number>.",
+      "expected": "144",
+      "predicted": 144.0,
+      "correct": true,
+      "text": "24 * 6 = 144. Answer: 144"
+    },
+    {
+      "index": 20,
+      "prompt": "A shop has 19 large boxes and 24 small boxes. Each box contains 3 shells. How many shells are in all the boxes?\nSolve step by step. End with Answer: <number>.",
+      "expected": "129",
+      "predicted": 123.0,
+      "correct": false,
+      "text": "19 + 24 = 41. 41 * 3 = 123. Answer: 123"
+    },
+    {
+      "index": 21,
+      "prompt": "Alex has 13 shells, receives 32 more, then gives away 9. How many are left?\nSolve step by step. End with Answer: <number>.",
+      "expected": "36",
+      "predicted": 34.0,
+      "correct": false,
+      "text": "13 + 32 = 43. 43 - 9 = 34. Answer: 34"
+    },
+    {
+      "index": 22,
+      "prompt": "Ben has 30 books and finds 27 more. How many books does Ben have now?\nSolve step by step. End with Answer: <number>.",
+      "expected": "57",
+      "predicted": 59.0,
+      "correct": false,
+      "text": "30 + 27 = 59. Answer: 59"
+    },
+    {
+      "index": 23,
+      "prompt": "Leo has 7 books, receives 38 more, then gives away 5. How many are left?\nSolve step by step. End with Answer: <number>.",
+      "expected": "40",
+      "predicted": 44.0,
+      "correct": false,
+      "text": "7 + 38 = 47. 47 - 5 = 44. Answer: 44"
+    },
+    {
+      "index": 24,
+      "prompt": "Lina has 23 bags with 6 shells in each bag. After giving away 6 bags, how many shells remain?\nSolve step by step. End with Answer: <number>.",
+      "expected": "102",
+      "predicted": 102.0,
+      "correct": true,
+      "text": "23 - 6 = 17. 17 * 6 = 102. Answer: 102"
+    },
+    {
+      "index": 25,
+      "prompt": "A shop has 16 large boxes and 9 small boxes. Each box contains 2 marbles. How many marbles are in all the boxes?\nSolve step by step. End with Answer: <number>.",
+      "expected": "50",
+      "predicted": 50.0,
+      "correct": true,
+      "text": "16 + 9 = 25. 25 * 2 = 50. Answer: 50"
+    },
+    {
+      "index": 26,
+      "prompt": "Nora buys 25 packs containing 8 cookies each and receives 10 extra cookies. How many cookies is that in total?\nSolve step by step. End with Answer: <number>.",
+      "expected": "210",
+      "predicted": 210.0,
+      "correct": true,
+      "text": "25 * 8 = 200. 200 + 10 = 210. Answer: 210"
+    },
+    {
+      "index": 27,
+      "prompt": "A shop has 13 large boxes and 1 small boxes. Each box contains 5 shells. How many shells are in all the boxes?\nSolve step by step. End with Answer: <number>.",
+      "expected": "70",
+      "predicted": 70.0,
+      "correct": true,
+      "text": "13 + 1 = 14. 14 * 5 = 70. Answer: 70"
+    },
+    {
+      "index": 28,
+      "prompt": "There are 1250 pairs of shoes in the warehouse. There are 540 pairs that are blue. The rest are either green or purple. The number of green shoes is equal to the number of purple shoes. How many pairs of purple shoes are in the warehouse?\nSolve step by step. End with Answer: <number>.",
+      "expected": "355",
+      "predicted": 6.0,
+      "correct": false,
+      "text": "There are 1250 pairs of shoes in the warehouse. There are 1250-1250 = 106 pairs of purple shoes. There are 106-106 = 6 pairs of purple shoes. Answer: 6"
+    },
+    {
+      "index": 29,
+      "prompt": "Owen reads 9 pages before lunch and 22 after lunch each day. How many pages does Owen read in 7 days?\nSolve step by step. End with Answer: <number>.",
+      "expected": "217",
+      "predicted": 217.0,
+      "correct": true,
+      "text": "9 + 22 = 31. 31 * 7 = 217. Answer: 217"
+    },
+    {
+      "index": 30,
+      "prompt": "Calculate 13 * 1.\nSolve step by step. End with Answer: <number>.",
+      "expected": "13",
+      "predicted": 13.0,
+      "correct": true,
+      "text": "13 * 1 = 13. Answer: 13"
+    },
+    {
+      "index": 31,
+      "prompt": "Tom decides to renovate a house.  There are 3 bedrooms and each bedroom takes 4 hours to renovate.  The kitchen takes 50% longer than each bedroom.  The living room took twice as much time as everything else combined.  How long did everything take?\nSolve step by step. End with Answer: <number>.",
+      "expected": "54",
+      "predicted": 128.0,
+      "correct": false,
+      "text": "The living room took 4*3=12 hours So the living room took 12*2=24 hours That means the living room took 24*2=48 hours So the living room took 48*2=128 hours Answer: 128"
+    },
+    {
+      "index": 32,
+      "prompt": "A shop has 19 large boxes and 19 small boxes. Each box contains 9 books. How many books are in all the boxes?\nSolve step by step. End with Answer: <number>.",
+      "expected": "342",
+      "predicted": 342.0,
+      "correct": true,
+      "text": "19 + 19 = 38. 38 * 9 = 342. Answer: 342"
+    },
+    {
+      "index": 33,
+      "prompt": "Sam has 29 cards, receives 46 more, then gives away 4. How many are left?\nSolve step by step. End with Answer: <number>.",
+      "expected": "71",
+      "predicted": 78.0,
+      "correct": false,
+      "text": "29 + 46 = 79. 79 - 4 = 78. Answer: 78"
+    },
+    {
+      "index": 34,
+      "prompt": "What is 8 + 9?\nSolve step by step. End with Answer: <number>.",
+      "expected": "17",
+      "predicted": 17.0,
+      "correct": true,
+      "text": "8 + 9 = 17. Answer: 17"
+    },
+    {
+      "index": 35,
+      "prompt": "What is 60 - 26?\nSolve step by step. End with Answer: <number>.",
+      "expected": "34",
+      "predicted": 28.0,
+      "correct": false,
+      "text": "60 - 26 = 28. Answer: 28"
+    },
+    {
+      "index": 36,
+      "prompt": "There are 350 stickers. After 7 are removed, the rest are shared equally among 7 people. How many does each person get?\nSolve step by step. End with Answer: <number>.",
+      "expected": "49",
+      "predicted": 45.0,
+      "correct": false,
+      "text": "350 - 7 = 315. 315 / 7 = 45. Answer: 45"
+    },
+    {
+      "index": 37,
+      "prompt": "What is 62 + 22?\nSolve step by step. End with Answer: <number>.",
+      "expected": "84",
+      "predicted": 82.0,
+      "correct": false,
+      "text": "62 + 22 = 82. Answer: 82"
+    },
+    {
+      "index": 38,
+      "prompt": "Leo has 23 bags with 11 shells in each bag. After giving away 19 bags, how many shells remain?\nSolve step by step. End with Answer: <number>.",
+      "expected": "44",
+      "predicted": 44.0,
+      "correct": true,
+      "text": "23 - 19 = 4. 4 * 11 = 44. Answer: 44"
+    },
+    {
+      "index": 39,
+      "prompt": "Annie walked 5 blocks from her house to the bus stop. She rode the bus 7 blocks to the coffee shop. Later, she came home the same way. How many blocks did Annie travel in all?\nSolve step by step. End with Answer: <number>.",
+      "expected": "24",
+      "predicted": 49.0,
+      "correct": false,
+      "text": "She rode the bus 7 * 5 = 35. She rode the bus 7 * 7 = 49. Answer: 49"
+    },
+    {
+      "index": 40,
+      "prompt": "Leo has 25 bags with 6 apples in each bag. After giving away 16 bags, how many apples remain?\nSolve step by step. End with Answer: <number>.",
+      "expected": "54",
+      "predicted": 54.0,
+      "correct": true,
+      "text": "25 - 16 = 9. 9 * 6 = 54. Answer: 54"
+    },
+    {
+      "index": 41,
+      "prompt": "Ella has 18 cookies and gives away 1. How many cookies remain?\nSolve step by step. End with Answer: <number>.",
+      "expected": "17",
+      "predicted": 17.0,
+      "correct": true,
+      "text": "18 - 1 = 17. Answer: 17"
+    },
+    {
+      "index": 42,
+      "prompt": "Owen reads 14 pages before lunch and 13 after lunch each day. How many pages does Owen read in 4 days?\nSolve step by step. End with Answer: <number>.",
+      "expected": "108",
+      "predicted": 108.0,
+      "correct": true,
+      "text": "14 + 13 = 27. 27 * 4 = 108. Answer: 108"
+    },
+    {
+      "index": 43,
+      "prompt": "Zoe has 20 bags with 10 cards in each bag. After giving away 14 bags, how many cards remain?\nSolve step by step. End with Answer: <number>.",
+      "expected": "60",
+      "predicted": 60.0,
+      "correct": true,
+      "text": "20 - 14 = 6. 6 * 10 = 60. Answer: 60"
+    },
+    {
+      "index": 44,
+      "prompt": "Ben has 72 cookies and finds 21 more. How many cookies does Ben have now?\nSolve step by step. End with Answer: <number>.",
+      "expected": "93",
+      "predicted": 91.0,
+      "correct": false,
+      "text": "72 + 21 = 91. Answer: 91"
+    },
+    {
+      "index": 45,
+      "prompt": "What is 33 - 28?\nSolve step by step. End with Answer: <number>.",
+      "expected": "5",
+      "predicted": 7.0,
+      "correct": false,
+      "text": "33 - 28 = 7. Answer: 7"
+    },
+    {
+      "index": 46,
+      "prompt": "Maya buys 15 packs of 9 cookies each and uses 5 cookies. How many are left?\nSolve step by step. End with Answer: <number>.",
+      "expected": "130",
+      "predicted": 132.0,
+      "correct": false,
+      "text": "15 * 9 = 135. 135 - 5 = 132. Answer: 132"
+    },
+    {
+      "index": 47,
+      "prompt": "A shop has 17 large boxes and 23 small boxes. Each box contains 9 apples. How many apples are in all the boxes?\nSolve step by step. End with Answer: <number>.",
+      "expected": "360",
+      "predicted": 342.0,
+      "correct": false,
+      "text": "17 + 23 = 38. 38 * 9 = 342. Answer: 342"
+    },
+    {
+      "index": 48,
+      "prompt": "Calculate 26 minus 3.\nSolve step by step. End with Answer: <number>.",
+      "expected": "23",
+      "predicted": 23.0,
+      "correct": true,
+      "text": "26 - 3 = 23. Answer: 23"
+    },
+    {
+      "index": 49,
+      "prompt": "Nora has 81 stickers, receives 31 more, then gives away 5. How many are left?\nSolve step by step. End with Answer: <number>.",
+      "expected": "107",
+      "predicted": 103.0,
+      "correct": false,
+      "text": "81 + 31 = 108. 108 - 5 = 103. Answer: 103"
+    },
+    {
+      "index": 50,
+      "prompt": "There are 1 boxes with 11 books in each box. How many books are there altogether?\nSolve step by step. End with Answer: <number>.",
+      "expected": "11",
+      "predicted": 11.0,
+      "correct": true,
+      "text": "1 * 11 = 11. Answer: 11"
+    },
+    {
+      "index": 51,
+      "prompt": "What is 13 times 7?\nSolve step by step. End with Answer: <number>.",
+      "expected": "91",
+      "predicted": 91.0,
+      "correct": true,
+      "text": "13 * 7 = 91. Answer: 91"
+    },
+    {
+      "index": 52,
+      "prompt": "Alex starts with 5 apples, loses 5, then gets 1 more. How many apples does Alex have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "1",
+      "predicted": 1.0,
+      "correct": true,
+      "text": "5 - 5 = 0. 0 + 1 = 1. Answer: 1"
+    },
+    {
+      "index": 53,
+      "prompt": "Owen has 19 bags with 12 pencils in each bag. After giving away 1 bags, how many pencils remain?\nSolve step by step. End with Answer: <number>.",
+      "expected": "216",
+      "predicted": 216.0,
+      "correct": true,
+      "text": "19 - 1 = 18. 18 * 12 = 216. Answer: 216"
+    },
+    {
+      "index": 54,
+      "prompt": "Ben buys 18 packs containing 2 pencils each and receives 3 extra pencils. How many pencils is that in total?\nSolve step by step. End with Answer: <number>.",
+      "expected": "39",
+      "predicted": 39.0,
+      "correct": true,
+      "text": "18 * 2 = 36. 36 + 3 = 39. Answer: 39"
+    },
+    {
+      "index": 55,
+      "prompt": "What is 47 - 1?\nSolve step by step. End with Answer: <number>.",
+      "expected": "46",
+      "predicted": 44.0,
+      "correct": false,
+      "text": "47 - 1 = 44. Answer: 44"
+    },
+    {
+      "index": 56,
+      "prompt": "Owen shares 56 apples equally among 7 people. How many does each person get?\nSolve step by step. End with Answer: <number>.",
+      "expected": "8",
+      "predicted": 8.0,
+      "correct": true,
+      "text": "56 / 7 = 8. Answer: 8"
+    },
+    {
+      "index": 57,
+      "prompt": "A shop has 19 large boxes and 5 small boxes. Each box contains 2 pencils. How many pencils are in all the boxes?\nSolve step by step. End with Answer: <number>.",
+      "expected": "48",
+      "predicted": 48.0,
+      "correct": true,
+      "text": "19 + 5 = 24. 24 * 2 = 48. Answer: 48"
+    },
+    {
+      "index": 58,
+      "prompt": "Sam has 8 bags with 5 cards in each bag. After giving away 5 bags, how many cards remain?\nSolve step by step. End with Answer: <number>.",
+      "expected": "15",
+      "predicted": 15.0,
+      "correct": true,
+      "text": "8 - 5 = 3. 3 * 5 = 15. Answer: 15"
+    },
+    {
+      "index": 59,
+      "prompt": "A shop has 15 large boxes and 17 small boxes. Each box contains 12 cookies. How many cookies are in all the boxes?\nSolve step by step. End with Answer: <number>.",
+      "expected": "384",
+      "predicted": 384.0,
+      "correct": true,
+      "text": "15 + 17 = 32. 32 * 12 = 384. Answer: 384"
+    },
+    {
+      "index": 60,
+      "prompt": "What is 11 times 8?\nSolve step by step. End with Answer: <number>.",
+      "expected": "88",
+      "predicted": 88.0,
+      "correct": true,
+      "text": "11 * 8 = 88. Answer: 88"
+    },
+    {
+      "index": 61,
+      "prompt": "Calculate 6 plus 43.\nSolve step by step. End with Answer: <number>.",
+      "expected": "49",
+      "predicted": 49.0,
+      "correct": true,
+      "text": "6 + 43 = 49. Answer: 49"
+    },
+    {
+      "index": 62,
+      "prompt": "A shop has 17 large boxes and 4 small boxes. Each box contains 8 books. How many books are in all the boxes?\nSolve step by step. End with Answer: <number>.",
+      "expected": "168",
+      "predicted": 168.0,
+      "correct": true,
+      "text": "17 + 4 = 21. 21 * 8 = 168. Answer: 168"
+    },
+    {
+      "index": 63,
+      "prompt": "Sam starts with 60 cookies, loses 27, then gets 8 more. How many cookies does Sam have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "41",
+      "predicted": 41.0,
+      "correct": true,
+      "text": "60 - 27 = 33. 33 + 8 = 41. Answer: 41"
+    },
+    {
+      "index": 64,
+      "prompt": "What is 41 - 7?\nSolve step by step. End with Answer: <number>.",
+      "expected": "34",
+      "predicted": 34.0,
+      "correct": true,
+      "text": "41 - 7 = 34. Answer: 34"
+    },
+    {
+      "index": 65,
+      "prompt": "Leo starts with 18 shells, loses 15, then gets 10 more. How many shells does Leo have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "13",
+      "predicted": 13.0,
+      "correct": true,
+      "text": "18 - 15 = 3. 3 + 10 = 13. Answer: 13"
+    },
+    {
+      "index": 66,
+      "prompt": "A shop has 6 large boxes and 16 small boxes. Each box contains 4 shells. How many shells are in all the boxes?\nSolve step by step. End with Answer: <number>.",
+      "expected": "88",
+      "predicted": 88.0,
+      "correct": true,
+      "text": "6 + 16 = 22. 22 * 4 = 88. Answer: 88"
+    },
+    {
+      "index": 67,
+      "prompt": "Ben buys 9 packs of 3 marbles each and uses 3 marbles. How many are left?\nSolve step by step. End with Answer: <number>.",
+      "expected": "24",
+      "predicted": 24.0,
+      "correct": true,
+      "text": "9 * 3 = 27. 27 - 3 = 24. Answer: 24"
+    },
+    {
+      "index": 68,
+      "prompt": "Maya buys 17 packs containing 1 cookies each and receives 6 extra cookies. How many cookies is that in total?\nSolve step by step. End with Answer: <number>.",
+      "expected": "23",
+      "predicted": 23.0,
+      "correct": true,
+      "text": "17 * 1 = 17. 17 + 6 = 23. Answer: 23"
+    },
+    {
+      "index": 69,
+      "prompt": "There are 572 shells. After 451 are removed, the rest are shared equally among 11 people. How many does each person get?\nSolve step by step. End with Answer: <number>.",
+      "expected": "11",
+      "predicted": 40.0,
+      "correct": false,
+      "text": "572 - 451 = 430. 430 / 11 = 40. Answer: 40"
+    },
+    {
+      "index": 70,
+      "prompt": "Calculate 23 minus 20.\nSolve step by step. End with Answer: <number>.",
+      "expected": "3",
+      "predicted": 3.0,
+      "correct": true,
+      "text": "23 - 20 = 3. Answer: 3"
+    },
+    {
+      "index": 71,
+      "prompt": "Alex has 89 stickers and gives away 25. How many stickers remain?\nSolve step by step. End with Answer: <number>.",
+      "expected": "64",
+      "predicted": 62.0,
+      "correct": false,
+      "text": "89 - 25 = 62. Answer: 62"
+    },
+    {
+      "index": 72,
+      "prompt": "Leo has 76 apples, receives 29 more, then gives away 2. How many are left?\nSolve step by step. End with Answer: <number>.",
+      "expected": "103",
+      "predicted": 101.0,
+      "correct": false,
+      "text": "76 + 29 = 103. 103 - 2 = 101. Answer: 101"
+    },
+    {
+      "index": 73,
+      "prompt": "Ella buys 24 packs of 5 books each and uses 10 books. How many are left?\nSolve step by step. End with Answer: <number>.",
+      "expected": "110",
+      "predicted": 110.0,
+      "correct": true,
+      "text": "24 * 5 = 120. 120 - 10 = 110. Answer: 110"
+    },
+    {
+      "index": 74,
+      "prompt": "Nora has 8 bags with 5 pencils in each bag. After giving away 2 bags, how many pencils remain?\nSolve step by step. End with Answer: <number>.",
+      "expected": "30",
+      "predicted": 30.0,
+      "correct": true,
+      "text": "8 - 2 = 6. 6 * 5 = 30. Answer: 30"
+    },
+    {
+      "index": 75,
+      "prompt": "Ella has 13 marbles, receives 9 more, then gives away 2. How many are left?\nSolve step by step. End with Answer: <number>.",
+      "expected": "20",
+      "predicted": 18.0,
+      "correct": false,
+      "text": "13 + 9 = 22. 22 - 2 = 18. Answer: 18"
+    },
+    {
+      "index": 76,
+      "prompt": "Nora has 14 bags with 11 books in each bag. After giving away 9 bags, how many books remain?\nSolve step by step. End with Answer: <number>.",
+      "expected": "55",
+      "predicted": 55.0,
+      "correct": true,
+      "text": "14 - 9 = 5. 5 * 11 = 55. Answer: 55"
+    },
+    {
+      "index": 77,
+      "prompt": "Maya starts with 44 apples, loses 14, then gets 7 more. How many apples does Maya have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "37",
+      "predicted": 35.0,
+      "correct": false,
+      "text": "44 - 14 = 28. 28 + 7 = 35. Answer: 35"
+    },
+    {
+      "index": 78,
+      "prompt": "Jackson has 5 times more money than Williams. Together, they have $150. How much money, in dollars, does Jackson have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "125",
+      "predicted": 100.0,
+      "correct": false,
+      "text": "J ft has 5 * $150 = $100. So, 41,100 - 100 = $100. Answer: 100"
+    },
+    {
+      "index": 79,
+      "prompt": "Ben buys 3 packs of 2 pencils each and uses 6 pencils. How many are left?\nSolve step by step. End with Answer: <number>.",
+      "expected": "0",
+      "predicted": 0.0,
+      "correct": true,
+      "text": "3 * 2 = 6. 6 - 6 = 0. Answer: 0"
+    },
+    {
+      "index": 80,
+      "prompt": "Nora reads 4 pages before lunch and 3 after lunch each day. How many pages does Nora read in 7 days?\nSolve step by step. End with Answer: <number>.",
+      "expected": "49",
+      "predicted": 49.0,
+      "correct": true,
+      "text": "4 + 3 = 7. 7 * 7 = 49. Answer: 49"
+    },
+    {
+      "index": 81,
+      "prompt": "In a bookstore, a book costs $5. When Sheryll bought 10 books, she was given a discount of $0.5 each. How much did Sheryll pay in all?\nSolve step by step. End with Answer: <number>.",
+      "expected": "45",
+      "predicted": 1.0,
+      "correct": false,
+      "text": "In a bookstore, the bookstore paid $0.5 x 10 = $1. So, the bookstore paid $1.5 x 10 = $1. Answer: 1"
+    },
+    {
+      "index": 82,
+      "prompt": "Lina has 43 books, receives 41 more, then gives away 7. How many are left?\nSolve step by step. End with Answer: <number>.",
+      "expected": "77",
+      "predicted": 79.0,
+      "correct": false,
+      "text": "43 + 41 = 82. 82 - 7 = 79. Answer: 79"
+    },
+    {
+      "index": 83,
+      "prompt": "Leo buys 16 packs of 11 pencils each and uses 3 pencils. How many are left?\nSolve step by step. End with Answer: <number>.",
+      "expected": "173",
+      "predicted": 173.0,
+      "correct": true,
+      "text": "16 * 11 = 176. 176 - 3 = 173. Answer: 173"
+    },
+    {
+      "index": 84,
+      "prompt": "Ben has 1 bags with 10 marbles in each bag. After giving away 1 bags, how many marbles remain?\nSolve step by step. End with Answer: <number>.",
+      "expected": "0",
+      "predicted": 0.0,
+      "correct": true,
+      "text": "1 - 1 = 0. 0 * 10 = 0. Answer: 0"
+    },
+    {
+      "index": 85,
+      "prompt": "Zoe shares 90 books equally among 9 people. How many does each person get?\nSolve step by step. End with Answer: <number>.",
+      "expected": "10",
+      "predicted": 10.0,
+      "correct": true,
+      "text": "90 / 9 = 10. Answer: 10"
+    },
+    {
+      "index": 86,
+      "prompt": "Nora starts with 48 cookies, loses 13, then gets 12 more. How many cookies does Nora have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "47",
+      "predicted": 45.0,
+      "correct": false,
+      "text": "48 - 13 = 33. 33 + 12 = 45. Answer: 45"
+    },
+    {
+      "index": 87,
+      "prompt": "There are 528 stickers. After 48 are removed, the rest are shared equally among 12 people. How many does each person get?\nSolve step by step. End with Answer: <number>.",
+      "expected": "40",
+      "predicted": 57.0,
+      "correct": false,
+      "text": "528 - 48 = 528. 528 / 12 = 57. Answer: 57"
+    },
+    {
+      "index": 88,
+      "prompt": "Ellen is in charge of parking at a golf tournament. Once the main lot is full, she must direct cars to park in the overflow lot. She must transport the patrons who parked in the overflow lot up to the main lot using a golf cart. Ellen can fit 3 patrons in a golf cart. There are 12 patrons who came in cars and 27 from a bus waiting in the overflow parking lot. How many golf carts does Ellen need to transport them?\nSolve step by step. End with Answer: <number>.",
+      "expected": "13",
+      "predicted": 3.0,
+      "correct": false,
+      "text": "Ellen has to21-27=12 gdo carts to park in the overflow lot. There are 12-3=9 gdo carts to be added. There are 12-9=3 gdo carts to be added. Answer: 3"
+    },
+    {
+      "index": 89,
+      "prompt": "Nora buys 18 packs of 5 books each and uses 11 books. How many are left?\nSolve step by step. End with Answer: <number>.",
+      "expected": "79",
+      "predicted": 81.0,
+      "correct": false,
+      "text": "18 * 5 = 90. 90 - 11 = 81. Answer: 81"
+    },
+    {
+      "index": 90,
+      "prompt": "Maya buys 2 packs of 3 marbles each and uses 6 marbles. How many are left?\nSolve step by step. End with Answer: <number>.",
+      "expected": "0",
+      "predicted": 0.0,
+      "correct": true,
+      "text": "2 * 3 = 6. 6 - 6 = 0. Answer: 0"
+    },
+    {
+      "index": 91,
+      "prompt": "A shop has 5 large boxes and 17 small boxes. Each box contains 10 books. How many books are in all the boxes?\nSolve step by step. End with Answer: <number>.",
+      "expected": "220",
+      "predicted": 220.0,
+      "correct": true,
+      "text": "5 + 17 = 22. 22 * 10 = 220. Answer: 220"
+    },
+    {
+      "index": 92,
+      "prompt": "Leo shares 44 pencils equally among 11 people. How many does each person get?\nSolve step by step. End with Answer: <number>.",
+      "expected": "4",
+      "predicted": 4.0,
+      "correct": true,
+      "text": "44 / 11 = 4. Answer: 4"
+    },
+    {
+      "index": 93,
+      "prompt": "Ella has 98 cards and gives away 16. How many cards remain?\nSolve step by step. End with Answer: <number>.",
+      "expected": "82",
+      "predicted": 82.0,
+      "correct": true,
+      "text": "98 - 16 = 82. Answer: 82"
+    },
+    {
+      "index": 94,
+      "prompt": "Zoe reads 22 pages before lunch and 6 after lunch each day. How many pages does Zoe read in 10 days?\nSolve step by step. End with Answer: <number>.",
+      "expected": "280",
+      "predicted": 280.0,
+      "correct": true,
+      "text": "22 + 6 = 28. 28 * 10 = 280. Answer: 280"
+    },
+    {
+      "index": 95,
+      "prompt": "There are 384 pencils. After 180 are removed, the rest are shared equally among 12 people. How many does each person get?\nSolve step by step. End with Answer: <number>.",
+      "expected": "17",
+      "predicted": 2.0,
+      "correct": false,
+      "text": "384 - 180 = 24. 24 / 12 = 2. Answer: 2"
+    },
+    {
+      "index": 96,
+      "prompt": "Sam has 21 bags with 12 stickers in each bag. After giving away 15 bags, how many stickers remain?\nSolve step by step. End with Answer: <number>.",
+      "expected": "72",
+      "predicted": 72.0,
+      "correct": true,
+      "text": "21 - 15 = 6. 6 * 12 = 72. Answer: 72"
+    },
+    {
+      "index": 97,
+      "prompt": "Ben has 97 shells, receives 20 more, then gives away 10. How many are left?\nSolve step by step. End with Answer: <number>.",
+      "expected": "107",
+      "predicted": 111.0,
+      "correct": false,
+      "text": "97 + 20 = 121. 121 - 10 = 111. Answer: 111"
+    },
+    {
+      "index": 98,
+      "prompt": "There are 1188 marbles. After 96 are removed, the rest are shared equally among 12 people. How many does each person get?\nSolve step by step. End with Answer: <number>.",
+      "expected": "91",
+      "predicted": 7.0,
+      "correct": false,
+      "text": "1188 - 96 = 72. 72 / 12 = 7. Answer: 7"
+    },
+    {
+      "index": 99,
+      "prompt": "Leo starts with 97 books, loses 3, then gets 7 more. How many books does Leo have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "101",
+      "predicted": 101.0,
+      "correct": true,
+      "text": "97 - 3 = 92. 92 + 7 = 101. Answer: 101"
+    }
+  ]
+}

@@ -1,22 +1,30 @@
 """Export the trained decoder to ONNX and split it into verified 16 MiB files.
 
-Run with a Python environment containing numpy and onnx:
+Run with a Python environment containing numpy and onnx (onnxruntime for INT8):
 python scripts/export-generalchat.py /path/to/GeneralChat-iMac
 """
 import hashlib
+import argparse
 import json
 import struct
-import sys
+import tempfile
 from pathlib import Path
 
 import numpy as np
 import onnx
 from onnx import TensorProto as T, helper as H, numpy_helper as N
 
-source = Path(sys.argv[1])
-destination = Path(__file__).resolve().parents[1] / 'llm/generalchat'
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('source', type=Path)
+parser.add_argument('--checkpoint', type=Path)
+parser.add_argument('--output', type=Path, default=Path('llm/generalchat'))
+parser.add_argument('--name', default='GeneralChat 30M')
+parser.add_argument('--int8', action='store_true', help='Quantize constant matrix weights for smaller CPU/browser downloads.')
+args = parser.parse_args()
+source = args.source
+destination = args.output
 destination.mkdir(parents=True, exist_ok=True)
-checkpoint = source / 'sft/final-model.safetensors'
+checkpoint = args.checkpoint or source / 'sft/final-model.safetensors'
 raw = checkpoint.read_bytes()
 header_size = struct.unpack('<Q', raw[:8])[0]
 header = json.loads(raw[8:8 + header_size])
@@ -116,7 +124,8 @@ for layer in range(16):
     x = op('Add', x, linear(op('Mul', op('Mul', g, op('Sigmoid', g)), u), prefix + 'down.w'))
 
 last = op('Gather', norm(x, 'fin'), constant('last', -1, np.int64), axis=1)
-logits = op('MatMul', last, op('Transpose', embedding, perm=[1, 0]))
+head = constant('lm_head', weights['emb'].T.copy()) if args.int8 else op('Transpose', embedding, perm=[1, 0])
+logits = op('MatMul', last, head)
 nodes.append(H.make_node('Identity', [logits], ['logits']))
 nodes.append(H.make_node('Concat', new_keys, ['present_k'], axis=0))
 nodes.append(H.make_node('Concat', new_values, ['present_v'], axis=0))
@@ -129,6 +138,16 @@ model = H.make_model(graph, opset_imports=[H.make_opsetid('', 17)], producer_nam
 model.ir_version = 9
 onnx.checker.check_model(model)
 data = model.SerializeToString()
+if args.int8:
+    from onnxruntime.quantization import QuantType, quantize_dynamic
+    with tempfile.TemporaryDirectory() as temporary:
+        before = Path(temporary) / 'float32.onnx'
+        after = Path(temporary) / 'int8.onnx'
+        before.write_bytes(data)
+        quantize_dynamic(str(before), str(after), per_channel=True,
+                         weight_type=QuantType.QInt8, op_types_to_quantize=['MatMul'],
+                         extra_options={'MatMulConstBOnly': True})
+        data = after.read_bytes()
 parts = []
 for offset in range(0, len(data), 16 * 1024 * 1024):
     chunk = data[offset:offset + 16 * 1024 * 1024]
@@ -137,10 +156,13 @@ for offset in range(0, len(data), 16 * 1024 * 1024):
     parts.append(dict(file=filename, bytes=len(chunk), sha256=hashlib.sha256(chunk).hexdigest()))
 tokenizer = (source / 'data/tokenizer.json').read_bytes()
 (destination / 'tokenizer.json').write_bytes(tokenizer)
-manifest = dict(name='GeneralChat 30M', format='onnx', contextLength=512,
+manifest = dict(name=args.name, format='onnx', precision='dynamic-int8' if args.int8 else 'float32', contextLength=512,
                 parameters=29897088, bytes=len(data), sha256=hashlib.sha256(data).hexdigest(),
                 sourceSha256=hashlib.sha256(raw).hexdigest(),
                 tokenizer=dict(file='tokenizer.json', bytes=len(tokenizer), sha256=hashlib.sha256(tokenizer).hexdigest()),
                 chunks=parts)
 (destination / 'manifest.json').write_text(json.dumps(manifest, indent=2) + '\n')
+for old in destination.glob('model-*.bin'):
+    if old.name not in {part['file'] for part in parts}:
+        old.unlink()
 print(json.dumps(dict(bytes=len(data), chunks=len(parts), largest=max(p['bytes'] for p in parts))))

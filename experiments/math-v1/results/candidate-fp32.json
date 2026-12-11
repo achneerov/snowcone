@@ -1,0 +1,1453 @@
+{
+  "benchmark": "multiarith-test.json",
+  "dataset_sha256": "c3a154a48f87e7c38b41f2ad9d878f4b274c843efdabb4ebc0b9958d61f5887c",
+  "model_sha256": "a1a9937a80ba3117f15593851b84cc20e178322bf28e000d045a382f4d74977b",
+  "temperature": 0,
+  "max_tokens": 128,
+  "correct": 5,
+  "total": 180,
+  "accuracy": 0.027777777777777776,
+  "seconds": 35.62826085090637,
+  "results": [
+    {
+      "index": 0,
+      "prompt": "Paige had 11 songs on her mp3 player. If she deleted 9 old songs from it and then added 8 new songs, how many songs does she have on her mp3 player?\nSolve step by step. End with Answer: <number>.",
+      "expected": "10",
+      "predicted": 21.0,
+      "correct": false,
+      "text": "Paige had 11 + 8 = 19 songs. She had 11 + 8 = 21 songs. Answer: 21"
+    },
+    {
+      "index": 1,
+      "prompt": "There were 39 girls and 4 boys trying out for the schools basketball team. If only 26 of them got called back, how many students didn't make the cut?\nSolve step by step. End with Answer: <number>.",
+      "expected": "17",
+      "predicted": 38.0,
+      "correct": false,
+      "text": "There were 39 x 4 = 132 girls. There were 4 x 4 = 16 students. There were 4 x 12 = 48 students. There were 4 + 16 + 16 = 38 students. Answer: 38"
+    },
+    {
+      "index": 2,
+      "prompt": "Faye had 34 coloring books. If she gave away 3 of them, but then bought 48 more, how many would she have total?\nSolve step by step. End with Answer: <number>.",
+      "expected": "79",
+      "predicted": 126.0,
+      "correct": false,
+      "text": "Faye had 34 + 34 = 66 books. So, Faye had 34 + 66 = 126 books. Answer: 126"
+    },
+    {
+      "index": 3,
+      "prompt": "The school cafeteria had 23 apples. If they used 20 to make lunch for the students and then bought 6 more, how many apples would they have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "9",
+      "predicted": 72.0,
+      "correct": false,
+      "text": "The school used 20 + 6 = 26 apples. The school used 20 + 6 = 26 apples. The school used 26 + 26 + 26 = 72 apples. Answer: 72"
+    },
+    {
+      "index": 4,
+      "prompt": "In a video game, each enemy defeated gives you 9 points. If a level has 11 enemies total and you destroy all but 3 of them, how many points would you earn?\nSolve step by step. End with Answer: <number>.",
+      "expected": "72",
+      "predicted": 27.0,
+      "correct": false,
+      "text": "In a video game, each of the 9 points is 3 * 9 = 27 points. In a video game, each of the 9 points is 3 * 9 = 27 points. Answer: 27"
+    },
+    {
+      "index": 5,
+      "prompt": "Megan earned 8 points for each bag of cans she recycled. If she had 14 bags, but didn't recycle 5 of them, how many points would she have earned?\nSolve step by step. End with Answer: <number>.",
+      "expected": "72",
+      "predicted": 16.0,
+      "correct": false,
+      "text": "She earned 8 x 2 = 16 points for each bag of cans she has. She earned 16 x 5 = 80 points for each bag of cans she has. She earned 8 x 2 = 16 points for each bag of cans she has. Answer: 16"
+    },
+    {
+      "index": 6,
+      "prompt": "April's discount flowers was having a sale where each rose was 4 dollars. If April started with 13 roses and had 4 roses left, how much money did she earn?\nSolve step by step. End with Answer: <number>.",
+      "expected": "36",
+      "predicted": 17.0,
+      "correct": false,
+      "text": "The total number of roses is 13 + 4 = 17 roses. The total number of roses is 13 + 4 = 17 roses. Answer: 17"
+    },
+    {
+      "index": 7,
+      "prompt": "Ned had to wash 9 short sleeve shirts and 21 long sleeve shirts before school. If he had only washed 29 of them by the time school started, how many did he not wash?\nSolve step by step. End with Answer: <number>.",
+      "expected": "1",
+      "predicted": 28.0,
+      "correct": false,
+      "text": "Ned had to 39-29 = 9 short shoes. He washed 29-9 = 28. Answer: 28"
+    },
+    {
+      "index": 8,
+      "prompt": "A company invited 47 people to a luncheon, but 7 of them didn't show up. If the tables they had held 5 people each, how many tables do they need?\nSolve step by step. End with Answer: <number>.",
+      "expected": "8",
+      "predicted": 72.0,
+      "correct": false,
+      "text": "The company has 47 people + 7 = 51 people = 51 tables. The company has 51 tables + 51 tables = 72 tables. Answer: 72"
+    },
+    {
+      "index": 9,
+      "prompt": "Tom had 5 books. If he sold 4 of them and used the money he earned to buy 38 new books, how many books would Tom have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "39",
+      "predicted": 84.0,
+      "correct": false,
+      "text": "He sold 38 + 38 = 84 books in total. He used 38 + 38 = 84 books in total. Answer: 84"
+    },
+    {
+      "index": 10,
+      "prompt": "For a birthday party Jerry bought 41 regular sodas and 22 diet sodas. If his fridge would only hold 9 on each shelf, how many shelves would he fill up?\nSolve step by step. End with Answer: <number>.",
+      "expected": "7",
+      "predicted": 13.0,
+      "correct": false,
+      "text": "The total number of sodas and\n22 - 9 = 15. The total number of shelves and\n22 - 9 = 13. The total number of shelves and\n22 - 9 = 13. Answer: 13"
+    },
+    {
+      "index": 11,
+      "prompt": "For Halloween Debby and her sister combined the candy they received. Debby had 32 pieces of candy while her sister had 42. If they ate 35 pieces the first night, how many pieces do they have left?\nSolve step by step. End with Answer: <number>.",
+      "expected": "39",
+      "predicted": 63.0,
+      "correct": false,
+      "text": "The sister had 32 pieces of candy and her sister had 42 pieces of candy so the total is 32+35 = 63 pieces Answer: 63"
+    },
+    {
+      "index": 12,
+      "prompt": "Emily was planting vegetables in her garden. She started with 41 seeds and planted 29 of them in the big garden and in each of her small gardens put 4 seeds each. How many small gardens did Emily have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "3",
+      "predicted": 32.0,
+      "correct": false,
+      "text": "Emily was 41 + 29 = 73. She planted 29 - 4 = 32 small seeds. Answer: 32"
+    },
+    {
+      "index": 13,
+      "prompt": "For Halloween Emily received 5 pieces of candy from neighbors and 13 pieces from her older sister. If she only ate 9 pieces a day, how long would the candy last her?\nSolve step by step. End with Answer: <number>.",
+      "expected": "2",
+      "predicted": 4.0,
+      "correct": false,
+      "text": "The candy will last her 7-1 =4 days. The candy will last her 7-1 = 4 days. Answer: 4"
+    },
+    {
+      "index": 14,
+      "prompt": "Mike is at the library helping put away books. There are 82 book to put away total but a librarian takes 10 of them and leaves Mike with the rest. If he can fit 9 books on a shelf, how many shelves will he need?\nSolve step by step. End with Answer: <number>.",
+      "expected": "8",
+      "predicted": 62.0,
+      "correct": false,
+      "text": "Mike will need 92 - 9 = 72 shelves of books. He will need 72 - 10 = 62 shelves of books. Answer: 62"
+    },
+    {
+      "index": 15,
+      "prompt": "While on vacation, Nancy took 49 pictures at the zoo and 8 at the museum. If she later deleted 38 of the pictures, how many pictures from her vacation did she still have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "19",
+      "predicted": 59.0,
+      "correct": false,
+      "text": "Nancy took 49 + 38 = 89 on vacation. She still has 89 - 38 = 59 on vacation. Answer: 59"
+    },
+    {
+      "index": 16,
+      "prompt": "A new building needed 14 windows. The builder had already installed 8 of them. If it takes 8 hours to install each window, how long will it take him to install the rest?\nSolve step by step. End with Answer: <number>.",
+      "expected": "48",
+      "predicted": 64.0,
+      "correct": false,
+      "text": "The building will have 8 * 8 = 64 of them. The building will have 8 * 8 = 64 of them. The building will have 8 * 8 = 64 of them. Answer: 64"
+    },
+    {
+      "index": 17,
+      "prompt": "A store had 40 oranges in a bin. If they threw away 25 of the old ones and put 21 new ones in the bin how many would be in the bin?\nSolve step by step. End with Answer: <number>.",
+      "expected": "36",
+      "predicted": 3.0,
+      "correct": false,
+      "text": "If theythrew away 25 of the old, they would have 40-25 = 15 new ones. If theythrew away 25 of the old, they would have 15-25 = 3 new ones. Answer: 3"
+    },
+    {
+      "index": 18,
+      "prompt": "At lunch a waiter had 7 customers and 5 of them didn't leave a tip. If he got $3 each from the ones who did tip, how much money did he earn?\nSolve step by step. End with Answer: <number>.",
+      "expected": "6",
+      "predicted": 3.0,
+      "correct": false,
+      "text": "There were 7 x 5 = 35 customers who did not leave a69. There were 35 x 5 = 145 customers who did not leave a69. So, 35 - 145 = $3. Answer: 3"
+    },
+    {
+      "index": 19,
+      "prompt": "For Halloween Faye scored 47 pieces of candy. She ate 25 pieces the first night and then her sister gave her 40 more pieces. How many pieces of candy does Faye have now?\nSolve step by step. End with Answer: <number>.",
+      "expected": "62",
+      "predicted": 167.0,
+      "correct": false,
+      "text": "For the first night, Faye scored 47 + 40 = 97 pieces. For the second night, Faye scored 97 + 40 = 167 pieces. For the third night, Faye scored 167 + 40 = 167 pieces. Answer: 167"
+    },
+    {
+      "index": 20,
+      "prompt": "A group of 4 friends went into a restaurant. The chef already had 9 chicken wings cooked but cooked 7 more for the group. If they each got the same amount how many would each person get?\nSolve step by step. End with Answer: <number>.",
+      "expected": "4",
+      "predicted": 21.0,
+      "correct": false,
+      "text": "The group had 9 + 7 = 14 people. The group had 14 + 7 = 21 people. The group had 14 + 7 = 21 people. Answer: 21"
+    },
+    {
+      "index": 21,
+      "prompt": "John earned 8 dollars for each lawn he mowed. If he had 15 lawns to mow, but forgot to mow 7 of them, how much money did he actually earn?\nSolve step by step. End with Answer: <number>.",
+      "expected": "64",
+      "predicted": 126.0,
+      "correct": false,
+      "text": "He earned 8 dollars for each lawn, so he earned 8*8 = 64 dollars for each lawn, so he earned 8*8 = 64 dollars for each lawn, so he earned 64+64 = 126 dollars. Answer: 126"
+    },
+    {
+      "index": 22,
+      "prompt": "A pet shelter had 5 puppies when another 35 were brought in. If 8 puppies a day are adopted, how long would it take for all of them to be adopted?\nSolve step by step. End with Answer: <number>.",
+      "expected": "5",
+      "predicted": 5.0,
+      "correct": true,
+      "text": "The total number of 43-5=56 of them to bedo. The total number of 43-5=56 of them to bedo. Answer: 5"
+    },
+    {
+      "index": 23,
+      "prompt": "A new building needed 9 windows. The builder had already installed 6 of them. If it takes 6 hours to install each window, how long will it take him to install the rest?\nSolve step by step. End with Answer: <number>.",
+      "expected": "18",
+      "predicted": 420.0,
+      "correct": false,
+      "text": "The building will have 9-6 = 5 of them to 180 feet. The building will have to be 20 feet deep, so it will take him 6*180 = 420 minutes to 180 feet. Answer: 420"
+    },
+    {
+      "index": 24,
+      "prompt": "A teacher had 34 worksheets to grade. If she graded 7, but then another 36 were turned in, how many worksheets would she have to grade?\nSolve step by step. End with Answer: <number>.",
+      "expected": "63",
+      "predicted": 112.0,
+      "correct": false,
+      "text": "The teacher had 34 + 36 = 72. Since she has to grade, she has 34 + 72 = 112. Answer: 112"
+    },
+    {
+      "index": 25,
+      "prompt": "While playing at the arcade, Frank won 33 tickets playing 'whack a mole' and 9 tickets playing 'skee ball'. If he was trying to buy candy that cost 6 tickets a piece, how many could he buy?\nSolve step by step. End with Answer: <number>.",
+      "expected": "7",
+      "predicted": 9.0,
+      "correct": false,
+      "text": "He was trying to buy 9 tickets because 33 x 6 = 9 He was trying to buy 9 tickets because 9 + 9 + 9 = 9 He was trying to buy 9 tickets because 9 + 9 + 9 = 9 He was trying to buy 9 tickets because 9 + 9 + 9 = 9 Answer: 9"
+    },
+    {
+      "index": 26,
+      "prompt": "At a restaurant each adult meal costs $7 and kids eat free. If a group of 13 people came in and 9 were kids, how much would it cost for the group to eat?\nSolve step by step. End with Answer: <number>.",
+      "expected": "28",
+      "predicted": 15.0,
+      "correct": false,
+      "text": "The total cost of the two children is $7 + $7 = $15. The total cost of the two children is $7 + $15 = $15. The total cost of the two children is $15 + $15 = $15. Answer: 15"
+    },
+    {
+      "index": 27,
+      "prompt": "Paige had 43 math problems and 12 science problems for homework. If she finished 44 of the problems at school, how many problems did she have to do for homework?\nSolve step by step. End with Answer: <number>.",
+      "expected": "11",
+      "predicted": 44.0,
+      "correct": false,
+      "text": "Paige had 43 - 12 = 33 problems for 44 of the problems she had to do for 44 of the problems she had to do for 44 of the problems she had to do for 44 of the problems she had to do for 44 of the problems she had to do for 44 of the problems she had to do for 44 of the problems she had to do for 44 of the problems she had to do for 44 of the problems she had to do for 44 of the problems she had to do for 44 of the problems she had to do for 44 of the problems she had to do for 44 of the problems she had to do"
+    },
+    {
+      "index": 28,
+      "prompt": "Rachel was playing a video game where she scores 9 points for each treasure she finds. If she found 5 treasures on the first level and 2 on the second, what would her score be?\nSolve step by step. End with Answer: <number>.",
+      "expected": "63",
+      "predicted": 2.0,
+      "correct": false,
+      "text": "Rachel was playing a video game where she scores 9 * 9 = 83 points for each * 2 = 8 points for each * 2 = 8 points for each * 2 = 8 points for each * 2 = 8 points for each * 2 = 8 points for each * 2 = 8 points for each * 2 = 8 points for each * 2 = 8 points for each * 2 = 8 points for each * 2 = 8 points for each * 2 = 8 points for each * 2 = 8 points for each * 2 = 8 points for each * 2 = 8 points for each * 2 = 8 points for each * 2 ="
+    },
+    {
+      "index": 29,
+      "prompt": "A waiter at 'The Greasy Spoon' restaurant had 26 customers to wait on. During the lunch rush he added another 27 customers. If 27 of the customers didn't leave him a tip, how many customers did leave a tip?\nSolve step by step. End with Answer: <number>.",
+      "expected": "26",
+      "predicted": 93.0,
+      "correct": false,
+      "text": "The total number of customers who did not leave a69 is 26 + 27 = 57 customers. The total number of customers who did not leave a69 is 57 + 27 = 93 customers. Answer: 93"
+    },
+    {
+      "index": 30,
+      "prompt": "A toy store had 17 giant stuffed bears in stock when they got another shipment with 10 bears in it. The put the bears onto shelves with 9 on each shelf. How many shelves did they use?\nSolve step by step. End with Answer: <number>.",
+      "expected": "3",
+      "predicted": 26.0,
+      "correct": false,
+      "text": "The total number of two sh 198-else sh 198-else is 17 + 9 = 26 Answer: 26"
+    },
+    {
+      "index": 31,
+      "prompt": "Gwen was organizing her book case making sure each of the shelves had exactly 4 books on it. If she had 5 shelves of mystery books and 3 shelves of picture books, how many books did she have total?\nSolve step by step. End with Answer: <number>.",
+      "expected": "32",
+      "predicted": 5.0,
+      "correct": false,
+      "text": "Gwen was on the first case of the book case making a total of 5 shelves of mystery books + 3 shelves ofJohn. Since each shelves had 2 books, she had 5 shelves of mystery books + 3 shelves ofJohn = 5 shelves ofJohn. Answer: 5"
+    },
+    {
+      "index": 32,
+      "prompt": "Wendy uploaded 79 pictures to Facebook. She put 44 pics into one album and put the rest into 5 different albums. How many pictures were in each album?\nSolve step by step. End with Answer: <number>.",
+      "expected": "7",
+      "predicted": 5.0,
+      "correct": false,
+      "text": "Wendy put 44 pics into one album and put the rest into 5 different albums. So, she put 44 pics into one album and put the rest into 5 different albums. Answer: 5"
+    },
+    {
+      "index": 33,
+      "prompt": "The schools debate team had 5 boys and 40 girls on it. If they were split into groups of 9 how many groups could they make?\nSolve step by step. End with Answer: <number>.",
+      "expected": "5",
+      "predicted": 140.0,
+      "correct": false,
+      "text": "The school had 5 boys + 40 girls = 80 groups of 9. The school had 40 girls + 40 girls = 70 groups of 9. The school had 40 girls + 70 girls = 140 groups of 9. The school had 80 groups of 9. The school had 140 groups of 9. The school had 140 groups of 9. The school had 140 groups of 9. The school had 140 groups of 9. The school had 140 groups of 9. The school had 140 groups of 9. The school had 140 groups of 9. The school had 140 groups of 9. The school had 140"
+    },
+    {
+      "index": 34,
+      "prompt": "April's discount flowers was having a sale where each rose was 7 dollars. If April started with 9 roses and had 4 roses left, how much money did she earn?\nSolve step by step. End with Answer: <number>.",
+      "expected": "35",
+      "predicted": 9.0,
+      "correct": false,
+      "text": "The total amount of the discount is 9 ro61 + 9 ro61 = $9. The total amount of the discount is 9 ro61 + 9 ro61 = $9. Answer: 9"
+    },
+    {
+      "index": 35,
+      "prompt": "A trivia team had 11 members total, but during a game 6 members didn't show up. If each member that did show up scored 9 points, how many points were scored total?\nSolve step by step. End with Answer: <number>.",
+      "expected": "45",
+      "predicted": 11.0,
+      "correct": false,
+      "text": "There were 11 members - 6 members = 11 members in the game. There were 11 members - 11 members = 11 members in the game. Answer: 11"
+    },
+    {
+      "index": 36,
+      "prompt": "A pet store had 13 siamese cats and 5 house cats. During a sale they sold 10 cats. How many cats do they have left?\nSolve step by step. End with Answer: <number>.",
+      "expected": "8",
+      "predicted": 5.0,
+      "correct": false,
+      "text": "The number of cats that were left is 13-5=10 cats. The number of cats that were left is 10-5=5 cats. Answer: 5"
+    },
+    {
+      "index": 37,
+      "prompt": "Victor was working as a sacker at a grocery store where he made 6 dollars an hour. On Monday he worked 5 hours and on Tuesday he worked 5 hours. How much money did Victor make in those two days?\nSolve step by step. End with Answer: <number>.",
+      "expected": "60",
+      "predicted": 6.0,
+      "correct": false,
+      "text": "Victor was working for 6 + 5 = 11 hours. He worked 5 hours a day, so he was working for 11 - 5 = 6 days. Answer: 6"
+    },
+    {
+      "index": 38,
+      "prompt": "Megan baked 71 cupcakes for her school's bake sale. If her brother, Todd, ate 43 of them how many packages could she make if she put 7 cupcake in each package?\nSolve step by step. End with Answer: <number>.",
+      "expected": "4",
+      "predicted": 6.0,
+      "correct": false,
+      "text": "She had 43 cupcakes for her school's bake sale, so she had 43 - 43 = 4 packages. She had 43 cupcakes for her school's bake sale, so she had 4 * 43 = 49 cupcakes. She had 49 cupcakes for her school's bake sale, so she had 49 - 49 = 6 packages. Answer: 6"
+    },
+    {
+      "index": 39,
+      "prompt": "There were 2 friends playing a video game online when 2 more players joined the game. If each player had 6 lives, how many lives did they have total?\nSolve step by step. End with Answer: <number>.",
+      "expected": "24",
+      "predicted": 18.0,
+      "correct": false,
+      "text": "2 friends played a game because 2 x 6 = 12. 12 + 6 = 18. Answer: 18"
+    },
+    {
+      "index": 40,
+      "prompt": "Sam had 10 socks. If he threw away 3 old ones that didn't fit and bought 36 new ones, how many socks would he have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "43",
+      "predicted": 126.0,
+      "correct": false,
+      "text": "If he had 36 new socks, then he had 36-36 = 6 socks. Since he had 36 new socks, then he had 6*36 = 126 socks. Answer: 126"
+    },
+    {
+      "index": 41,
+      "prompt": "Wendy picked 103 flowers for her friend\u2019s wedding. She was making bouquets with 8 flowers in each one. If 47 of the flowers wilted before the wedding, how many bouquets could she still make?\nSolve step by step. End with Answer: <number>.",
+      "expected": "7",
+      "predicted": 36.0,
+      "correct": false,
+      "text": "Wendy picked 103 x 8 = 152 flowers. She was making 152/152 = 6 bouquets. She was making 152/6 = 36 bouquets. Answer: 36"
+    },
+    {
+      "index": 42,
+      "prompt": "Adam had 48 books. If he sold 19 of them and used the money he earned to buy 38 new books, how many books would Adam have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "67",
+      "predicted": 79.0,
+      "correct": false,
+      "text": "The total number of books that the books are sold is 19 + 19 = 38. The total number of books that the books are sold is 38 + 38 = 79. Answer: 79"
+    },
+    {
+      "index": 43,
+      "prompt": "Nancy's class is going on a field trip to the zoo. If each van can hold 5 people and there are 12 students and 3 adults going, how many vans will they need?\nSolve step by step. End with Answer: <number>.",
+      "expected": "3",
+      "predicted": 72.0,
+      "correct": false,
+      "text": "The number of people going to the z62 is 5 people * 12 students = 150 people. The number of people going to the z62 is 12 students * 3 adults = 36 people. The total number of people going to the z62 is 150 people + 36 people + 36 people = 72 people. Answer: 72"
+    },
+    {
+      "index": 44,
+      "prompt": "For a birthday party Tom bought 4 regular sodas and 52 diet sodas. If his fridge would only hold 7 on each shelf, how many shelves would he fill up?\nSolve step by step. End with Answer: <number>.",
+      "expected": "8",
+      "predicted": 2.0,
+      "correct": false,
+      "text": "He bought 4 regular sodas and 52-2= 46 and used 52-2=52 and used 52-52=2 more shelves. Answer: 2"
+    },
+    {
+      "index": 45,
+      "prompt": "The school cafeteria had 38 apples. If they used 20 to make lunch for the students and then bought 28 more, how many apples would they have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "46",
+      "predicted": 56.0,
+      "correct": false,
+      "text": "The school used 28+28=56 apples. The school used 28+28=56 apples. Answer: 56"
+    },
+    {
+      "index": 46,
+      "prompt": "Luke was helping the cafeteria workers pick up lunch trays, but he could only carry 4 trays at a time. If he had to pick up 20 trays from one table and 16 trays from another, how many trips will he make?\nSolve step by step. End with Answer: <number>.",
+      "expected": "9",
+      "predicted": 16.0,
+      "correct": false,
+      "text": "L ft was able to pick up 20 trays from one table and 16 trays from another. He has to pick up 16 trays from another table and 16 trays from another table. He will make 16 trays and 16 trays from another table and 16 trays from another table. Answer: 16"
+    },
+    {
+      "index": 47,
+      "prompt": "The cafeteria had 96 apples. For lunch they handed out 42 to students and decided to use the rest to make pies. If each pie takes 6 apples, how many pies could they make?\nSolve step by step. End with Answer: <number>.",
+      "expected": "9",
+      "predicted": 6.0,
+      "correct": false,
+      "text": "The total number of pies that the 160 pies have is 96+42 = 126. The total number of pies that the 160 pies have is 126-126 = 6. Answer: 6"
+    },
+    {
+      "index": 48,
+      "prompt": "Henry had 3 action figures, but needed 8 total for a complete collection. If each one costs $6, how much money would he need to finish his collection?\nSolve step by step. End with Answer: <number>.",
+      "expected": "30",
+      "predicted": 21.0,
+      "correct": false,
+      "text": "Henry had 3 + 8 = 11 more than the total cost of the 18th and 18th. So, he would need to finish 11 + 8 = 21. Answer: 21"
+    },
+    {
+      "index": 49,
+      "prompt": "Frank had saved up 3 dollars. If he received another 37 dollars for his allowance, how many 8 dollar toys could he buy?\nSolve step by step. End with Answer: <number>.",
+      "expected": "5",
+      "predicted": 6.0,
+      "correct": false,
+      "text": "Frank had 37 dollars - 37 dollars = 11 dollars left. Since he received 37 dollars, he had 11 dollars - 37 dollars = 6 dollars. Answer: 6"
+    },
+    {
+      "index": 50,
+      "prompt": "Vanessa and her mom were picking carrots from their garden. Vanessa picked 17 and her mother picked 14. If only 24 of the carrots were good, how many bad carrots did they have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "7",
+      "predicted": 31.0,
+      "correct": false,
+      "text": "Vanessa picked 17 + 14 = 31. Answer: 31"
+    },
+    {
+      "index": 51,
+      "prompt": "At a company picnic 23 managers and 7 employees decided to start a game of volleyball. If they split into 6 teams how many people would be on each team?\nSolve step by step. End with Answer: <number>.",
+      "expected": "5",
+      "predicted": 252.0,
+      "correct": false,
+      "text": "There are 7 * 6 = 42 people in the company. There are 7 * 6 = 42 people in the company. There are 42 * 6 = 252 people in the company. Answer: 252"
+    },
+    {
+      "index": 52,
+      "prompt": "Tiffany baked 8 brownies, but needed 17 total for her party. If she used 8 cups of flour on each one, how much cups of flour does she still need?\nSolve step by step. End with Answer: <number>.",
+      "expected": "72",
+      "predicted": 40.0,
+      "correct": false,
+      "text": "The total number of cups of flour on each one is 8 + 8 = 16. The total number of cups of flour on each one is 16 + 8 = 24. The total number of cups of flour on each one is 24 + 16 = 40. Answer: 40"
+    },
+    {
+      "index": 53,
+      "prompt": "Carol and her mom were picking carrots from their garden. Carol picked 29 and her mother picked 16. If only 38 of the carrots were good, how many bad carrots did they have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "7",
+      "predicted": 72.0,
+      "correct": false,
+      "text": "First find the number of carrots that were good: 29 + 16 = 45. Then add the number of carrots that were good to find the number that were good: 45 + 16 = 72. Then add the number of carrots that were good to find the number that were good: 72 + 16 = 72. Answer: 72"
+    },
+    {
+      "index": 54,
+      "prompt": "A worksheet had 7 problems on it. If a teacher had 17 worksheets to grade and had already graded 8 of them, how many more problems does she have to grade?\nSolve step by step. End with Answer: <number>.",
+      "expected": "63",
+      "predicted": 25.0,
+      "correct": false,
+      "text": "The teacher had 17 + 8 = 25 problems on it. The teacher had 17 + 8 = 25 problems on it. Answer: 25"
+    },
+    {
+      "index": 55,
+      "prompt": "There were 8 friends playing a video game online when 2 more players joined the game. If each player had 6 lives, how many lives did they have total?\nSolve step by step. End with Answer: <number>.",
+      "expected": "60",
+      "predicted": 26.0,
+      "correct": false,
+      "text": "8 friends played a total of 8 x 2 = 16 lives. The total number of lives they had is 8 + 16 = 24. The total number of lives they had is 8 + 16 = 26 lives. Answer: 26"
+    },
+    {
+      "index": 56,
+      "prompt": "At the arcade Cody won 49 tickets. If he spent 25 tickets on a beanie and later won 6 more tickets, how many would he have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "30",
+      "predicted": 49.0,
+      "correct": false,
+      "text": "Let x be the number of tickets he has. We know that the number of tickets he spent on a beanie and the number of tickets he has. We know that the number of tickets he spent on a beanie and the number of tickets he has. Therefore, the number of tickets he has is x+49. Answer: 49"
+    },
+    {
+      "index": 57,
+      "prompt": "For Halloween Bianca received 78 pieces of candy. She ate 30 pieces then placed the rest into piles with 8 in each pile. How many piles could she make?\nSolve step by step. End with Answer: <number>.",
+      "expected": "6",
+      "predicted": 8.0,
+      "correct": false,
+      "text": "For the first 7 pieces of candy, she had 78 pieces - 8 - 8 - 8 - 8 - 8 - 8 - 8 - 8 - 8 - 8 - 8 - 8 - 8 - 8 - 8 - 8 - 8 - 8 - 8 - 8 - 8 - 8 - 8 - 8 - 8 - 8 - 8 - 8 - 8 - 8 - 8 - 8 - 8 - 8 - 8 - 8 - 8 - 8 - 8 - 8 - 8 - 8 - 8 - 8 - 8 - 8 - 8 - 8 - 8 - 8 - 8 - 8 - 8 - 8 - 8 - 8 - 8"
+    },
+    {
+      "index": 58,
+      "prompt": "There were 5 friends playing a video game online when 2 more players joined the game. If each player had 8 lives, how many lives did they have total?\nSolve step by step. End with Answer: <number>.",
+      "expected": "56",
+      "predicted": 72.0,
+      "correct": false,
+      "text": "There were 5 friends * 2 = 10 friends There were 8 friends * 2 = 16 people There were 8 friends * 2 = 16 people There were 16 people * 2 = 32 people There were 32 people * 2 = 64 people There were 64 people + 64 people + 64 people = 72 lives Answer: 72"
+    },
+    {
+      "index": 59,
+      "prompt": "At a restaurant each adult meal costs $8 and kids eat free. If a group of 11 people came in and 2 were kids, how much would it cost for the group to eat?\nSolve step by step. End with Answer: <number>.",
+      "expected": "72",
+      "predicted": 18.0,
+      "correct": false,
+      "text": "The total cost of the two children is $8 + $8 + $8 = $18. The total cost of the two children is $18 + $18 = $18. The total cost of the two children is $18 + $18 = $18. Answer: 18"
+    },
+    {
+      "index": 60,
+      "prompt": "Roger had 25 books. If he sold 21 of them and used the money he earned to buy 30 new books, how many books would Roger have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "34",
+      "predicted": 15.0,
+      "correct": false,
+      "text": "Roger had 25-25=10 books to buy. He had 25-10=15 books to buy. He had 25-10=15 books to buy. Answer: 15"
+    },
+    {
+      "index": 61,
+      "prompt": "Wendy was playing a video game and had 10 lives. In a hard part of the game she lost 6 lives. If she got 37 more lives in the next level, how many lives would she have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "41",
+      "predicted": 8.0,
+      "correct": false,
+      "text": "Wendy had 37+7=39 lives in the first level. She had 39-37=8 lives in the second level. Answer: 8"
+    },
+    {
+      "index": 62,
+      "prompt": "Frank made 19 dollars mowing lawns over the summer. If he spent 11 dollars buying new mower blades, how many 2 dollar games could he buy with the money he had left?\nSolve step by step. End with Answer: <number>.",
+      "expected": "4",
+      "predicted": 5.0,
+      "correct": false,
+      "text": "If he spent 11 dollars on the first 6 dollars, he spent 11-6=5 dollars on the second 6 dollars. Since he spent 11-5=5 dollars on the third games. Answer: 5"
+    },
+    {
+      "index": 63,
+      "prompt": "There school's baseball team had 48 new players and 6 returning players. If the coach put them into groups with 6 players in each group, how many groups would there be?\nSolve step by step. End with Answer: <number>.",
+      "expected": "9",
+      "predicted": 24.0,
+      "correct": false,
+      "text": "There are 48-6=36 groups in the baseball team. There are 36-6=24 groups in the baseball team. There are 36-6=24 groups in the baseball team. Answer: 24"
+    },
+    {
+      "index": 64,
+      "prompt": "Nancy had 80 files on her computer. She deleted 31 of them and put the rest into folders with 7 files in each one. How many folders did Nancy end up with?\nSolve step by step. End with Answer: <number>.",
+      "expected": "7",
+      "predicted": 56.0,
+      "correct": false,
+      "text": "Nancy had 80-31 = 56. Answer: 56"
+    },
+    {
+      "index": 65,
+      "prompt": "Luke was selling his old games. He started out with 39 but sold 19 of them. He packed the rest up putting 4 games into each box. How many boxes did he have to use?\nSolve step by step. End with Answer: <number>.",
+      "expected": "5",
+      "predicted": 12.0,
+      "correct": false,
+      "text": "L ft got 39 - 19 = 22. He had to buy 4 games - 4 games - 4 games = 12 boxes. Answer: 12"
+    },
+    {
+      "index": 66,
+      "prompt": "There are 65 students trying out for the school's trivia teams. If 17 of them didn't get picked for the team and the rest were put into 8 groups, how many students would be in each group?\nSolve step by step. End with Answer: <number>.",
+      "expected": "6",
+      "predicted": 125.0,
+      "correct": false,
+      "text": "There are 65 x 8 = 275 students in the 15 students who did not get picked for the team. There are 65 + 275 = 125 students in each group. Answer: 125"
+    },
+    {
+      "index": 67,
+      "prompt": "Isabel uploaded 25 pictures to Facebook. She put 10 pics into one album and put the rest into 5 different albums. How many pictures were in each album?\nSolve step by step. End with Answer: <number>.",
+      "expected": "3",
+      "predicted": 150.0,
+      "correct": false,
+      "text": "The number of pics in each album is 25 * 10 = 250. The number of pics in each album is 25 * 5 = 150. The number of pics in each album is 25 * 5 = 150. Answer: 150"
+    },
+    {
+      "index": 68,
+      "prompt": "Mike made 14 dollars mowing lawns and 26 dollars weed eating. If he only spent 5 dollar a week, how long would the money last him?\nSolve step by step. End with Answer: <number>.",
+      "expected": "8",
+      "predicted": 144.0,
+      "correct": false,
+      "text": "The total time the dollars he spent on the lawns is 14 dollars * 5 44 dollars = 144 dollars The total time the dollars he spent on the dollars is 144 dollars + 144 dollars = 144 dollars Answer: 144"
+    },
+    {
+      "index": 69,
+      "prompt": "Vanessa had 16 music files and 48 video files on her flash drive. If she deleted 30 of the files, how many files were still on her flash drive?\nSolve step by step. End with Answer: <number>.",
+      "expected": "34",
+      "predicted": 13.0,
+      "correct": false,
+      "text": "Vanessa had 48-30 = 12-4-1=12-1=13-1=13-1=13-1=13-1=13-1=13-1=13-1=13-1=13-1=13-1=13-1=13-1=13-1=13-1=13-1=13-1=13-1=13-1=13-1=13-1=13-1=13-1=13-1=13-1=13-1=13-1=13-1=13"
+    },
+    {
+      "index": 70,
+      "prompt": "Dave had to wash 9 short sleeve shirts and 27 long sleeve shirts before school. If he had only washed 20 of them by the time school started, how many did he not wash?\nSolve step by step. End with Answer: <number>.",
+      "expected": "16",
+      "predicted": 47.0,
+      "correct": false,
+      "text": "Dave had to79 3 x 20 = 60 pounds of shirts. He washed 20 + 27 = 47 pounds of shirts. Answer: 47"
+    },
+    {
+      "index": 71,
+      "prompt": "A chef needs to cook 9 potatoes. He has already cooked 7. If each potato takes 3 minutes to cook, how long will it take him to cook the rest?\nSolve step by step. End with Answer: <number>.",
+      "expected": "6",
+      "predicted": 36.0,
+      "correct": false,
+      "text": "The chef needs to cook 9 * 3 = 27 minutes to cook 9 potatoes. It will take him 9 * 3 = 36 minutes to cook 9 potatoes. Answer: 36"
+    },
+    {
+      "index": 72,
+      "prompt": "While on vacation, Gwen took 41 pictures at the zoo and 29 at the museum. If she later deleted 15 of the pictures, how many pictures from her vacation did she still have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "55",
+      "predicted": 119.0,
+      "correct": false,
+      "text": "Gwen took 41 + 29 + 29 = 88 on vacation. She still has a total of 88 + 29 + 29 = 119. Answer: 119"
+    },
+    {
+      "index": 73,
+      "prompt": "A pet shelter had 2 puppies when another 34 were brought in. If 4 puppies a day are adopted, how long would it take for all of them to be adopted?\nSolve step by step. End with Answer: <number>.",
+      "expected": "9",
+      "predicted": 120.0,
+      "correct": false,
+      "text": "The first two of them will take 4*40=120 minutes. The second two of them will take 120*40=120 minutes. The second two of them will take 120*40=120 minutes. Answer: 120"
+    },
+    {
+      "index": 74,
+      "prompt": "Will had 59 pieces of clothing to wash. He put 32 of them in one load, but decided to split the rest into 9 equal loads. How many pieces of clothing could go in each of the small loads?\nSolve step by step. End with Answer: <number>.",
+      "expected": "3",
+      "predicted": 106.0,
+      "correct": false,
+      "text": "The total number of pieces of clothes was 32 + 32 = 66 pieces. The total number of pieces of clothes was 66 + 32 = 106 pieces. Answer: 106"
+    },
+    {
+      "index": 75,
+      "prompt": "Adam bought 2 boxes of chocolate candy and 5 boxes of caramel candy. If each box has 4 pieces inside it, how much candy did he have total?\nSolve step by step. End with Answer: <number>.",
+      "expected": "28",
+      "predicted": 20.0,
+      "correct": false,
+      "text": "The total number of pieces of chocolate candy is 2 * 4 = 8 pieces. The total number of pieces of chocolate candy is 5 * 4 = 20 pieces. The total number of pieces of chocolate candy is 5 * 4 = 20 pieces. Answer: 20"
+    },
+    {
+      "index": 76,
+      "prompt": "April's discount flowers was having a sale where each flower was 6 dollars. If Katie bought 5 roses and 5 daisies, how much did she spend?\nSolve step by step. End with Answer: <number>.",
+      "expected": "60",
+      "predicted": 60.0,
+      "correct": true,
+      "text": "The total number of d fties is 5 + 5 + 5 = 15. The total number of d fties is 5 + 5 + 5 + 15 = 30. The total number of d fties is 5 + 15 + 30 = 60. Answer: 60"
+    },
+    {
+      "index": 77,
+      "prompt": "At the schools book fair Victor bought 32 adventure books and 37 mystery books. If 16 of the books were used, how many new books did he buy?\nSolve step by step. End with Answer: <number>.",
+      "expected": "53",
+      "predicted": 18.0,
+      "correct": false,
+      "text": "There are 32 - 16 = 18 books in the book. There are 32 - 16 = 18 books in the book. Answer: 18"
+    },
+    {
+      "index": 78,
+      "prompt": "Maria picked 48 carrots from her garden. If she threw out 11 of them and then picked 15 more the next day, how many carrots would she have total?\nSolve step by step. End with Answer: <number>.",
+      "expected": "52",
+      "predicted": 48.0,
+      "correct": false,
+      "text": "M 198:48 carrots Answer: 48"
+    },
+    {
+      "index": 79,
+      "prompt": "A florist had 50 roses. If she sold 15 of them and then later picked 21 more, how many roses would she have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "56",
+      "predicted": 75.0,
+      "correct": false,
+      "text": "The florist had 50 + 15 = 65 roses. The florist had 65 + 15 = 75 roses. Therefore, she had 50 + 75 + 75 + 75 + 75 + 75 + 75 + 75 + 75 + 75 + 75 + 75 + 75 + 75 + 75 + 75 + 75 + 75 + 75 + 75 + 75 + 75 + 75 + 75 + 75 + 75 + 75 + 75 + 75 + 75 + 75 + 75 + 75 + 75 + 75 + 75 + 75 + 75 + 75 + 75 + 75 + 75 + 75 + 75 + 75 + 75 + 75 + 75 + 75 +"
+    },
+    {
+      "index": 80,
+      "prompt": "Isabel had 2 pages of math homework and 4 pages of reading homework. If each page had 5 problems on it, how many problems did she have to complete total?\nSolve step by step. End with Answer: <number>.",
+      "expected": "30",
+      "predicted": 2.0,
+      "correct": false,
+      "text": "The total number of problems she had is 2 + 4 = 6. The number of problems she had is 4 + 4 = 8. The number of problems she had is 8 / 5 = 2. Answer: 2"
+    },
+    {
+      "index": 81,
+      "prompt": "There were 4 friends playing a video game online when 5 more players joined the game. If each player had 3 lives, how many lives did they have total?\nSolve step by step. End with Answer: <number>.",
+      "expected": "27",
+      "predicted": 26.0,
+      "correct": false,
+      "text": "There were 4 friends + 5 friends = 8 friends in total. There were 8 friends + 8 friends = 18 people in total. There were 8 friends + 18 people = 26 lives in total. Answer: 26"
+    },
+    {
+      "index": 82,
+      "prompt": "Kaleb had 12 dollars. If he spent 8 bucks on a new game, how many 2 dollar toys could he buy with the money he had left?\nSolve step by step. End with Answer: <number>.",
+      "expected": "2",
+      "predicted": 4.0,
+      "correct": false,
+      "text": "First find the total number of dollars he spent on the new game: 8 dollars - 8 dollars = 2 dollars Then add the number of dollars he spent on the new game to find the total number of dollars: 2 dollars + 2 dollars + 2 dollars = 4 dollars Answer: 4"
+    },
+    {
+      "index": 83,
+      "prompt": "Katie had 7 pages of math homework and 3 pages of reading homework. If each page had 9 problems on it, how many problems did she have to complete total?\nSolve step by step. End with Answer: <number>.",
+      "expected": "90",
+      "predicted": 57.0,
+      "correct": false,
+      "text": "Katie had 7 + 3 = 10 problems on the pages. She had 3 pages of math 41, so she had 10 x 9 = 90 problems on the pages. She had 3 pages of reading 41, so she had 9 x 9 = 57 problems on the pages. Answer: 57"
+    },
+    {
+      "index": 84,
+      "prompt": "While shopping for music online, Janet bought 6 country albums and 2 pop albums. Each album came with a lyric sheet and had 9 songs. How many songs did Janet buy total?\nSolve step by step. End with Answer: <number>.",
+      "expected": "72",
+      "predicted": 6.0,
+      "correct": false,
+      "text": "First find the total number of songs in the album: 6, 2, 4, 5, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6"
+    },
+    {
+      "index": 85,
+      "prompt": "Jerry made 14 dollars mowing lawns and 31 dollars weed eating. If he only spent 5 dollar a week, how long would the money last him?\nSolve step by step. End with Answer: <number>.",
+      "expected": "9",
+      "predicted": 444.0,
+      "correct": false,
+      "text": "First find the total number of dollars the dollars we need: 14 dollars * 5 44 dollars/week = 444 dollars Then add the number of dollars the dollars we need to find the total number of dollars: 444 dollars + 444 dollars = 444 dollars Answer: 444"
+    },
+    {
+      "index": 86,
+      "prompt": "Adam had 33 books. If he sold 11 of them and used the money he earned to buy 23 new books, how many books would Adam have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "45",
+      "predicted": 36.0,
+      "correct": false,
+      "text": "The total cost of 11 books and 11 books is 11 + 11 = 24. The total cost of 11 books and 11 books is 23 + 11 = 36. Answer: 36"
+    },
+    {
+      "index": 87,
+      "prompt": "Kaleb was collecting cans for recycling. On Saturday he filled 5 bags up and on Sunday he filled 5 more bags. If each bag had 4 cans in it, how many cans did he pick up total?\nSolve step by step. End with Answer: <number>.",
+      "expected": "40",
+      "predicted": 30.0,
+      "correct": false,
+      "text": "On Saturday, he fill 5+5=15 bags. On Sunday, he fill 5+15=20 bags. On Sunday, he fill 5+20=30 bags. Answer: 30"
+    },
+    {
+      "index": 88,
+      "prompt": "Nancy was organizing her book case making sure each of the shelves had exactly 6 books on it. If she had 2 shelves of mystery books and 6 shelves of picture books, how many books did she have total?\nSolve step by step. End with Answer: <number>.",
+      "expected": "48",
+      "predicted": 6.0,
+      "correct": false,
+      "text": "Nancy had 2 shelves of mystery books and 6 shelves ofJohn, so she had 2 shelves of mystery books + 6 shelves ofJohn = 6 shelves ofJohn. Answer: 6"
+    },
+    {
+      "index": 89,
+      "prompt": "Paul had saved up 3 dollars. If he received another 7 dollars for his allowance, how many 5 dollar toys could he buy?\nSolve step by step. End with Answer: <number>.",
+      "expected": "2",
+      "predicted": 3.0,
+      "correct": false,
+      "text": "Paul had 7 dollars - 7 dollars - 3 dollars - 3 dollars - 3 dollars - 3 dollars - 3 dollars - 3 dollars - 3 dollars - 3 dollars - 3 dollars - 3 dollars - 3 dollars - 3 dollars - 3 dollars - 3 dollars - 3 dollars - 3 dollars - 3 dollars - 3 dollars - 3 dollars - 3 dollars - 3 dollars - 3 dollars - 3 dollars - 3 dollars - 3 dollars - 3 dollars - 3 dollars - 3 dollars - 3 dollars - 3 dollars - 3 dollars - 3 dollars - 3 dollars - 3 dollars - 3 dollars - 3 dollars - 3 dollars - 3 dollars - 3 dollars - 3 dollars"
+    },
+    {
+      "index": 90,
+      "prompt": "Wendy was playing a video game and had 43 lives. In a hard part of the game she lost 8 lives. If she got 39 more lives in the next level, how many lives would she have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "74",
+      "predicted": 49.0,
+      "correct": false,
+      "text": "Wendy lost 39 more lives than she lost, so she had 39+39 = 81 lives. She had 81-81 = 49 lives in the next level. Answer: 49"
+    },
+    {
+      "index": 91,
+      "prompt": "Katie had 85 files on her computer. She deleted 40 of them and put the rest into folders with 5 files in each one. How many folders did Katie end up with?\nSolve step by step. End with Answer: <number>.",
+      "expected": "9",
+      "predicted": 82.0,
+      "correct": false,
+      "text": "Katie had 85-40 = 352 bags of them. She had 352/5 = 82 bags of them. Answer: 82"
+    },
+    {
+      "index": 92,
+      "prompt": "Will was working as a sacker at a grocery store where he made 8 dollars an hour. On Monday he worked 8 hours and on Tuesday he worked 2 hours. How much money did Will make in those two days?\nSolve step by step. End with Answer: <number>.",
+      "expected": "80",
+      "predicted": 28.0,
+      "correct": false,
+      "text": "On Monday, he worked 8 * 8 = 64 dollars. On Tuesday, he worked 8 * 2 = 16 dollars. On Tuesday, he worked 2 * 8 = 16 dollars. On Tuesday, he worked 16 + 16 = 28 dollars. Answer: 28"
+    },
+    {
+      "index": 93,
+      "prompt": "For the school bake sale Carol made 19 cupcakes. If she sold 6 of them and then made 27 more, how many cupcakes would she have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "40",
+      "predicted": 49.0,
+      "correct": false,
+      "text": "For the school bake sale, she made 27 + 27 = 59 cupcakes. For the school bake sale, she made 27 + 59 = 119 cupcakes. For the school bake sale, she made a total of 27 + 119 = 49 cupcakes. Answer: 49"
+    },
+    {
+      "index": 94,
+      "prompt": "A trivia team had 14 members total, but during a game 7 members didn't show up. If each member that did show up scored 5 points, how many points were scored total?\nSolve step by step. End with Answer: <number>.",
+      "expected": "35",
+      "predicted": 20.0,
+      "correct": false,
+      "text": "The team had 14 members - 7 members = 5 members. The team had 14 members - 5 members = 5 members. The team had 14 members + 5 members = 20 points. Answer: 20"
+    },
+    {
+      "index": 95,
+      "prompt": "A trivia team had 5 members total, but during a game 2 members didn't show up. If each member that did show up scored 6 points, how many points were scored total?\nSolve step by step. End with Answer: <number>.",
+      "expected": "18",
+      "predicted": 15.0,
+      "correct": false,
+      "text": "The team had 5 members + 2 members = 10 members. The team had 5 members + 10 members = 15 members. The team had 5 members + 10 members = 15 members. Answer: 15"
+    },
+    {
+      "index": 96,
+      "prompt": "Oliver is at the library helping put away books. There are 46 book to put away total but a librarian takes 10 of them and leaves Oliver with the rest. If he can fit 4 books on a shelf, how many shelves will he need?\nSolve step by step. End with Answer: <number>.",
+      "expected": "9",
+      "predicted": 42.0,
+      "correct": false,
+      "text": "Oliver will need 46 books - 4 books = 42 shelves of books. So, he will need 42 shelves - 4 books = 42 shelves of books. Answer: 42"
+    },
+    {
+      "index": 97,
+      "prompt": "Luke was putting his spare change into piles. He had 5 piles of quarters and 5 piles of dimes. If each pile had 3 coins in it, how many coins did he have total?\nSolve step by step. End with Answer: <number>.",
+      "expected": "30",
+      "predicted": 30.0,
+      "correct": true,
+      "text": "L ft had 5 x 3 = 15 coins. He had 5 x 3 = 15 coins. Therefore, he had 15 + 15 = 30 coins. Answer: 30"
+    },
+    {
+      "index": 98,
+      "prompt": "Gwen and her friends were recycling paper for their class. For every 3 pounds they recycled they earned one point. If Gwen recycled 5 pounds and her friends recycled 13 pounds, how many points did they earn?\nSolve step by step. End with Answer: <number>.",
+      "expected": "6",
+      "predicted": 50.0,
+      "correct": false,
+      "text": "Gwen and her friends earned 13 x 3 = 39 pounds. Gwen and her friends earned 13 x 3 = 39 pounds. Therefore, Gwen and her friends earned 13 + 39 = 50 pounds. Answer: 50"
+    },
+    {
+      "index": 99,
+      "prompt": "Haley's favorite band was holding a concert where tickets were 4 dollars each. Haley bought 3 tickets for herself and her friends and 5 extra tickets in case anyone else wanted to go. How much did she spend?\nSolve step by step. End with Answer: <number>.",
+      "expected": "32",
+      "predicted": 18.0,
+      "correct": false,
+      "text": "Haley bought 3 tickets for a total of 3 + 5 = 8 tickets. Haley bought 3 + 5 = 8 tickets. Haley bought 8 + 8 = 18 tickets. Answer: 18"
+    },
+    {
+      "index": 100,
+      "prompt": "George had 30 dollars. For his birthday he got 16 more dollars but spent 38 on a new game. How much money does he have now?\nSolve step by step. End with Answer: <number>.",
+      "expected": "8",
+      "predicted": 112.0,
+      "correct": false,
+      "text": "The total amount of dollars he got is 30+38 = 72 dollars. The total amount of dollars he got is 72+38 = 112 dollars. Answer: 112"
+    },
+    {
+      "index": 101,
+      "prompt": "A pet store has 4 bird cages. If each cage has 8 parrots and 2 parakeets in it, how many birds does the pet store have total?\nSolve step by step. End with Answer: <number>.",
+      "expected": "40",
+      "predicted": 60.0,
+      "correct": false,
+      "text": "The total number of birds that the two cages have is 8 + 8 + 2 = 16. The total number of birds that the two cages have is 16 + 8 = 24. The total number of birds that the two cages have is 24 + 16 + 24 = 60. Answer: 60"
+    },
+    {
+      "index": 102,
+      "prompt": "Kaleb bought 14 boxes of chocolate candy and gave 5 to his little brother. If each box has 6 pieces inside it, how many pieces did Kaleb still have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "54",
+      "predicted": 54.0,
+      "correct": true,
+      "text": "Kaleb had 14 * 6 = 72 pieces of chocolate. So, Kaleb had 14 + 72 = 54 pieces of chocolate. Answer: 54"
+    },
+    {
+      "index": 103,
+      "prompt": "Robin uploaded 31 pictures from her phone and 5 from her camera to facebook. If she sorted the pics into 9 different albums with the same amount of pics in each album, how many pictures were in each of the albums?\nSolve step by step. End with Answer: <number>.",
+      "expected": "4",
+      "predicted": 5.0,
+      "correct": false,
+      "text": "The number of pics in the pics is 31 + 5 = 38. The number of pics in the pics is 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 + 5 +"
+    },
+    {
+      "index": 104,
+      "prompt": "Mike made 69 dollars mowing lawns over the summer. If he spent 24 dollars buying new mower blades, how many 5 dollar games could he buy with the money he had left?\nSolve step by step. End with Answer: <number>.",
+      "expected": "9",
+      "predicted": 9.0,
+      "correct": true,
+      "text": "Mike spent 69 dollars mowing lawns over the summer, so he spent 24-24 = 9 dollars mowing the time he spent buying new mshs. Answer: 9"
+    },
+    {
+      "index": 105,
+      "prompt": "Maria bought 2 new chairs and 2 new tables for her house. If she spent 8 minutes on each piece furniture putting it together, how many minutes did it take her to finish?\nSolve step by step. End with Answer: <number>.",
+      "expected": "32",
+      "predicted": 240.0,
+      "correct": false,
+      "text": "M 198 spent 8 + 8 + 8 = 240 minutes on each piece. So, she spent 240/2 = 240 minutes on each piece. Answer: 240"
+    },
+    {
+      "index": 106,
+      "prompt": "While on vacation, Rachel took 6 pictures at the zoo and 9 at the museum. If she later deleted 11 of the pictures, how many pictures from her vacation did she still have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "4",
+      "predicted": 5.0,
+      "correct": false,
+      "text": "Rachel took 6 + 9 + 9 = 22 on vacation. She still has 11 - 6 = 5 on vacation. Answer: 5"
+    },
+    {
+      "index": 107,
+      "prompt": "Maria was making baggies of cookies with 8 cookies in each bag. If she had 5 chocolate chip cookies and 19 oatmeal cookies, how many baggies could she make?\nSolve step by step. End with Answer: <number>.",
+      "expected": "3",
+      "predicted": 80.0,
+      "correct": false,
+      "text": "M 198 has 5 * 8 = 40 cookies. So, she could make 5 * 8 = 40 cookies. Therefore, she could make 40 + 40 = 80 cookies. Answer: 80"
+    },
+    {
+      "index": 108,
+      "prompt": "April's discount flowers was having a sale where each flower was 3 dollars. If Zoe bought 8 roses and 2 daisies, how much did she spend?\nSolve step by step. End with Answer: <number>.",
+      "expected": "30",
+      "predicted": 20.0,
+      "correct": false,
+      "text": "The total number of d fties is 8 + 8 + 2 = 16. The total number of d fties is 8 + 2 = 10. The total number of d fties is 8 + 10 = 18. The total number of d fties is 16 + 2 = 20. Answer: 20"
+    },
+    {
+      "index": 109,
+      "prompt": "Bianca was organizing her book case making sure each of the shelves had exactly 8 books on it. If she had 5 shelves of mystery books and 4 shelves of picture books, how many books did she have total?\nSolve step by step. End with Answer: <number>.",
+      "expected": "72",
+      "predicted": 11.0,
+      "correct": false,
+      "text": "Bianna was also working on the book case, so she had 2 + 4 = 6 shelves of mystery books. She had 5 shelves of mystery books and 4 shelves ofJohn, so she had 5 + 6 = 11 books. Answer: 11"
+    },
+    {
+      "index": 110,
+      "prompt": "John was organizing his baseball cards in a binder with 3 on each page. If he had 8 new cards and 16 old cards to put in the binder, how many pages would he use?\nSolve step by step. End with Answer: <number>.",
+      "expected": "8",
+      "predicted": 198.0,
+      "correct": false,
+      "text": "John was also working on the baseball cards in the b 198 b 198 b 198 b 198 b 198 b 198 b 198 b 198 b 198 b 198 b 198 b 198 b 198 b 198 b 198 b 198 b 198 b 198 b 198 b 198 b 198 b 198 b 198 b 198 b 198 b 198 b 198 b 198 b 198 b 198 b 198 b 198 b 198 b 198 b 198 b 198 b 198 b 198 b 198 b 198 b 198 b 198 b 198 b 198 b 198 b 198 b 198 b 198 b 198 b 198 b 198 b 198 b 198 b 198 b 198 b 198 b 198 b 198 b"
+    },
+    {
+      "index": 111,
+      "prompt": "Isabel baked 3 brownies, but needed 5 total for her party. If she used 5 cups of flour on each one, how much cups of flour does she still need?\nSolve step by step. End with Answer: <number>.",
+      "expected": "10",
+      "predicted": 1.0,
+      "correct": false,
+      "text": "The total number of cups of flour on each one is 3 + 5 = 8. The total number of cups of flour on each one is 8 / 5 = 2. The total number of cups of flour on each one is 2 / 5 = 1. The total number of cups of flour on each one is 2 / 5 = 1. The total number of cups of flour on each one is 1 / 5 = 1. Answer: 1"
+    },
+    {
+      "index": 112,
+      "prompt": "For the school bake sale Maria made 19 cupcakes. If she sold 5 of them and then made 10 more, how many cupcakes would she have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "24",
+      "predicted": 47.0,
+      "correct": false,
+      "text": "For the school bake sale 41 cupcakes, she made 19 + 10 = 29 cupcakes. For the school bake sale 41 cupcakes, she made 10 + 29 = 39 cupcakes. For the school bake sale 41 cupcakes, she made 10 + 39 = 47 cupcakes. Answer: 47"
+    },
+    {
+      "index": 113,
+      "prompt": "Tom bought 40 tickets at the state fair. He spent 28 tickets at the 'dunk a clown' booth and decided to use the rest on rides. If each ride cost 4 tickets, how many rides could he go on?\nSolve step by step. End with Answer: <number>.",
+      "expected": "3",
+      "predicted": 6.0,
+      "correct": false,
+      "text": "The cost of the tickets was 40*4=$60. The cost of the rest was 40-28=$20. The cost of the rest was 20-4=$6. Answer: 6"
+    },
+    {
+      "index": 114,
+      "prompt": "In fourth grade there were 31 students at the start of the year. During the year 5 students left and 11 new students came to school. How many students were in fourth grade at the end?\nSolve step by step. End with Answer: <number>.",
+      "expected": "37",
+      "predicted": 11.0,
+      "correct": false,
+      "text": "In fourth grade, 5 students left and 11 students left, so 11 students left and 11 students left. 11 students left, so 11 students left and 11 students left, so 11 students left and 11 students left, so 11 students left and 11 students left. Answer: 11"
+    },
+    {
+      "index": 115,
+      "prompt": "While shopping, Maria bought 35 green towels and 21 white towels. If she gave her mother 34 of them, how many towels did Maria end up with?\nSolve step by step. End with Answer: <number>.",
+      "expected": "22",
+      "predicted": 1.0,
+      "correct": false,
+      "text": "The total number of towels is 35 + 34 = 67. So, she had 35 - 67 = 1. Answer: 1"
+    },
+    {
+      "index": 116,
+      "prompt": "While playing a trivia game, Adam answered 8 questions correct in the first half and 2 questions correct in the second half. If each question was worth 8 points, what was his final score?\nSolve step by step. End with Answer: <number>.",
+      "expected": "80",
+      "predicted": 32.0,
+      "correct": false,
+      "text": "The first half is 8 x 2 = 16 points. The second half is 2 x 2 = 4 points. The third half is 2 x 2 = 4 points. The third half is 4 x 2 = 8 points. The third half is 8 x 2 = 16 points. The third half is 16 x 2 = 32 points. Answer: 32"
+    },
+    {
+      "index": 117,
+      "prompt": "Paul was collecting cans for recycling. On Saturday he filled 6 bags up and on Sunday he filled 3 more bags. If each bag had 8 cans in it, how many cans did he pick up total?\nSolve step by step. End with Answer: <number>.",
+      "expected": "72",
+      "predicted": 10.0,
+      "correct": false,
+      "text": "On Saturday he fill 3+3=7 bags. On Sunday he fill 7*7=39 cans. On Sunday he fill 3+7=10 cans. Answer: 10"
+    },
+    {
+      "index": 118,
+      "prompt": "Bianca and her friends were recycling paper for their class. For every 3 pounds they recycled they earned one point. If Bianca recycled 24 pounds and her friends recycled 3 pounds, how many points did they earn?\nSolve step by step. End with Answer: <number>.",
+      "expected": "9",
+      "predicted": 16.0,
+      "correct": false,
+      "text": "Bianca and her friends earned 24 / 3 = 8 pounds. So, Bianna and her friends earned 8 + 8 = 16 pounds. Answer: 16"
+    },
+    {
+      "index": 119,
+      "prompt": "A group of 3 friends went into a restaurant. The chef already had 8 chicken wings cooked but cooked 10 more for the group. If they each got the same amount how many would each person get?\nSolve step by step. End with Answer: <number>.",
+      "expected": "6",
+      "predicted": 26.0,
+      "correct": false,
+      "text": "The group had 8 + 8 = 16 34 people. The group had 16 + 10 = 26 people. The group had 16 + 10 = 26 people. Answer: 26"
+    },
+    {
+      "index": 120,
+      "prompt": "John had 33 socks. If he threw away 19 old ones that didn't fit and bought 13 new ones, how many socks would he have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "27",
+      "predicted": 13.0,
+      "correct": false,
+      "text": "He had 33 socks and bought 13 new socks so that's 33*13 = 30 socks The number of socks that could be bought is 13-13 = 2 socks The number of socks that could be bought is 13-2 = 13 socks Answer: 13"
+    },
+    {
+      "index": 121,
+      "prompt": "There school's baseball team had 2 new players and 6 returning players. If the coach put them into groups with 4 players in each group, how many groups would there be?\nSolve step by step. End with Answer: <number>.",
+      "expected": "2",
+      "predicted": 32.0,
+      "correct": false,
+      "text": "There are 2 + 6 = 8 groups in the baseball team. There are 8 x 2 = 16 groups in the baseball team. There are 6 x 4 = 24 groups in the baseball team. There are 8 x 4 = 32 groups in the baseball team. Answer: 32"
+    },
+    {
+      "index": 122,
+      "prompt": "A painter needed to paint 6 rooms in a building. Each room takes 5 hours to paint. If he already painted 2 rooms, how much longer will he take to paint the rest?\nSolve step by step. End with Answer: <number>.",
+      "expected": "20",
+      "predicted": 60.0,
+      "correct": false,
+      "text": "The total number of room and room is 6 * 5 = 30. The total number of room and room is 6 * 5 = 30. The total number of room and room is 30 + 30 = 60. Answer: 60"
+    },
+    {
+      "index": 123,
+      "prompt": "A waiter had 22 customers in his section. If 14 of them left and the rest of his tables had 4 people at each table, how many tables did he have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "2",
+      "predicted": 16.0,
+      "correct": false,
+      "text": "The total number of tables had 14 + 14 = 30 tables. The number of tables had 4 people at each table, so the total number of tables had 4 * 4 = 16 tables. The number of tables had 4 people at each table, so the total number of tables had 4 * 4 = 16 tables. Answer: 16"
+    },
+    {
+      "index": 124,
+      "prompt": "Roger had 120 pieces of clothing to wash. He put 48 of them in one load, but decided to split the rest into 9 equal loads. How many pieces of clothing could go in each of the small loads?\nSolve step by step. End with Answer: <number>.",
+      "expected": "8",
+      "predicted": 45.0,
+      "correct": false,
+      "text": "The total number of pieces of clothes was 120 pieces / 9 equalkm = 45 pieces. The total number of pieces of clothes was 45 pieces / 9 equalkm = 45 pieces. Answer: 45"
+    },
+    {
+      "index": 125,
+      "prompt": "In fourth grade there were 10 students at the start of the year. During the year 4 students left and 42 new students came to school. How many students were in fourth grade at the end?\nSolve step by step. End with Answer: <number>.",
+      "expected": "48",
+      "predicted": 42.0,
+      "correct": false,
+      "text": "In fourth grade, 4 students left and 42 new students came to school. So in fourth grade, 42 new students and 42 new students came to school. Answer: 42"
+    },
+    {
+      "index": 126,
+      "prompt": "Roger is at the library helping put away books. There are 14 book to put away total but a librarian takes 2 of them and leaves Roger with the rest. If he can fit 3 books on a shelf, how many shelves will he need?\nSolve step by step. End with Answer: <number>.",
+      "expected": "4",
+      "predicted": 2.0,
+      "correct": false,
+      "text": "Roger will need 14 books - 2 of them - 2 of them - 2 of them - 2 of them - 2 of them - 2 of them - 2 of them - 2 of them - 2 of them - 2 of them - 2 of them - 2 of them - 2 of them - 2 of them - 2 of them - 2 of them - 2 of them - 2 of them - 2 of them - 2 of them - 2 of them - 2 of them - 2 of them - 2 of them - 2 of them - 2 of them - 2 of them - 2 of them - 2 of them - 2 of them -"
+    },
+    {
+      "index": 127,
+      "prompt": "Bianca picked 39 tulips and 49 roses to make flower bouquets. If she only used 81 of the flowers though, how many extra flowers did Bianca pick?\nSolve step by step. End with Answer: <number>.",
+      "expected": "7",
+      "predicted": 429.0,
+      "correct": false,
+      "text": "First find the total number of flowers Bianna picked: 39 tulips * 81 = 429 tulips Then add the number of flowers Bianna picked to find the total number of flowers: 39 tulips * 81 = 429 tulips Answer: 429"
+    },
+    {
+      "index": 128,
+      "prompt": "Emily bought 4 new chairs and 2 new tables for her house. If she spent 8 minutes on each piece furniture putting it together, how many minutes did it take her to finish?\nSolve step by step. End with Answer: <number>.",
+      "expected": "48",
+      "predicted": 56.0,
+      "correct": false,
+      "text": "Emily spent 8 + 8 = 16 minutes on each piece. She spent 8 + 8 + 16 + 8 = 56 minutes on each piece. Answer: 56"
+    },
+    {
+      "index": 129,
+      "prompt": "A pet store has 6 bird cages. If each cage has 2 parrots and 7 parakeets in it, how many birds does the pet store have total?\nSolve step by step. End with Answer: <number>.",
+      "expected": "54",
+      "predicted": 14.0,
+      "correct": false,
+      "text": "The number of birds that each cage has is 6 / 2 = 3 birds. The number of birds that each cage has is 3 * 3 = 9 birds. The number of birds that each cage has is 7 * 2 = 14 birds. Answer: 14"
+    },
+    {
+      "index": 130,
+      "prompt": "Dave had to wash 9 short sleeve shirts and 27 long sleeve shirts before school. If he had only washed 20 of them by the time school started, how many did he not wash?\nSolve step by step. End with Answer: <number>.",
+      "expected": "16",
+      "predicted": 47.0,
+      "correct": false,
+      "text": "Dave had to79 3 x 20 = 60 pounds of shirts. He washed 20 + 27 = 47 pounds of shirts. Answer: 47"
+    },
+    {
+      "index": 131,
+      "prompt": "While on vacation, Haley took 50 pictures at the zoo and 8 at the museum. If she later deleted 38 of the pictures, how many pictures from her vacation did she still have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "20",
+      "predicted": 18.0,
+      "correct": false,
+      "text": "Haley took 50 + 8 = 56 on vacation. She had 56 - 38 = 18 on vacation. Answer: 18"
+    },
+    {
+      "index": 132,
+      "prompt": "A florist had 5 roses. If she sold 3 of them and then later picked 34 more, how many roses would she have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "36",
+      "predicted": 56.0,
+      "correct": false,
+      "text": "The florist had 34+34 = 66 roses. The florist had 66-6 = 56 roses. Answer: 56"
+    },
+    {
+      "index": 133,
+      "prompt": "For a birthday party Cody bought 4 regular sodas and 44 diet sodas. If his fridge would only hold 6 on each shelf, how many shelves would he fill up?\nSolve step by step. End with Answer: <number>.",
+      "expected": "8",
+      "predicted": 6.0,
+      "correct": false,
+      "text": "For the two shelves, he would have 44/4 = 12.5 hours of the party. For the 44-mile party Cody bought 4+2 = 6.5 hours of the party. Answer: 6"
+    },
+    {
+      "index": 134,
+      "prompt": "The schools debate team had 26 boys and 46 girls on it. If they were split into groups of 9 how many groups could they make?\nSolve step by step. End with Answer: <number>.",
+      "expected": "8",
+      "predicted": 138.0,
+      "correct": false,
+      "text": "The school had 26 boys + 46 girls = 98 groups. The school had 46 girls + 98 girls = 138 groups. Answer: 138"
+    },
+    {
+      "index": 135,
+      "prompt": "The school cafeteria ordered 6 red apples and 15 green apples for students lunches. But, if only 5 students wanted fruit, how many extra did the cafeteria end up with?\nSolve step by step. End with Answer: <number>.",
+      "expected": "16",
+      "predicted": 45.0,
+      "correct": false,
+      "text": "The school 14+15 = 27 apples were added to the school's red apples. The school's red apples were 15+15 = 30 apples. The school's red apples were 15+30 = 45 apples. Answer: 45"
+    },
+    {
+      "index": 136,
+      "prompt": "At a company picnic 9 managers and 15 employees decided to start a game of volleyball. If they split into 8 teams how many people would be on each team?\nSolve step by step. End with Answer: <number>.",
+      "expected": "3",
+      "predicted": 88.0,
+      "correct": false,
+      "text": "There are 8 * 8 = 64 employees in total. There are 8 * 8 = 64 employees in total. There are 64 + 15 = 88 people on each team. Answer: 88"
+    },
+    {
+      "index": 137,
+      "prompt": "A book store had 4 books in the bargin bin. If they sold 3 books, but then put 10 more in the bin, how many books would be in the bin?\nSolve step by step. End with Answer: <number>.",
+      "expected": "11",
+      "predicted": 23.0,
+      "correct": false,
+      "text": "The books sold 3 + 10 = 13 books. The books sold 13 + 10 = 23 books. Answer: 23"
+    },
+    {
+      "index": 138,
+      "prompt": "Mike made 42 dollars mowing lawns over the summer. If he spent 10 dollars buying new mower blades, how many 8 dollar games could he buy with the money he had left?\nSolve step by step. End with Answer: <number>.",
+      "expected": "4",
+      "predicted": 10.0,
+      "correct": false,
+      "text": "Mike spent 10+10=20 dollars mowing the lawns. He spent 20-20=10 dollars mowing the mowing. Answer: 10"
+    },
+    {
+      "index": 139,
+      "prompt": "A chef needs to cook 13 potatoes. He has already cooked 5. If each potato takes 6 minutes to cook, how long will it take him to cook the rest?\nSolve step by step. End with Answer: <number>.",
+      "expected": "48",
+      "predicted": 7.0,
+      "correct": false,
+      "text": "The chef needs to cook 13/6 = 3/4 of the water to cook the rest. So, it will take him 13/4 = 7 minutes to cook the rest. Answer: 7"
+    },
+    {
+      "index": 140,
+      "prompt": "Paige had 43 math problems and 12 science problems for homework. If she finished 44 of the problems at school, how many problems did she have to do for homework?\nSolve step by step. End with Answer: <number>.",
+      "expected": "11",
+      "predicted": 44.0,
+      "correct": false,
+      "text": "Paige had 43 - 12 = 33 problems for 44 of the problems she had to do for 44 of the problems she had to do for 44 of the problems she had to do for 44 of the problems she had to do for 44 of the problems she had to do for 44 of the problems she had to do for 44 of the problems she had to do for 44 of the problems she had to do for 44 of the problems she had to do for 44 of the problems she had to do for 44 of the problems she had to do for 44 of the problems she had to do for 44 of the problems she had to do"
+    },
+    {
+      "index": 141,
+      "prompt": "April's discount flowers was having a sale where each flower was 8 dollars. If Vanessa bought 3 roses and 3 daisies, how much did she spend?\nSolve step by step. End with Answer: <number>.",
+      "expected": "48",
+      "predicted": 12.0,
+      "correct": false,
+      "text": "The total number of d fties is 3 + 3 + 3 = 9 dollars. The total number of d fties is 3 + 9 = 12 dollars. Answer: 12"
+    },
+    {
+      "index": 142,
+      "prompt": "Olivia uploaded 5 pictures from her phone and 35 from her camera to facebook. If she sorted the pics into 8 different albums with the same amount of pics in each album, how many pictures were in each of the albums?\nSolve step by step. End with Answer: <number>.",
+      "expected": "5",
+      "predicted": 143.0,
+      "correct": false,
+      "text": "Olivia's total number of pics is 5 + 35 + 35 = 83. The total number of pics in each album is 83 + 83 = 143. Answer: 143"
+    },
+    {
+      "index": 143,
+      "prompt": "Robin was making baggies of cookies with 6 cookies in each bag. If she had 23 chocolate chip cookies and 25 oatmeal cookies, how many baggies could she make?\nSolve step by step. End with Answer: <number>.",
+      "expected": "8",
+      "predicted": 133.0,
+      "correct": false,
+      "text": "Robin was making 6 * 6 = 36 cookies. She was making 25 - 6 = 21 cookies. She was making 21 * 6 = 126 cookies. She was making 126 - 21 = 133 bags of cookies. Answer: 133"
+    },
+    {
+      "index": 144,
+      "prompt": "Cody had 45 dollars. For his birthday he got 9 more dollars but spent 19 on a new game. How much money does he have now?\nSolve step by step. End with Answer: <number>.",
+      "expected": "35",
+      "predicted": 33.0,
+      "correct": false,
+      "text": "Cody had 45+9 = 61 dollars. He had 45-19 = 33 dollars after his birthday. Answer: 33"
+    },
+    {
+      "index": 145,
+      "prompt": "Wendy uploaded 22 pictures from her phone and 2 from her camera to facebook. If she sorted the pics into 4 different albums with the same amount of pics in each album, how many pictures were in each of the albums?\nSolve step by step. End with Answer: <number>.",
+      "expected": "6",
+      "predicted": 74.0,
+      "correct": false,
+      "text": "The total number of pics in the pics is 22 + 2 = 26. The total number of pics in each album is 22 + 2 = 26. The total number of pics in each album is 26 + 26 + 26 = 74. Answer: 74"
+    },
+    {
+      "index": 146,
+      "prompt": "For Halloween Katie and her sister combined the candy they received. Katie had 8 pieces of candy while her sister had 23. If they ate 8 pieces the first night, how many pieces do they have left?\nSolve step by step. End with Answer: <number>.",
+      "expected": "23",
+      "predicted": 6.0,
+      "correct": false,
+      "text": "The second night, they ate 8 pieces of candy, so they ate 8 - 8 = 2 pieces of candy. The second night, they ate 8 pieces, so they ate 8 - 2 = 6 pieces of candy. Answer: 6"
+    },
+    {
+      "index": 147,
+      "prompt": "A pet store had 88 puppies. In one day they sold 34 of them and put the rest into cages with 6 in each cage. How many cages did they use?\nSolve step by step. End with Answer: <number>.",
+      "expected": "9",
+      "predicted": 1.0,
+      "correct": false,
+      "text": "The number of cages they sold is 88 / 6 = 16. The number of cages they sold is 16 / 6 = 4. The number of cages they sold is 16 / 6 = 4. The number of cages they sold is 4 / 6 = 1. Answer: 1"
+    },
+    {
+      "index": 148,
+      "prompt": "Jerry was helping the cafeteria workers pick up lunch trays, but he could only carry 8 trays at a time. If he had to pick up 9 trays from one table and 7 trays from another, how many trips will he make?\nSolve step by step. End with Answer: <number>.",
+      "expected": "2",
+      "predicted": 21.0,
+      "correct": false,
+      "text": "First find the total number of trays in the first table: 8 trays * 9 trays = 9 trays Then add the number of trays he has to find the total number of trays: 9 trays + 7 trays = 21 trays Answer: 21"
+    },
+    {
+      "index": 149,
+      "prompt": "Faye was playing a video game where she scores 7 points for each treasure she finds. If she found 2 treasures on the first level and 6 on the second, what would her score be?\nSolve step by step. End with Answer: <number>.",
+      "expected": "56",
+      "predicted": 14.0,
+      "correct": false,
+      "text": "Faye was playing a video game where she scores 7 * 7 = 49 points for each of the 2 * 7 = 14 points. She was playing a video game where she scores 7 * 7 = 49 points for each of the 2 * 7 = 14 points. She was playing a video game where she scores 14 - 14 = 2 * 7 = 21 points for each of the 2 * 7 = 14 points. Answer: 14"
+    },
+    {
+      "index": 150,
+      "prompt": "Megan picked 19 carrots from her garden. If she threw out 4 of them and then picked 46 more the next day, how many carrots would she have total?\nSolve step by step. End with Answer: <number>.",
+      "expected": "61",
+      "predicted": 16.0,
+      "correct": false,
+      "text": "She has 19 carrots + 46 carrots = 144 carrots. She has 144 carrots / 4 of them = 16 carrots. Answer: 16"
+    },
+    {
+      "index": 151,
+      "prompt": "Wendy had 82 files on her computer. She deleted 37 of them and put the rest into folders with 5 files in each one. How many folders did Wendy end up with?\nSolve step by step. End with Answer: <number>.",
+      "expected": "9",
+      "predicted": 28.0,
+      "correct": false,
+      "text": "Wendy had 82/5 = 240-37 = 72-20 = 52 of them were left with 52-20 = 28. Answer: 28"
+    },
+    {
+      "index": 152,
+      "prompt": "There school's baseball team had 12 new players and 44 returning players. If the coach put them into groups with 8 players in each group, how many groups would there be?\nSolve step by step. End with Answer: <number>.",
+      "expected": "7",
+      "predicted": 360.0,
+      "correct": false,
+      "text": "There are 12 x 8 = 96 groups in the baseball team. There are 48 x 8 = 240 groups in the baseball team. There are 48 x 8 = 360 groups in the baseball team. Answer: 360"
+    },
+    {
+      "index": 153,
+      "prompt": "Will made 104 dollars mowing lawns over the summer. If he spent 41 dollars buying new mower blades, how many 9 dollar games could he buy with the money he had left?\nSolve step by step. End with Answer: <number>.",
+      "expected": "7",
+      "predicted": 100.0,
+      "correct": false,
+      "text": "The total number of dollars he spent on the lawns is 104+104=240 dollars. The total number of dollars he spent on the new mfowing is 240-240=100 dollars. Answer: 100"
+    },
+    {
+      "index": 154,
+      "prompt": "Nancy picked 12 carrots from her garden. If she threw out 2 of them and then picked 21 more the next day, how many carrots would she have total?\nSolve step by step. End with Answer: <number>.",
+      "expected": "31",
+      "predicted": 35.0,
+      "correct": false,
+      "text": "Nancy has 12 + 21 = 35 carrots. She has 12 + 21 = 35 carrots. Answer: 35"
+    },
+    {
+      "index": 155,
+      "prompt": "Roger had 16 dollars. For his birthday he got 28 more dollars but spent 25 on a new game. How much money does he have now?\nSolve step by step. End with Answer: <number>.",
+      "expected": "19",
+      "predicted": 10.0,
+      "correct": false,
+      "text": "Roger had 28+25=56 dollars. He got 56-25=36 dollars. He has 36-36=10 dollars left. Answer: 10"
+    },
+    {
+      "index": 156,
+      "prompt": "Sam was collecting cans for recycling. On Saturday he filled 3 bags up and on Sunday he filled 4 more bags. If each bag had 9 cans in it, how many cans did he pick up total?\nSolve step by step. End with Answer: <number>.",
+      "expected": "63",
+      "predicted": 30.0,
+      "correct": false,
+      "text": "Sam was 43-3=39. 39-9=30. Answer: 30"
+    },
+    {
+      "index": 157,
+      "prompt": "A worksheet had 4 problems on it. If a teacher had 16 worksheets to grade and had already graded 8 of them, how many more problems does she have to grade?\nSolve step by step. End with Answer: <number>.",
+      "expected": "32",
+      "predicted": 40.0,
+      "correct": false,
+      "text": "The teacher had 16 + 8 = 24 problems. The teacher had 24 + 8 = 32 problems. The teacher had 32 + 8 = 40 problems. Answer: 40"
+    },
+    {
+      "index": 158,
+      "prompt": "Paige was unboxing some of her old winter clothes. She found 6 boxes of clothing and inside each box there were 5 scarves and 5 mittens. How many pieces of winter clothing did Paige have total?\nSolve step by step. End with Answer: <number>.",
+      "expected": "60",
+      "predicted": 72.0,
+      "correct": false,
+      "text": "Paige was un 198-5 = 72 pieces of paige. She was un 198-5 = 72 pieces of paige. Answer: 72"
+    },
+    {
+      "index": 159,
+      "prompt": "A chef needs to cook 12 potatoes. He has already cooked 6. If each potato takes 6 minutes to cook, how long will it take him to cook the rest?\nSolve step by step. End with Answer: <number>.",
+      "expected": "36",
+      "predicted": 12.0,
+      "correct": false,
+      "text": "The chef needs to cook 12/6 = 3/4 of the water to cook 12/4 = 3/4 of the water to cook 12/4 = 3/4 of the water to cook 12/4 = 3/4 of the water to cook 12/4 = 3/4 of the water to cook 12/4 = 3/4 of the water to cook 12/4 = 3/4 of the water to cook 12/4 = 3/4 of the water to cook 12/4 = 3/4 of the water to cook 12/4 = 3/4 of the water to cook 12/"
+    },
+    {
+      "index": 160,
+      "prompt": "Luke was selling his old games. He started out with 57 but sold 39 of them. He packed the rest up putting 2 games into each box. How many boxes did he have to use?\nSolve step by step. End with Answer: <number>.",
+      "expected": "9",
+      "predicted": 11.0,
+      "correct": false,
+      "text": "L ft got 39 - 39 = 53 of them were left to be sold. So, he had 53 - 39 = 11 boxes left. Answer: 11"
+    },
+    {
+      "index": 161,
+      "prompt": "April's discount flowers was having a sale where each flower was 3 dollars. If Emily bought 2 roses and 2 daisies, how much did she spend?\nSolve step by step. End with Answer: <number>.",
+      "expected": "12",
+      "predicted": 8.0,
+      "correct": false,
+      "text": "The total number of d fties is 2 + 2 = 4. The total number of d fties is 2 + 2 = 4. The total number of d fties is 4 + 4 = 8. The total number of d fties is 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 +"
+    },
+    {
+      "index": 162,
+      "prompt": "A pet store had 13 puppies. In one day they sold 7 of them and put the rest into cages with 2 in each cage. How many cages did they use?\nSolve step by step. End with Answer: <number>.",
+      "expected": "3",
+      "predicted": 56.0,
+      "correct": false,
+      "text": "The number of cages they sold is 13 * 2 = 26 cages. The number of cages they sold is 13 * 2 = 26 cages. The number of cages they sold is 26 * 2 = 56 cages. Answer: 56"
+    },
+    {
+      "index": 163,
+      "prompt": "Faye and her mom were picking carrots from their garden. Faye picked 23 and her mother picked 5. If only 12 of the carrots were good, how many bad carrots did they have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "16",
+      "predicted": 21.0,
+      "correct": false,
+      "text": "Faye picked 23 + 5 = 26. Since they were picking carrots, they had 26 - 5 = 21. Answer: 21"
+    },
+    {
+      "index": 164,
+      "prompt": "Isabel picked 66 flowers for her friend\u2019s wedding. She was making bouquets with 8 flowers in each one. If 10 of the flowers wilted before the wedding, how many bouquets could she still make?\nSolve step by step. End with Answer: <number>.",
+      "expected": "7",
+      "predicted": 86.0,
+      "correct": false,
+      "text": "The total number of flowers she could make is 66 + 10 = 76 flowers. The total number of flowers she could make is 76 + 10 = 86 flowers. Answer: 86"
+    },
+    {
+      "index": 165,
+      "prompt": "At the town carnival Oliver rode the ferris wheel 5 times and the bumper cars 4 times. If each ride cost 7 tickets, how many tickets did he use?\nSolve step by step. End with Answer: <number>.",
+      "expected": "63",
+      "predicted": 168.0,
+      "correct": false,
+      "text": "The bumper cars 4 times is 7*2=14 tickets He bumper cars 4 times is 7*4=32 tickets He bumper cars 4 times is 7*4=32 tickets He bumper cars 4 times is 32*4=168 tickets He bumper cars 168*4=168 tickets Answer: 168"
+    },
+    {
+      "index": 166,
+      "prompt": "Wendy bought 4 new chairs and 4 new tables for her house. If she spent 6 minutes on each piece furniture putting it together, how many minutes did it take her to finish?\nSolve step by step. End with Answer: <number>.",
+      "expected": "48",
+      "predicted": 88.0,
+      "correct": false,
+      "text": "Wendy bought 4 + 4 = 8 chairs. She bought 4 + 4 = 8 chairs. She bought 4 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 + 8 = 88 minutes Answer: 88"
+    },
+    {
+      "index": 167,
+      "prompt": "Ned was trying to expand his game collection. He bought 50 games from a friend and bought 27 more at a garage sale. If 74 of the games didn't work, how many good games did he end up with?\nSolve step by step. End with Answer: <number>.",
+      "expected": "3",
+      "predicted": 51.0,
+      "correct": false,
+      "text": "Ned was trying to make 27 more at a penchant, so he bought 27+27 = 51 games. He bought 27 more games than he bought, so he bought 27+27 = 51 games. Answer: 51"
+    },
+    {
+      "index": 168,
+      "prompt": "A pet store had 38 siamese cats and 25 house cats. During a sale they sold 45 cats. How many cats do they have left?\nSolve step by step. End with Answer: <number>.",
+      "expected": "18",
+      "predicted": 6.0,
+      "correct": false,
+      "text": "The number of cats that were left is 38-45 = 4 siames. The number of cats that were left is 4 siames * 25 house cats = 24 siames. The number of cats that were left is 24-24 = 6 siames. Answer: 6"
+    },
+    {
+      "index": 169,
+      "prompt": "Carol was playing a trivia game. In the first round she scored 17 points and in the second round she scored 6 points. In the last round she lost 16 points. How many points did she have at the end of the game?\nSolve step by step. End with Answer: <number>.",
+      "expected": "7",
+      "predicted": 11.0,
+      "correct": false,
+      "text": "First round she scored 17 points - 6 points = 7 points. Then she scored 7 points - 6 points = 3 points. Then she scored 17 points - 6 points = 11 points. Answer: 11"
+    },
+    {
+      "index": 170,
+      "prompt": "Dave bought 12 boxes of chocolate candy and gave 5 to his little brother. If each box has 3 pieces inside it, how many pieces did Dave still have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "21",
+      "predicted": 15.0,
+      "correct": false,
+      "text": "Dave bought 12 * 3 = 36 pieces of chocolate. He gave 5 * 3 = 15 pieces of chocolate to his brother. He gave 5 * 3 = 15 pieces of chocolate. He gave 5 + 15 + 15 + 15 + 15 + 15 + 15 + 15 + 15 + 15 + 15 + 15 + 15 + 15 + 15 + 15 + 15 + 15 + 15 + 15 + 15 + 15 + 15 + 15 + 15 + 15 + 15 + 15 + 15 + 15 + 15 + 15 + 15 + 15 + 15 + 15 + 15 + 15 + 15 + 15 + 15 + 15 + 15 + 15 + 15"
+    },
+    {
+      "index": 171,
+      "prompt": "A waiter at 'The Greasy Spoon' restaurant had 39 customers to wait on. During the lunch rush he added another 12 customers. If 49 of the customers didn't leave him a tip, how many customers did leave a tip?\nSolve step by step. End with Answer: <number>.",
+      "expected": "2",
+      "predicted": 69.0,
+      "correct": false,
+      "text": "The total number of customers who did not leave a69 is 39 + 12 = 57. 57 + 12 = 67 of the customers who did not leave a69, 57 + 12 = 67 of the customers who did not leave a69, 57 + 12 = 67 of the customers who did not leave a69, 57 + 67 + = 69. Answer: 69"
+    },
+    {
+      "index": 172,
+      "prompt": "The cafeteria had 50 apples. For lunch they handed out 5 to students and decided to use the rest to make pies. If each pie takes 5 apples, how many pies could they make?\nSolve step by step. End with Answer: <number>.",
+      "expected": "9",
+      "predicted": 50.0,
+      "correct": false,
+      "text": "The total number of apples they could make is 50+5=50 apples. The total number of pies they could make is 50+5=50 apples. Answer: 50"
+    },
+    {
+      "index": 173,
+      "prompt": "Oliver had 33 dollars in January. By March he had spent 4 dollars. If he got another 32 dollars from his mom, how much money would he have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "61",
+      "predicted": 4.0,
+      "correct": false,
+      "text": "The total amount of money that the two mom and the mom spent is 33 dollars / 4 dollars per person = $4. The total amount of money that the two mom and mom spent is 32 dollars / 4 dollars per person = $4. Answer: 4"
+    },
+    {
+      "index": 174,
+      "prompt": "The school cafeteria had 14 apples. If they used 13 to make lunch for the students and then bought 49 more, how many apples would they have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "50",
+      "predicted": 119.0,
+      "correct": false,
+      "text": "The school used 13 + 49 = 60 apples. The school used 49 + 49 = 119 apples. Answer: 119"
+    },
+    {
+      "index": 175,
+      "prompt": "While playing a trivia game, Frank answered 3 questions correct in the first half and 2 questions correct in the second half. If each question was worth 3 points, what was his final score?\nSolve step by step. End with Answer: <number>.",
+      "expected": "15",
+      "predicted": 16.0,
+      "correct": false,
+      "text": "The first half is 3 x 2 = 6 questions. The second half is 2 x 2 = 4 questions. The third half is 2 x 2 = 4 questions. The third half is 2 x 2 = 4 questions. The third half is 4 x 2 = 8 questions. The third half is 8 x 2 = 16 questions. Answer: 16"
+    },
+    {
+      "index": 176,
+      "prompt": "Zoe was unboxing some of her old winter clothes. She found 8 boxes of clothing and inside each box there were 4 scarves and 6 mittens. How many pieces of winter clothing did Zoe have total?\nSolve step by step. End with Answer: <number>.",
+      "expected": "80",
+      "predicted": 12.0,
+      "correct": false,
+      "text": "Zoe was un 198-8 = 72 pieces of pens. So, Zoe had 72-72 = 12 pieces of pens. Answer: 12"
+    },
+    {
+      "index": 177,
+      "prompt": "Frank and his friend were buying trick decks from the magic shop for 7 dollars each. How much did they spend if Frank bought 3 decks and his friend bought 2 decks?\nSolve step by step. End with Answer: <number>.",
+      "expected": "35",
+      "predicted": 18.0,
+      "correct": false,
+      "text": "Frank and his friend bought 3 decks + 2 decks = 6 decks. So, they spent 6 decks + 6 decks = 18 decks. Answer: 18"
+    },
+    {
+      "index": 178,
+      "prompt": "Sam had to wash 40 short sleeve shirts and 23 long sleeve shirts before school. If he had only washed 29 of them by the time school started, how many did he not wash?\nSolve step by step. End with Answer: <number>.",
+      "expected": "34",
+      "predicted": 9.0,
+      "correct": false,
+      "text": "Sam had to 39 long shoes because 29 - 29 = 9 He washed 29 long shoes because 27 - 29 = 9 He washed 29 long shoes because 29 - 29 = 9 Answer: 9"
+    },
+    {
+      "index": 179,
+      "prompt": "A waiter had 47 customers to wait on. If 41 customers left and he got another 20 customers, how many customers would he have?\nSolve step by step. End with Answer: <number>.",
+      "expected": "26",
+      "predicted": 210.0,
+      "correct": false,
+      "text": "The total number of customers that were left is 47 + 20 = 77. The total number of customers that were left is 77 + 20 = 107. The total number of customers that were left is 107 + 107 = 210. Answer: 210"
+    }
+  ]
+}

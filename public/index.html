@@ -1,132 +1,560 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>LLM Tester</title>
-  <style>
-    body { max-width: 720px; margin: 48px auto; padding: 0 20px; font: 16px/1.6 system-ui, sans-serif; }
-    textarea, button, select { font: inherit; }
-    textarea { box-sizing: border-box; width: 100%; padding: 12px; }
-    button, select { padding: 8px 16px; }
-    button { cursor: pointer; }
-    button:disabled { cursor: default; }
-    .actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
-    #output { min-height: 120px; padding: 16px; background: #f3f4f6; white-space: pre-wrap; overflow-wrap: anywhere; }
-  </style>
-</head>
-<body>
-  <main>
-    <h1>LLM Tester</h1>
-    <p>Load the model, enter a prompt, and generate a response in your browser.</p>
-    <p>GeneralChat 30M is a small experimental model trained from scratch. Its responses can be inaccurate or nonsensical.</p>
-    <p>Choose a model, then click Load model. Only that model downloads; opening this page downloads no weights. Verified files are cached when browser storage is available. Prompts stay on your device.</p>
-
-    <label for="model">Model</label>
-    <select id="model">
-      <option value="generalchat">GeneralChat 30M — about 115 MiB</option>
-    </select>
-    <button id="load" type="button">Load model</button>
-    <p id="status" role="status">Model not loaded.</p>
-
-    <form id="form">
-      <label for="prompt">Prompt</label>
-      <textarea id="prompt" rows="5" required placeholder="Why does ice float in water?"></textarea>
-      <div class="actions">
-        <button id="generate" type="submit" disabled>Generate</button>
-        <button id="stop" type="button" disabled>Stop</button>
-      </div>
-    </form>
-
-    <h2>Response</h2>
-    <div id="output" aria-label="Generated response"></div>
-  </main>
-
-  <script type="module">
-    // Add future model entry points here. Imports and downloads happen only on Load.
-    const models = { generalchat: './llm/generalchat/index.js' };
-
-    const modelSelect = document.querySelector('#model');
-    const loadButton = document.querySelector('#load');
-    const generateButton = document.querySelector('#generate');
-    const stopButton = document.querySelector('#stop');
-    const prompt = document.querySelector('#prompt');
-    const status = document.querySelector('#status');
-    const output = document.querySelector('#output');
-    let model;
-    let controller;
-
-    modelSelect.addEventListener('change', () => {
-      model?.dispose();
-      model = undefined;
-      loadButton.disabled = false;
-      loadButton.textContent = 'Load model';
-      generateButton.disabled = true;
-      output.textContent = '';
-      status.textContent = 'Model not loaded.';
-    });
-
-    loadButton.addEventListener('click', async () => {
-      loadButton.disabled = true;
-      modelSelect.disabled = true;
-      status.textContent = 'Loading model… The first download may take a while.';
-
-      try {
-        const { default: loadModel } = await import(models[modelSelect.value]);
-        model = await loadModel({
-          onProgress({ loaded, total, stage }) {
-            if (stage) status.textContent = stage;
-            else if (total > 0) status.textContent = `Loading model: ${Math.round(loaded / total * 100)}%`;
-          },
-        });
-        status.textContent = 'Model ready. Generation runs on this device.';
-        generateButton.disabled = false;
-        loadButton.textContent = 'Model loaded';
-      } catch (error) {
-        status.textContent = `Could not load the model: ${error.message}`;
-        loadButton.disabled = false;
-      } finally {
-        modelSelect.disabled = false;
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#f6f5f1" />
+    <title>Snowcone · LLM Tester</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --ink: #1d2725;
+        --muted: #63716a;
+        --line: #dcded5;
+        --paper: #f6f5f1;
+        --accent: #c25129;
       }
-    });
-
-    document.querySelector('#form').addEventListener('submit', async (event) => {
-      event.preventDefault();
-      const text = prompt.value.trim();
-      if (!model || controller || !text) return;
-
-      controller = new AbortController();
-      generateButton.disabled = true;
-      modelSelect.disabled = true;
-      stopButton.disabled = false;
-      output.textContent = '';
-      status.textContent = 'Generating…';
-
-      try {
-        for await (const chunk of model.generate(text, {
-          maxTokens: 128,
-          temperature: 0.45,
-          signal: controller.signal,
-        })) {
-          if (controller.signal.aborted) break;
-          output.textContent += chunk;
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: var(--paper);
+        color: var(--ink);
+        font:
+          16px/1.6 system-ui,
+          sans-serif;
+      }
+      main {
+        max-width: 1060px;
+        margin: auto;
+        padding: 32px 28px 64px;
+      }
+      header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding-bottom: 24px;
+        border-bottom: 1px solid var(--line);
+      }
+      .brand {
+        font-weight: 750;
+        letter-spacing: -0.7px;
+        font-size: 24px;
+      }
+      .tag,
+      .eyebrow {
+        font:
+          11px/1.5 ui-monospace,
+          monospace;
+        text-transform: uppercase;
+        letter-spacing: 1.5px;
+      }
+      .tag {
+        color: var(--muted);
+      }
+      h1 {
+        font-size: clamp(38px, 6vw, 65px);
+        line-height: 1.08;
+        letter-spacing: -3px;
+        max-width: 680px;
+        margin: 25px 0 18px;
+        font-weight: 650;
+      }
+      .intro {
+        max-width: 650px;
+        color: var(--muted);
+        margin: 0 0 32px;
+        font-size: 18px;
+      }
+      .eyebrow {
+        color: var(--accent);
+        margin-top: 36px;
+      }
+      .workspace {
+        display: grid;
+        grid-template-columns: 260px 1fr;
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        overflow: hidden;
+        background: #fff;
+      }
+      aside {
+        padding: 24px;
+        border-right: 1px solid var(--line);
+        background: #efefe8;
+      }
+      .editor {
+        padding: 28px;
+        min-width: 0;
+      }
+      label,
+      h2 {
+        display: block;
+        font-size: 13px;
+        font-weight: 650;
+        margin: 0 0 10px;
+      }
+      textarea,
+      button,
+      select {
+        font: inherit;
+      }
+      select {
+        width: 100%;
+        padding: 10px;
+        background: #fff;
+        border: 1px solid #bfc6ba;
+        border-radius: 7px;
+        font-size: 14px;
+      }
+      button {
+        cursor: pointer;
+        border: 1px solid var(--line);
+        border-radius: 7px;
+        padding: 10px 16px;
+        background: white;
+        color: var(--ink);
+        font-size: 14px;
+        font-weight: 600;
+      }
+      button:hover:not(:disabled) {
+        border-color: var(--ink);
+      }
+      button:disabled {
+        opacity: 0.45;
+        cursor: default;
+      }
+      button:focus-visible,
+      textarea:focus-visible,
+      select:focus-visible,
+      a:focus-visible {
+        outline: 3px solid #e49e77;
+        outline-offset: 3px;
+      }
+      .primary {
+        color: white;
+        background: var(--ink);
+        border-color: var(--ink);
+      }
+      #load {
+        width: 100%;
+        margin-top: 12px;
+      }
+      .note {
+        color: var(--muted);
+        font-size: 12px;
+        line-height: 1.6;
+      }
+      #model-info {
+        min-height: 60px;
+        margin: 16px 0;
+      }
+      .spec {
+        display: flex;
+        justify-content: space-between;
+        gap: 12px;
+        font-size: 12px;
+        padding: 9px 0;
+        border-top: 1px solid var(--line);
+      }
+      .spec span {
+        color: var(--muted);
+      }
+      #status {
+        margin: 20px 0 0;
+        font-size: 12px;
+        color: var(--muted);
+        overflow-wrap: anywhere;
+      }
+      textarea {
+        width: 100%;
+        resize: vertical;
+        min-height: 138px;
+        padding: 14px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        color: var(--ink);
+        background: #fcfcfa;
+      }
+      .examples {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 7px;
+        margin: 10px 0 18px;
+      }
+      .examples button {
+        font-size: 11px;
+        padding: 5px 9px;
+        font-weight: 500;
+        background: var(--paper);
+      }
+      .actions {
+        display: flex;
+        gap: 8px;
+        align-items: center;
+      }
+      #timing {
+        margin-left: auto;
+        font:
+          11px ui-monospace,
+          monospace;
+        color: var(--muted);
+      }
+      .response-head {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border-top: 1px solid var(--line);
+        margin-top: 28px;
+        padding-top: 20px;
+      }
+      .response-head h2 {
+        margin: 0;
+      }
+      #copy {
+        padding: 4px 10px;
+        font-size: 11px;
+      }
+      #output {
+        min-height: 150px;
+        padding-top: 16px;
+        white-space: pre-wrap;
+        overflow-wrap: anywhere;
+      }
+      #output:empty::before {
+        content: "Your model’s response will appear here.";
+        color: #92998f;
+        font-size: 14px;
+      }
+      .evidence {
+        margin-top: 28px;
+        padding: 24px 0;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 32px;
+      }
+      .evidence h2 {
+        font-size: 15px;
+      }
+      #scores {
+        display: flex;
+        gap: 32px;
+      }
+      .score strong {
+        display: block;
+        font:
+          32px/1.3 ui-monospace,
+          monospace;
+        letter-spacing: -1px;
+      }
+      .score span {
+        font-size: 11px;
+        color: var(--muted);
+      }
+      .score:last-child strong {
+        color: var(--accent);
+      }
+      a {
+        color: var(--ink);
+        text-underline-offset: 3px;
+      }
+      footer {
+        border-top: 1px solid var(--line);
+        padding-top: 18px;
+        color: var(--muted);
+        font-size: 11px;
+      }
+      @media (max-width: 700px) {
+        main {
+          padding: 20px 18px 40px;
         }
-        status.textContent = controller.signal.aborted ? 'Stopped.' : 'Done.';
-      } catch (error) {
-        status.textContent = controller.signal.aborted ? 'Stopped.' : `Generation failed: ${error.message}`;
-      } finally {
-        controller = undefined;
-        generateButton.disabled = false;
-        modelSelect.disabled = false;
-        stopButton.disabled = true;
+        h1 {
+          letter-spacing: -1.8px;
+        }
+        .workspace,
+        .evidence {
+          grid-template-columns: 1fr;
+        }
+        aside {
+          border-right: 0;
+          border-bottom: 1px solid var(--line);
+        }
+        .editor {
+          padding: 22px;
+        }
+        #model-info {
+          min-height: 0;
+        }
+        .tag {
+          letter-spacing: 0.7px;
+          font-size: 9px;
+        }
       }
-    });
-
-    stopButton.addEventListener('click', () => {
-      controller?.abort();
-      stopButton.disabled = true;
-      status.textContent = 'Stopping…';
-    });
-  </script>
-</body>
+      @media (prefers-reduced-motion: no-preference) {
+        button {
+          transition:
+            opacity 0.15s,
+            border-color 0.15s;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <span class="brand"
+          >snowcone<span style="color: var(--accent)">.</span></span
+        ><span class="tag">Local models / Live experiments</span>
+      </header>
+      <p class="eyebrow">LLM Tester · Experiment 01</p>
+      <h1>Small models.<br />Real measurements.</h1>
+      <p class="intro">
+        Trained on an iMac. Running in your browser. Compare our original
+        language model with its arithmetic fine-tune.
+      </p>
+      <div class="workspace">
+        <aside>
+          <label for="model">Choose your model</label
+          ><select id="model">
+            <option value="math30m">MathChat 30M</option>
+            <option value="generalchat">GeneralChat 30M · original</option>
+          </select>
+          <p id="model-info" class="note"></p>
+          <div class="spec">
+            <span>Parameters</span><strong>29.9 million</strong>
+          </div>
+          <div class="spec">
+            <span>Download</span><strong id="size">—</strong>
+          </div>
+          <div class="spec">
+            <span>Context</span><strong>512 tokens</strong>
+          </div>
+          <button class="primary" id="load" type="button">Load model</button>
+          <p id="status" role="status">Model not loaded.</p>
+          <p class="note">
+            No weights download until you click Load. Only the selected model
+            loads. Verified files are cached when storage is available.
+          </p>
+        </aside>
+        <section class="editor" aria-label="Prompt workspace">
+          <form id="form">
+            <label for="prompt">Your prompt</label
+            ><textarea
+              id="prompt"
+              rows="4"
+              required
+              placeholder="A shop has 4 boxes with 6 pencils each. It sells 5 pencils. How many remain?"
+            ></textarea>
+            <div class="examples" aria-label="Example prompts">
+              <button type="button" data-prompt="What is 12 + 7?">
+                Addition</button
+              ><button
+                type="button"
+                data-prompt="A shop has 4 boxes with 6 pencils each. It sells 5 pencils. How many remain?"
+              >
+                Two-step problem</button
+              ><button type="button" data-prompt="Hi">Say hello</button>
+            </div>
+            <p id="instruction" class="note"></p>
+            <div class="actions">
+              <button class="primary" id="generate" type="submit" disabled>
+                Generate</button
+              ><button id="stop" type="button" disabled>Stop</button
+              ><span id="timing"></span>
+            </div>
+          </form>
+          <div class="response-head">
+            <h2>Model response</h2>
+            <button id="copy" type="button" disabled>Copy</button>
+          </div>
+          <div id="output" aria-label="Generated response"></div>
+        </section>
+      </div>
+      <section class="evidence" aria-label="Evaluation results">
+        <div>
+          <h2>Measured, not guessed.</h2>
+          <div id="scores">
+            <div class="score">
+              <strong id="baseline-score">—</strong
+              ><span>ORIGINAL · EXACT ANSWERS</span>
+            </div>
+            <div class="score">
+              <strong id="candidate-score">—</strong
+              ><span>MATHCHAT · EXACT ANSWERS</span>
+            </div>
+          </div>
+        </div>
+        <div>
+          <p id="benchmark-note" class="note">Loading evaluation metadata…</p>
+          <p class="note">
+            These are small experimental models. They can make arithmetic errors
+            and produce nonsense. This experiment measures a narrow skill; it
+            does not establish general reasoning ability.
+          </p>
+        </div>
+      </section>
+      <footer>
+        Inference runs on your device. Your prompts are not sent to a model
+        server. Runtime files load from jsDelivr; weights load from this site.
+        <a href="https://github.com/achneerov/snowcone"
+          >Source & experiment records ↗</a
+        >
+      </footer>
+    </main>
+    <script type="module">
+      const models = {
+        math30m: {
+          path: "./llm/math30m/index.js",
+          description:
+            "Arithmetic fine-tune. Stronger on generated exercises; still weak on varied word problems.",
+          size: "47 MiB · INT8",
+          temperature: 0,
+        },
+        generalchat: {
+          path: "./llm/generalchat/index.js",
+          description:
+            "The original experimental chat model, trained from scratch. Kept here for comparison.",
+          size: "115 MiB · FP32",
+          temperature: 0.45,
+        },
+      };
+      const $ = (id) => document.getElementById(id);
+      const modelSelect = $("model"),
+        loadButton = $("load"),
+        generateButton = $("generate"),
+        stopButton = $("stop"),
+        prompt = $("prompt"),
+        status = $("status"),
+        output = $("output");
+      let model, controller;
+      function describe() {
+        const selected = models[modelSelect.value];
+        $("model-info").textContent = selected.description;
+        $("size").textContent = selected.size;
+        $("instruction").textContent =
+          modelSelect.value === "math30m"
+            ? "Math mode adds: “Solve step by step. End with Answer: <number>.” Uses deterministic decoding."
+            : "General chat uses temperature 0.45. Each prompt starts a fresh conversation.";
+      }
+      describe();
+      modelSelect.addEventListener("change", () => {
+        model?.dispose();
+        model = undefined;
+        loadButton.disabled = false;
+        loadButton.textContent = "Load model";
+        generateButton.disabled = true;
+        output.textContent = "";
+        $("copy").disabled = true;
+        $("timing").textContent = "";
+        status.textContent = "Model not loaded.";
+        describe();
+      });
+      document.querySelectorAll("[data-prompt]").forEach((button) =>
+        button.addEventListener("click", () => {
+          prompt.value = button.dataset.prompt;
+          prompt.focus();
+        }),
+      );
+      loadButton.addEventListener("click", async () => {
+        loadButton.disabled = true;
+        modelSelect.disabled = true;
+        status.textContent = "Downloading selected model…";
+        try {
+          const { default: loadModel } = await import(
+            models[modelSelect.value].path
+          );
+          model = await loadModel({
+            onProgress({ loaded, total, stage }) {
+              status.textContent =
+                stage ||
+                (total > 0
+                  ? `Loading model: ${Math.round((loaded / total) * 100)}%`
+                  : "Loading…");
+            },
+          });
+          status.textContent = "Ready · running on your device";
+          generateButton.disabled = false;
+          loadButton.textContent = "Model loaded";
+        } catch (error) {
+          status.textContent = `Could not load: ${error.message}`;
+          loadButton.disabled = false;
+        } finally {
+          modelSelect.disabled = false;
+        }
+      });
+      $("form").addEventListener("submit", async (event) => {
+        event.preventDefault();
+        let text = prompt.value.trim();
+        if (!model || controller || !text) return;
+        if (modelSelect.value === "math30m")
+          text += "\nSolve step by step. End with Answer: <number>.";
+        controller = new AbortController();
+        generateButton.disabled = true;
+        modelSelect.disabled = true;
+        stopButton.disabled = false;
+        output.textContent = "";
+        $("copy").disabled = true;
+        status.textContent = "Generating…";
+        $("timing").textContent = "";
+        const start = performance.now();
+        try {
+          for await (const chunk of model.generate(text, {
+            maxTokens: 128,
+            temperature: models[modelSelect.value].temperature,
+            signal: controller.signal,
+          })) {
+            if (controller.signal.aborted) break;
+            output.textContent += chunk;
+          }
+          status.textContent = controller.signal.aborted ? "Stopped." : "Done.";
+        } catch (error) {
+          status.textContent = controller.signal.aborted
+            ? "Stopped."
+            : `Generation failed: ${error.message}`;
+        } finally {
+          $("timing").textContent =
+            `${((performance.now() - start) / 1000).toFixed(1)}s`;
+          controller = undefined;
+          generateButton.disabled = false;
+          modelSelect.disabled = false;
+          stopButton.disabled = true;
+          $("copy").disabled = !output.textContent;
+        }
+      });
+      stopButton.addEventListener("click", () => {
+        controller?.abort();
+        stopButton.disabled = true;
+        status.textContent = "Stopping…";
+      });
+      $("copy").addEventListener("click", async () => {
+        try {
+          await navigator.clipboard.writeText(output.textContent);
+          $("copy").textContent = "Copied";
+          setTimeout(() => ($("copy").textContent = "Copy"), 1500);
+        } catch {
+          status.textContent =
+            "Clipboard unavailable. Select and copy the response manually.";
+        }
+      });
+      try {
+        const response = await fetch("./evaluation.json");
+        if (!response.ok) throw Error();
+        const result = await response.json();
+        $("baseline-score").textContent =
+          `${((100 * result.baseline.correct) / result.total).toFixed(1)}%`;
+        $("candidate-score").textContent =
+          `${((100 * result.candidate.correct) / result.total).toFixed(1)}%`;
+        const note = $("benchmark-note");
+        note.textContent = `MultiArith test · ${result.total} questions · zero-shot, greedy, 128-token limit. Original: ${result.baseline.correct}/${result.total}; MathChat: ${result.candidate.correct}/${result.total}. Same prompt and scorer. `;
+        const link = document.createElement("a");
+        link.href = "./evaluation.json";
+        link.textContent = "Protocol & results ↗";
+        note.append(link);
+      } catch {
+        $("benchmark-note").textContent =
+          "Evaluation metadata is currently unavailable.";
+      }
+    </script>
+  </body>
 </html>
