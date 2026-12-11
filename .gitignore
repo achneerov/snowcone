@@ -4,6 +4,6 @@ node_modules/
 /sandbox/
 /public/llm/
 /.wrangler/
-/experiments/*/data/
-/experiments/*/candidate/
+/experiments/*/data
+/experiments/*/candidate
 __pycache__/
